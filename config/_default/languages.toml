@@ -12,7 +12,7 @@
   weight = 20
   [no.params]
     languageISO = "NO"
-    languageTag = "no-NB"
+    languageTag = "nb-NO"
     titleAddition = ""
     description = ""
     titleHome = ""

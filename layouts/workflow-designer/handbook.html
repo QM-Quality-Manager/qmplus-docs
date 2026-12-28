@@ -1,0 +1,78 @@
+{{ define "main" }}
+{{ $no := eq .Lang "no" }}
+{{ $guide := .CurrentSection }}
+{{ $chapters := $guide.RegularPages.ByWeight }}
+{{ $groups := $guide.Params.groups }}
+{{ $css := resources.Get "css/workflow-designer.css" | minify | fingerprint }}
+<link rel="stylesheet" href="{{ $css.RelPermalink }}">
+<main class="wd" lang="{{ if $no }}nb{{ else }}en{{ end }}">
+  <nav class="wd-trail" aria-label="{{ if $no }}Veiledning{{ else }}Guide{{ end }}">
+    <a href="{{ $guide.RelPermalink }}">{{ $guide.Title }}</a>
+    {{ if not .IsSection }}<span> / &nbsp; {{ if $no }}Kapittel{{ else }}Chapter{{ end }} {{ .Weight }} {{ if $no }}av{{ else }}of{{ end }} {{ len $chapters }}</span>{{ end }}
+    {{ range .Translations }}<a class="wd-language" href="{{ .RelPermalink }}" hreflang="{{ .Lang }}">{{ .Language.LanguageName }} →</a>{{ end }}
+  </nav>
+
+  {{ $format := cond $no "02.01.2006" "2 January 2006" }}
+  <div class="wd-dates">
+    <span>{{ if $no }}Opprettet{{ else }}Created{{ end }} <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format $format }}</time></span>
+    <span>{{ if $no }}Sist gjennomgått{{ else }}Last reviewed{{ end }} <time datetime="{{ .Params.last_reviewed }}">{{ time.Format $format .Params.last_reviewed }}</time></span>
+  </div>
+
+  {{ if .IsSection }}
+    <header class="wd-cover">
+      <div>
+        <span class="wd-label">{{ .Params.audience }}</span>
+        <h1>{{ .Title }}</h1>
+        <p>{{ .Description }}</p>
+        <a class="wd-start" href="{{ (.GetPage "first-workflow").RelPermalink }}">{{ .Params.cta }} →</a>
+      </div>
+      <ol class="wd-flow">
+        {{ range .Params.flow }}<li>{{ . }}</li>{{ end }}
+      </ol>
+    </header>
+    <div class="wd-intro">{{ .Content }}</div>
+    <div class="wd-contents">
+    {{ range $i, $label := $groups }}
+      <section>
+        <h2>{{ $label }}</h2>
+        {{ range where $chapters "Params.group" $i }}
+          <a class="wd-entry" href="{{ .RelPermalink }}">
+            <span class="wd-number">{{ printf "%02d" .Weight }}</span>
+            <span><strong>{{ .Title }}</strong><small>{{ .Description }}</small></span>
+          </a>
+        {{ end }}
+      </section>
+    {{ end }}
+    </div>
+  {{ else }}
+    <div class="wd-layout">
+      <aside class="wd-sidebar">
+        <nav aria-label="{{ if $no }}Kapitler{{ else }}Chapters{{ end }}">
+          {{ range $i, $label := $groups }}
+            <div class="wd-label">{{ $label }}</div>
+            {{ range where $chapters "Params.group" $i }}
+            <a href="{{ .RelPermalink }}" {{ if eq .RelPermalink $.RelPermalink }}aria-current="page"{{ end }}>
+              <span class="wd-number">{{ printf "%02d" .Weight }}</span> {{ .LinkTitle }}
+            </a>
+            {{ end }}
+          {{ end }}
+        </nav>
+      </aside>
+      <article data-topic="{{ .File.ContentBaseName }}">
+        <span class="wd-label">{{ index $groups .Params.group }}</span>
+        <h1>{{ .Title }}</h1>
+        <p class="wd-lead">{{ .Description }}</p>
+        <details class="wd-toc">
+          <summary>{{ if $no }}På denne siden{{ else }}On this page{{ end }}</summary>
+          {{ .TableOfContents }}
+        </details>
+        {{ .Content }}
+        <nav class="wd-next" aria-label="{{ if $no }}Bla i veiledningen{{ else }}Browse the guide{{ end }}">
+          {{ with $chapters.Next . }}<a href="{{ .RelPermalink }}">← {{ .LinkTitle }}</a>{{ end }}
+          {{ with $chapters.Prev . }}<a href="{{ .RelPermalink }}">{{ .LinkTitle }} →</a>{{ else }}<a href="{{ $guide.RelPermalink }}">{{ $guide.Title }} ↑</a>{{ end }}
+        </nav>
+      </article>
+    </div>
+  {{ end }}
+</main>
+{{ end }}
