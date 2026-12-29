@@ -3,7 +3,7 @@ title: "Administrator/User"
 description: "A user guide for working with users"
 lead: "A user guide for working with users. We cover how to create and modify users."
 date: 2020-10-06T08:48:57+00:00
-lastmod: 2020-10-06T08:48:57+00:00
+lastmod: 2026-12-29
 draft: false
 images: []
 menu:
@@ -12,6 +12,9 @@ menu:
 weight: 6
 toc: true
 ---
+
+> Find an account, assign access or arrange cover in the [current Users guide](../users/).
+
 This section deals with managing users in the system.
 
 Clicking on the `Administrator/User` gives access to the list of users.

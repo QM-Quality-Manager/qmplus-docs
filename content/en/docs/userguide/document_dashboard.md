@@ -12,6 +12,9 @@ menu:
 weight: 10
 toc: true
 ---
+
+See the [current document dashboard guide](../document-dashboards/) for audience settings, components, preview and version history.
+
 This section deals with managing documents within the system and organizing their publication for end-users.
 
 By clicking on the `Administrator/Document Dashboards`, you gain access to the document manager. Document dashboards enable you to organize the display of documents for end-users by selecting from your document library (as represented by the document manager) and building structure components or search components to showcase the documents.

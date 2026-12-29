@@ -3,7 +3,7 @@ title: "Administrator/Department"
 description: "A user guide for working with departments"
 lead: "A user guide for working with departments. We cover how to create and modify departments."
 date: 2020-10-06T08:48:57+00:00
-lastmod: 2020-10-06T08:48:57+00:00
+lastmod: 2026-12-29
 draft: false
 images: []
 menu:
@@ -12,6 +12,9 @@ menu:
 weight: 5
 toc: true
 ---
+
+> Create or move a department in the [current Departments guide](../departments/).
+
 This section delves into the management of departments within the system, including the creation and configuration of departments and their respective permissions.
 
 To access the list of departments, click on the `Administrator/Department` tab.

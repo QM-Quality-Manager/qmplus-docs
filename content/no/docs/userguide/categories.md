@@ -3,7 +3,7 @@ title: "Administrator/Kategorier"
 description: "En brukerveiledning for arbeid med kategorigrupper"
 lead: "En brukerveiledning for arbeid med kategorigrupper. Vi dekker hvordan du oppretter og endrer kategorigrupper."
 date: 2020-10-06T08:48:57+00:00
-lastmod: 2020-10-06T08:48:57+00:00
+lastmod: 2026-12-29
 draft: false
 images: []
 menu:
@@ -12,6 +12,9 @@ menu:
 weight: 11
 toc: true
 ---
+
+> Les den oppdaterte veiledningen [Lag et kategoritre](../incident-forms/categories/).
+
 Denne seksjonen omhandler administrasjon av kategorigrupper i systemet.
 
 Ved å klikke på `Administrator/Kategorier` får du tilgang til listen over kategorigrupper.

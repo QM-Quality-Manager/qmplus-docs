@@ -3,7 +3,7 @@ title: "Administrator/Preferanser"
 description: "En brukerveiledning for arbeid med preferanser"
 lead: "En brukerveiledning for arbeid med preferanser. Vi dekker hvordan du oppretter og endrer preferanser."
 date: 2020-10-06T08:48:57+00:00
-lastmod: 2020-10-06T08:48:57+00:00
+lastmod: 2026-12-29
 draft: false
 images: []
 menu:
@@ -12,20 +12,14 @@ menu:
 weight: 21
 toc: true
 ---
-Denne delen omhandler administrasjon av innstillinger i systemet.
 
-Ved å klikke på `Administrator/Innstillinger` får du tilgang til listen over innstillinger.
+> Les den oppdaterte veiledningen [Virksomhetens innstillinger](../organisation-settings/). Se også [Saksinnstillinger](../case-preferences/) og [Integrasjoner](../connections/).
+
+Åpne **Administrator → Preferanser**. Denne oversikten dekker flere faner. Du finner [personlige innstillinger](../user_preferences/) på en egen side.
 
 ## Generelle innstillinger
 
-{{< zoomableImage src="/images/preferences/preferences_1_no.png" caption="Generelle innstillinger" width="1600" height="600px">}}
-
-De generelle innstillingene lar deg kontrollere følgende egenskaper.
-
-| Egenskap | Beskrivelse |
-| --- | --- |
-| `Innloggingstittel` | Tittelen som vises når brukeren blir bedt om å taste inn brukernavn og passord. |
-| `E-postsending for leietaker` | Aktiver eller deaktiver e-postsending for alle leietakerbrukere. | 
+[Generelle innstillinger](../general-preferences/) forklarer virksomhetsopplysninger, innloggingstittel, brukersøk, tidssone og utgående e-post. Hvis du får en advarsel, [sjekk hvilke verdier som ble lagret](../general-preferences/save/#errors).
 
 ## Saksrelaterte innstillinger
 

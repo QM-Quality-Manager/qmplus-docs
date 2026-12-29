@@ -3,7 +3,7 @@ title: "Rapporter"
 description: "En brukerveiledning for arbeid med rapporter"
 lead: "En brukerveiledning for arbeid med rapporter."
 date: 2020-10-06T08:48:57+00:00
-lastmod: 2020-10-06T08:48:57+00:00
+lastmod: 2026-12-29
 draft: false
 images: []
 menu:
@@ -12,6 +12,9 @@ menu:
 weight: 4
 toc: true
 ---
+
+> Les den oppdaterte veiledningen [Rapporter og status](../reports-guide/).
+
 Denne delen handler om å opprette og oppdatere `rapporter`.
 
 Å klikke på `rapporter` gir tilgang til listen over tilgjengelige rapporter.

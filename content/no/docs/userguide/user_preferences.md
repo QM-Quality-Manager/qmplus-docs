@@ -3,7 +3,7 @@ title: "Preferanser"
 description: "En brukerveiledning for bruk av den enkelte brukers preferanser"
 lead: "En brukerveiledning for bruk av den enkelte brukers preferanser"
 date: 2020-10-06T08:48:57+00:00
-lastmod: 2020-10-06T08:48:57+00:00
+lastmod: 2026-12-29
 draft: false
 images: []
 menu:
@@ -12,9 +12,10 @@ menu:
 weight: 33
 toc: true
 ---
-Denne seksjonen forklarer personlige innstillinger for innloggede brukere.
 
-Ved å klikke på `Preferences` får du tilgang til brukerens spesifikke preferanser.
+> Les den oppdaterte veiledningen [Endre personlige preferanser](../daily-work/personal/).
+
+Disse innstillingene gjelder din konto. Vil du endre overskriften ved innlogging eller standardvalget for brukersøk i hele virksomheten, åpner du [Generelle innstillinger](../general-preferences/).
 
 ## Dokument Dashbord
 

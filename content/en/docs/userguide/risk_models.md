@@ -3,7 +3,7 @@ title: "Administrator/Riskmodels"
 description: "A user guide for working with risk models"
 lead: "A user guide for working with risk models. We cover how to create and modify risk models."
 date: 2020-10-06T08:48:57+00:00
-lastmod: 2020-10-06T08:48:57+00:00
+lastmod: 2026-12-29
 draft: false
 images: []
 menu:
@@ -12,6 +12,9 @@ menu:
 weight: 12
 toc: true
 ---
+
+> Read the updated guide [Build a risk model](../risk-assessment/models/).
+
 This section deals with managing risk models in the system.
 
 Clicking on the `Administrator/Riskmodels` gives access to the list of risk models.

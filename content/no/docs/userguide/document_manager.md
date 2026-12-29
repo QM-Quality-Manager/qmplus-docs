@@ -3,7 +3,7 @@ title: "Administrator/Dokument Administrator"
 description: "En brukerveiledning for å jobbe med dokumentadministratoren"
 lead: "En brukerveiledning for å jobbe med dokumentadministratoren. Vi dekker hvordan du oppretter, oppdaterer og administrerer dokumenter."
 date: 2020-10-06T08:48:57+00:00
-lastmod: 2020-10-06T08:48:57+00:00
+lastmod: 2026-12-29
 draft: false
 images: []
 menu:
@@ -12,6 +12,11 @@ menu:
 weight: 9
 toc: true
 ---
+
+> Les den oppdaterte veiledningen [Opprett en mappe og flytt et dokument](../document-lifecycle/folders/).
+
+**Brukergrupper** · [Angi mappetilgang](../user-groups/folders/) · [Kontroller arvede krav](../user-groups/access/) · [Velg deltakere til høringer og revisjoner](../user-groups/reviews/)
+
 Denne seksjonen er dedikert til å håndtere dokumenter i systemet.
 
 Ved å klikke på `Administrator/Dokument Administrator`, får du tilgang til dokumentbehandleren.

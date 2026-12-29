@@ -3,7 +3,7 @@ title: "Administrator/Arbeidsflyter"
 description: "En brukerveiledning for arbeid med arbeidsflyter"
 lead: "En brukerveiledning for arbeid med arbeidsflyter. Vi dekker hvordan du oppretter og endrer arbeidsflyter."
 date: 2020-10-06T08:48:57+00:00
-lastmod: 2020-10-06T08:48:57+00:00
+lastmod: 2026-12-28
 draft: false
 images: []
 menu:
@@ -12,6 +12,8 @@ menu:
 weight: 27
 toc: true
 ---
+
+> [Åpne den nye veiledningen for arbeidsflytdesigneren](../workflow-designer/) for oppdaterte trinn og eksempler.
 
 Denne delen handler om å administrere arbeidsflyter i systemet.
 

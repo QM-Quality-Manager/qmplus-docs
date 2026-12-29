@@ -3,7 +3,7 @@ title: "Administrator/Forms"
 description: "A user guide for working with forms"
 lead: "A user guide for working with forms. We cover how to create and modify forms."
 date: 2020-10-06T08:48:57+00:00
-lastmod: 2020-10-06T08:48:57+00:00
+lastmod: 2026-12-29
 draft: false
 images: []
 menu:
@@ -12,6 +12,9 @@ menu:
 weight: 13
 toc: true
 ---
+
+> Read the updated guide [Build, preview and save an incident form](../incident-forms/forms/).
+
 This section deals with managing forms in the system. Access the list of forms by clicking on `Administrator/Forms`.
 
 ## Forms Listing

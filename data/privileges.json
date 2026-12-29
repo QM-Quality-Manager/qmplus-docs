@@ -1,0 +1,3158 @@
+{
+  "features": {
+    "AI_AGENTS": {
+      "en": "AI agents",
+      "no": "KI-agenter"
+    },
+    "AI_CREATE_QUESTIONNAIRE": {
+      "en": "AI questionnaire creation",
+      "no": "Opprett spørreskjema med KI"
+    },
+    "AI_DOCUMENT_REVISION": {
+      "en": "AI document revision",
+      "no": "Dokumentrevisjon med KI"
+    },
+    "AI_FILL_FORM": {
+      "en": "AI form filling",
+      "no": "Skjemautfylling med KI"
+    },
+    "AI_TRANSLATE": {
+      "en": "AI translation",
+      "no": "KI-oversettelse"
+    },
+    "CASE_VECTOR_SEARCH": {
+      "en": "Case vector search",
+      "no": "Vektorsøk i saker"
+    },
+    "CHAT": {
+      "en": "Chat",
+      "no": "Chat"
+    },
+    "COMPETENCE": {
+      "en": "Competence",
+      "no": "Kompetanse"
+    },
+    "COMPETENCE_AI_ASSISTANT": {
+      "en": "AI competence assistant",
+      "no": "KI-assistent for kompetanse"
+    },
+    "COMPETENCE_AI_INGESTION": {
+      "en": "AI competence ingestion",
+      "no": "KI-import av kompetanse"
+    },
+    "CRM": {
+      "en": "CRM",
+      "no": "CRM"
+    },
+    "DOCUMENT_VECTOR_SEARCH": {
+      "en": "Document vector search",
+      "no": "Vektorsøk i dokumenter"
+    },
+    "ESCALATION_ADVANCED": {
+      "en": "Advanced escalation",
+      "no": "Avansert eskalering"
+    },
+    "EXTERNAL_ARCHIVE": {
+      "en": "External archive",
+      "no": "Eksternt arkiv"
+    },
+    "EXTERNAL_FORM": {
+      "en": "External forms",
+      "no": "Eksterne skjemaer"
+    },
+    "INBOUND_EMAIL": {
+      "en": "Inbound email",
+      "no": "Inngående e-post"
+    },
+    "INVENTORY": {
+      "en": "Inventory",
+      "no": "Lager"
+    },
+    "MAIL": {
+      "en": "Mail",
+      "no": "E-post"
+    },
+    "MAIL_TRIAGE_AGENT": {
+      "en": "Mail triage agent",
+      "no": "Agent for posttriage"
+    },
+    "MARKETPLACE": {
+      "en": "Marketplace",
+      "no": "Markedsplass"
+    },
+    "MCP": {
+      "en": "MCP context API",
+      "no": "MCP-tilgang"
+    },
+    "PROVISIONING": {
+      "en": "Provisioning",
+      "no": "Provisjonering"
+    },
+    "ROUTINE": {
+      "en": "Routines",
+      "no": "Rutiner"
+    },
+    "SCIM": {
+      "en": "SCIM",
+      "no": "SCIM"
+    },
+    "WIKI": {
+      "en": "Wiki",
+      "no": "Wiki"
+    }
+  },
+  "groups": [
+    {
+      "key": "menu-access",
+      "label": {
+        "en": "Menu Access",
+        "no": "Menytilgang"
+      },
+      "roles": [
+        {
+          "id": "80",
+          "key": "MENU_HOME",
+          "label": {
+            "en": "Home",
+            "no": "Hjem"
+          },
+          "effect": {
+            "en": "Makes the Home page available. The starting page can also be set on the active user type.",
+            "no": "Gjør Hjem tilgjengelig. Startsiden kan også angis på den aktive brukertypen."
+          }
+        },
+        {
+          "id": "14",
+          "key": "MENU_ADMIN",
+          "label": {
+            "en": "Access Admin",
+            "no": "Admin"
+          },
+          "effect": {
+            "en": "Opens Admin. To show a particular workspace, also check its own permission, such as ID 1 for Users.",
+            "no": "Åpner Administrator. Sjekk også tillatelsen til området brukeren skal åpne, for eksempel ID 1 for Brukere."
+          }
+        },
+        {
+          "id": "29",
+          "key": "MENU_CASES",
+          "label": {
+            "en": "Cases",
+            "no": "Saker"
+          },
+          "effect": {
+            "en": "Opens Cases. Also check the archive for the relevant case type and the user’s access to its records.",
+            "no": "Åpner Saker. Sjekk også arkivet for den aktuelle sakstypen og brukerens tilgang til oppføringene."
+          }
+        },
+        {
+          "id": "12",
+          "key": "MENU_DOCUMENTS",
+          "label": {
+            "en": "Documents",
+            "no": "Dokumenter"
+          },
+          "effect": {
+            "en": "Opens Documents. Check ID 10600 for the library and ID 7 for administration. Folder access still applies.",
+            "no": "Åpner Dokumenter. Sjekk ID 10600 for biblioteket og ID 7 for administrasjon. Tilgangen til mappene gjelder fortsatt."
+          }
+        },
+        {
+          "id": "123",
+          "key": "MENU_DASHBOARD",
+          "label": {
+            "en": "Dashboards",
+            "no": "Dashbord"
+          },
+          "effect": {
+            "en": "Opens Dashboards. Check ID 120 to create a dashboard, ID 121 to edit one and ID 122 to delete one.",
+            "no": "Åpner Dashbord. Sjekk ID 120 for å opprette et dashbord, ID 121 for å endre det og ID 122 for å slette det."
+          }
+        },
+        {
+          "id": "15",
+          "key": "MENU_ACTIVITYPLAN",
+          "label": {
+            "en": "Activity plan",
+            "no": "Aktivitetsplan"
+          },
+          "effect": {
+            "en": "Opens Activity plan and lets users view saved calendar details. To manage shared calendars and activities, check ID 66.",
+            "no": "Åpner Aktivitetsplan og lar brukeren se detaljer om lagrede kalendere. Sjekk ID 66 for å administrere felles kalendere og aktiviteter."
+          }
+        },
+        {
+          "id": "235",
+          "key": "MENU_CHAT",
+          "label": {
+            "en": "Chat",
+            "no": "Chat"
+          },
+          "effect": {
+            "en": "Opens Chat. Channel management, direct messages and chat directory operations have separate roles.",
+            "no": "Åpner Chat. Kanaladministrasjon, direktemeldinger og oppslag i chatkatalogen har egne roller."
+          },
+          "features": [
+            "CHAT"
+          ]
+        },
+        {
+          "id": "10003",
+          "key": "MENU_INBOUND_EMAIL",
+          "label": {
+            "en": "Inbound email",
+            "no": "Innkommende e-post"
+          },
+          "effect": {
+            "en": "Opens the inbox for messages received by QM+. For correspondence from a connected mailbox on a case, see ID 10700.",
+            "no": "Åpner innboksen for e-post mottatt av QM+. Se ID 10700 for korrespondanse fra en tilkoblet postkasse i en sak."
+          },
+          "features": [
+            "INBOUND_EMAIL"
+          ]
+        },
+        {
+          "id": "10100",
+          "key": "MENU_COMPETENCE",
+          "label": {
+            "en": "Competence",
+            "no": "Kompetanse"
+          },
+          "effect": {
+            "en": "Shows Competence in the menu. Passport records and private evidence have their own permissions.",
+            "no": "Viser Kompetanse i menyen. Kompetansepass og privat dokumentasjon har egne tillatelser."
+          },
+          "features": [
+            "COMPETENCE"
+          ]
+        },
+        {
+          "id": "83",
+          "key": "MENU_SEARCH",
+          "label": {
+            "en": "Search",
+            "no": "Søk"
+          },
+          "effect": {
+            "en": "Opens Search. The user’s access to the underlying cases and documents determines which results they can open.",
+            "no": "Åpner Søk. Tilgangen til sakene og dokumentene avgjør hvilke treff brukeren kan åpne."
+          }
+        },
+        {
+          "id": "33",
+          "key": "MENU_SETTINGS",
+          "label": {
+            "en": "Settings",
+            "no": "Innstillinger"
+          },
+          "effect": {
+            "en": "Opens Settings. Changing integration settings has a separate permission (ID 151).",
+            "no": "Åpner Innstillinger. Endring av integrasjonsinnstillinger har en egen tillatelse (ID 151)."
+          }
+        },
+        {
+          "id": "64",
+          "key": "MENU_NAVIGATOR",
+          "label": {
+            "en": "Navigator",
+            "no": "Navigator"
+          },
+          "effect": {
+            "en": "Opens Navigator to browse the organization. Check for the navigation restriction (ID 238) if the department selector is missing.",
+            "no": "Åpner Navigator for å bla i organisasjonen. Sjekk begrensningen for avdelingsnavigasjon (ID 238) hvis avdelingsvelgeren mangler."
+          }
+        },
+        {
+          "id": "190",
+          "key": "MENU_QUESTIONNAIRES",
+          "label": {
+            "en": "Questionnaires",
+            "no": "Spørreskjemaer"
+          },
+          "effect": {
+            "en": "Opens Questionnaires. Creating responses for others and viewing every entry are separate actions.",
+            "no": "Åpner Spørreskjemaer. Å svare på vegne av andre og å se alle besvarelser er egne handlinger."
+          }
+        },
+        {
+          "id": "244",
+          "key": "MENU_ADVANCED_CHECKLIST",
+          "label": {
+            "en": "Revisions Document",
+            "no": "Avanserte sjekklister"
+          },
+          "effect": {
+            "en": "Opens advanced checklist entries. In US English this role is called “Advanced checklists”. In British English it shares a label with ID 243. Access to each entry depends on its settings.",
+            "no": "Åpner listen over registrerte avanserte sjekklister. Tilgangen til hver registrering avhenger av innstillingene for den."
+          }
+        },
+        {
+          "id": "1700",
+          "key": "MENU_ROUTINES",
+          "label": {
+            "en": "Access to Routine reports",
+            "no": "Tilgang til Rutinerapporter"
+          },
+          "effect": {
+            "en": "Opens routine reports. Check ID 1701 to manage routines and ID 1702 to manage the tasks attached to them.",
+            "no": "Åpner rapporter om rutiner. Sjekk ID 1701 for å administrere rutiner og ID 1702 for å administrere oppgavene som hører til."
+          },
+          "features": [
+            "ROUTINE"
+          ]
+        },
+        {
+          "id": "1103",
+          "key": "MENU_WIKI",
+          "label": {
+            "en": "Can view wikis",
+            "no": "Kan lese wiki sider"
+          },
+          "effect": {
+            "en": "Opens the wiki area for reading. To create a page in an existing wiki, check ID 1104.",
+            "no": "Åpner wikiområdet for lesing. ID 1104 har samme norske navn i listen og gjelder oppretting av sider. Sjekk ID-en før du velger."
+          },
+          "features": [
+            "WIKI"
+          ],
+          "module": true
+        },
+        {
+          "id": "236",
+          "key": "MENU_CRM",
+          "label": {
+            "en": "CRM",
+            "no": "CRM"
+          },
+          "effect": {
+            "en": "Opens CRM and supports working with organizations and people. Check the sales and marketing roles for leads and deals.",
+            "no": "Åpner CRM og gir tilgang til å arbeide med virksomheter og personer. Sjekk salgs- og markedsrollene for kundeemner og salgsmuligheter."
+          },
+          "features": [
+            "CRM"
+          ],
+          "module": true
+        },
+        {
+          "id": "237",
+          "key": "MENU_REVISIONS",
+          "label": {
+            "en": "Revisions",
+            "no": "Revisjoner"
+          },
+          "effect": {
+            "en": "Opens Revisions. Choose the submenus the person needs for risk (ID 239), actions (ID 240), audits (ID 241), hearings (ID 242) or documents (ID 243).",
+            "no": "Åpner Revisjoner. Velg undermenyene personen trenger for risiko (ID 239), tiltak (ID 240), revisjoner (ID 241), høringer (ID 242) eller dokumenter (ID 243)."
+          }
+        },
+        {
+          "id": "180",
+          "key": "MENU_BILLING",
+          "label": {
+            "en": "Billing",
+            "no": "Fakturering"
+          },
+          "effect": {
+            "en": "Opens billing information. To select a recipient for billing notices, use ID 181.",
+            "no": "Åpner faktureringsinformasjon. Bruk ID 181 for å velge en mottaker av faktureringsvarsler."
+          }
+        },
+        {
+          "id": "1500",
+          "key": "MENU_STATUS",
+          "label": {
+            "en": "Status menu",
+            "no": "Status meny"
+          },
+          "effect": {
+            "en": "Opens Status. Select the pages the person needs for risk (ID 1501), messages (ID 1502), actions (ID 1503) or documents (ID 1504).",
+            "no": "Åpner Status. Velg sidene personen trenger for risiko (ID 1501), meldinger (ID 1502), tiltak (ID 1503) eller dokumenter (ID 1504)."
+          }
+        }
+      ]
+    },
+    {
+      "key": "admin-panels",
+      "label": {
+        "en": "Admin Panels",
+        "no": "Administrasjonspaneler"
+      },
+      "roles": [
+        {
+          "id": "10800",
+          "key": "NO_ADMIN_OVERVIEW",
+          "label": {
+            "en": "Turn off access to administrator overview",
+            "no": "Slå av tilgang til administratoroversikten"
+          },
+          "effect": {
+            "en": "Hides the administrator overview. Other administration permissions stay in effect. Clear this selection to remove the restriction.",
+            "no": "Skjuler oversikten i Administrator. Andre administrasjonstillatelser gjelder fortsatt. Fjern avmerkingen for å oppheve begrensningen."
+          },
+          "restriction": true
+        },
+        {
+          "id": "1",
+          "key": "MENU_ADMIN_USERS",
+          "label": {
+            "en": "Access Administer Users",
+            "no": "Aksess Administrer brukere"
+          },
+          "effect": {
+            "en": "Opens Users and lets the administrator create and edit accounts. The active user type can limit which types they can assign.",
+            "no": "Åpner Brukere og lar administratoren opprette og endre kontoer. Den aktive brukertypen kan begrense hvilke typer administratoren kan tildele."
+          }
+        },
+        {
+          "id": "11200",
+          "key": "MENU_ADMIN_USER_GROUPS",
+          "label": {
+            "en": "Administer user groups",
+            "no": "Administrer brukergrupper"
+          },
+          "effect": {
+            "en": "Opens user-group administration and allows creating, editing, activating, deactivating and deleting groups, including membership and filter changes.",
+            "no": "Åpner administrasjon av brukergrupper og tillater oppretting, redigering, aktivering, deaktivering og sletting av grupper, inkludert endringer i medlemmer og filtre."
+          }
+        },
+        {
+          "id": "2",
+          "key": "MENU_ADMIN_DEPARTMENTS",
+          "label": {
+            "en": "Access Administer Departments",
+            "no": "Aksess Administrere avdelinger"
+          },
+          "effect": {
+            "en": "Opens Departments to maintain the organization tree, including child departments and their status.",
+            "no": "Åpner Avdelinger for å vedlikeholde organisasjonsstrukturen, inkludert underavdelinger og status."
+          }
+        },
+        {
+          "id": "3",
+          "key": "MENU_ADMIN_USER_TYPES",
+          "label": {
+            "en": "Access Administer Usertypes",
+            "no": "Aksess Administrer bruker typer"
+          },
+          "effect": {
+            "en": "Opens User Types to maintain settings shared by several users. Changing the system roles on a type also requires ID 9.",
+            "no": "Åpner Brukertyper for å vedlikeholde felles innstillinger. Endring av systemrollene på en brukertype krever også ID 9."
+          }
+        },
+        {
+          "id": "4",
+          "key": "MENU_ADMIN_CATEGORIES",
+          "label": {
+            "en": "Access Administer Categories",
+            "no": "Aksess Administrer kategorier"
+          },
+          "effect": {
+            "en": "Opens category administration to organize groups and the values people choose in forms.",
+            "no": "Åpner kategoriadministrasjon for å organisere grupper og verdiene brukerne velger i skjemaer."
+          }
+        },
+        {
+          "id": "5",
+          "key": "MENU_ADMIN_FORMS",
+          "label": {
+            "en": "Access Administer Forms",
+            "no": "Aksess Administrer skjemaer"
+          },
+          "effect": {
+            "en": "Opens the form editor for managing templates and fields. Registering a message uses a different permission (ID 53).",
+            "no": "Åpner skjemaredigering for å administrere maler og felt. Registrering av en melding har en egen tillatelse (ID 53)."
+          }
+        },
+        {
+          "id": "6",
+          "key": "MENU_ADMIN_RULES",
+          "label": {
+            "en": "Access Administer Rules",
+            "no": "Aksess Administrere regler"
+          },
+          "effect": {
+            "en": "Opens Rules to configure how cases are routed and who receives notifications. Check ID 86 to change workflow steps.",
+            "no": "Åpner Regler for å bestemme hvordan saker fordeles og hvem som varsles. Sjekk ID 86 for å endre trinn i arbeidsflyten."
+          }
+        },
+        {
+          "id": "7",
+          "key": "MENU_ADMIN_DOCUMENTS",
+          "label": {
+            "en": "Access Administer Documents",
+            "no": "Aksess Administrere dokumenter"
+          },
+          "effect": {
+            "en": "Opens document administration. Check folder access separately when someone can open the tab but cannot edit a document.",
+            "no": "Åpner dokumentadministrasjon. Sjekk mappetilgangen hvis brukeren kan åpne fanen, men ikke endre et dokument."
+          }
+        },
+        {
+          "id": "8",
+          "key": "MENU_ADMIN_ROLES",
+          "label": {
+            "en": "Access Administer Roles",
+            "no": "Aksess Administrere Roller"
+          },
+          "effect": {
+            "en": "Opens Permissions to look up system roles and manage custom roles. Built-in role definitions are fixed.",
+            "no": "Åpner Tillatelser for å slå opp systemroller og administrere egendefinerte roller. Systemrollene har faste definisjoner."
+          }
+        },
+        {
+          "id": "171",
+          "key": "MENU_ADMIN_USER_ACCESS",
+          "label": {
+            "en": "Access Administer API Tokens",
+            "no": "Aksess Administrer API Token"
+          },
+          "effect": {
+            "en": "Opens token administration to issue or revoke integration credentials. Check ID 1904 if the integration uses MCP.",
+            "no": "Åpner administrasjon av tokener for å opprette eller trekke tilbake tilganger for integrasjoner. Sjekk ID 1904 hvis integrasjonen bruker MCP."
+          }
+        },
+        {
+          "id": "600",
+          "key": "MENU_ADMIN_LINKS",
+          "label": {
+            "en": "Can Manage Links (QR)",
+            "no": "Kan administrere koblinger (QR)"
+          },
+          "effect": {
+            "en": "Allows creating, editing and deleting collections of links used for QR codes.",
+            "no": "Gir tilgang til å opprette, redigere og slette samlinger av lenker som brukes til QR-koder."
+          }
+        },
+        {
+          "id": "170",
+          "key": "MENU_ADMIN_RISK_MODEL",
+          "aliases": [
+            "MENU_ADMIN_RISK_MODELS"
+          ],
+          "label": {
+            "en": "Access Administer Riskmodels",
+            "no": "Aksess Administrer Risikomodeller"
+          },
+          "effect": {
+            "en": "Opens the editor for risk models. Use ID 1400 to open Risk Analysis.",
+            "no": "Åpner redigering av risikomodeller. Bruk ID 1400 for å åpne Risikoanalyse."
+          }
+        },
+        {
+          "id": "66",
+          "key": "MENU_ADMIN_ACTIVITIES",
+          "label": {
+            "en": "Activity administrator",
+            "no": "Aktivitetsadministrator"
+          },
+          "effect": {
+            "en": "Opens Calendars in Admin and allows creating, editing, activating, deactivating and deleting shared calendars. Also allows creating, changing and deleting activities. Check ID 15 for Activity plan and saved calendar details.",
+            "no": "Åpner Kalendere i Administrator og lar brukeren opprette, endre, aktivere, deaktivere og slette felles kalendere. Gir også adgang til å opprette, endre og slette aktiviteter. Sjekk ID 15 for Aktivitetsplan og detaljer om lagrede kalendere."
+          }
+        },
+        {
+          "id": "86",
+          "key": "MENU_ADMIN_WORKFLOW",
+          "label": {
+            "en": "Access Administer Workflows",
+            "no": "Aksess Administrer arbeidsflyter"
+          },
+          "effect": {
+            "en": "Opens the workflow designer to maintain statuses and transitions. Use ID 6 for the rules that route cases.",
+            "no": "Åpner arbeidsflytdesigneren for å vedlikeholde statuser og overganger. Bruk ID 6 for reglene som fordeler saker."
+          }
+        },
+        {
+          "id": "90",
+          "key": "MENU_ADMIN_LISTS",
+          "label": {
+            "en": "Access Administer Lists",
+            "no": "Aksess Administrer lister"
+          },
+          "effect": {
+            "en": "Opens list administration to maintain the lists used in the organization.",
+            "no": "Åpner listeadministrasjon for å vedlikeholde listene virksomheten bruker."
+          }
+        },
+        {
+          "id": "91",
+          "key": "MENU_ADMIN_REPORTS",
+          "label": {
+            "en": "Report administrator",
+            "no": "Rapportadministrator"
+          },
+          "effect": {
+            "en": "Covers administration of the reports available under Graphs. ID 70 is the entry point for report users.",
+            "no": "Gjelder administrasjon av rapporter under Grafer. ID 70 gir brukere tilgang til rapportvisningen."
+          }
+        },
+        {
+          "id": "700",
+          "key": "MENU_ADMIN_TOOLS",
+          "label": {
+            "en": "Access to Tools",
+            "no": "Tilgang til verktøy"
+          },
+          "effect": {
+            "en": "Opens the administration tools. The selected operation may have its own access check.",
+            "no": "Åpner verktøyene i Administrator. Den enkelte operasjonen kan ha egne tilgangskrav."
+          }
+        },
+        {
+          "id": "3000",
+          "key": "MENU_ADMIN_TAG_CLOUDS",
+          "label": {
+            "en": "Access Administer Tag Clouds",
+            "no": "Aksess Administrer Tag Clouds"
+          },
+          "effect": {
+            "en": "Opens administration of tag clouds, where the organization maintains collections of tags.",
+            "no": "Åpner administrasjon av emneskyer, der virksomheten vedlikeholder samlinger av emneord."
+          }
+        },
+        {
+          "id": "92",
+          "key": "MENU_ADMIN_TASK_TEMPLATE_MENU",
+          "label": {
+            "en": "Task Templates administrator",
+            "no": "Oppgavemaladministrator"
+          },
+          "effect": {
+            "en": "Opens administration of reusable task templates. Creating a task on a case follows the access rules for that case.",
+            "no": "Åpner administrasjon av gjenbrukbare oppgavemaler. Oppretting av en oppgave i en sak følger tilgangsreglene for saken."
+          }
+        }
+      ]
+    },
+    {
+      "key": "system-access",
+      "label": {
+        "en": "System Access",
+        "no": "Systemtilgang"
+      },
+      "roles": [
+        {
+          "id": "9",
+          "key": "ACCESS_SYSTEM_ADMINISTRATOR",
+          "label": {
+            "en": "System administrator",
+            "no": "Systemadministrator"
+          },
+          "effect": {
+            "en": "Allows changes to system roles and assignment rules on user types. It also exposes the tenant-wide Everything view in Users.",
+            "no": "Tillater endring av systemroller og tildelingsregler på brukertyper. Gir også visningen Alt på tvers av avdelinger i Brukere."
+          }
+        },
+        {
+          "id": "19",
+          "key": "ACCESS_CONTENT_ADMINISTRATOR",
+          "label": {
+            "en": "Content administrator",
+            "no": "Innholdsadministrator"
+          },
+          "effect": {
+            "en": "Allows deleting another user's action while it is still in the initial workflow state.",
+            "no": "Lar brukeren slette et tiltak en annen bruker har registrert, så lenge tiltaket er i startstatus."
+          }
+        },
+        {
+          "id": "200",
+          "key": "SYSTEM_ADMINISTRATOR_CONTACT",
+          "label": {
+            "en": "User Administrator Contact",
+            "no": "Kontaktperson for brukere"
+          },
+          "effect": {
+            "en": "Lists the person as a contact for help with user administration. Account management and system administration have separate permissions.",
+            "no": "Viser personen som kontakt for hjelp med brukeradministrasjon. Kontoendringer og systemadministrasjon har egne tillatelser."
+          }
+        },
+        {
+          "id": "238",
+          "key": "NO_DEPARTMENT_NAVIGATION",
+          "label": {
+            "en": "Turn off Department Navigation",
+            "no": "Slå av avdelingsnavigasjon"
+          },
+          "effect": {
+            "en": "Turns off the department navigator. Clear this selection to restore navigation where the user otherwise has access.",
+            "no": "Slår av navigering mellom avdelinger. Fjern avmerkingen for å gjenopprette navigering der brukeren ellers har tilgang."
+          },
+          "restriction": true
+        },
+        {
+          "id": "1200",
+          "key": "OVERRIDE_ENTITY_ID",
+          "label": {
+            "en": "Override Entity ID",
+            "no": "Overskriv Entitets-ID"
+          },
+          "effect": {
+            "en": "Covers supplying an entity identifier in operations that support an override. The ordinary editor may have no field for this.",
+            "no": "Gjelder angivelse av egen ID i operasjoner som støtter overstyring. Det vanlige redigeringsvinduet har ikke nødvendigvis et slikt felt."
+          }
+        }
+      ]
+    },
+    {
+      "key": "document-permissions",
+      "label": {
+        "en": "Document Permissions",
+        "no": "Dokumenttillatelser"
+      },
+      "roles": [
+        {
+          "id": "10600",
+          "key": "MENU_DOCUMENT_LIBRARY",
+          "label": {
+            "en": "Access document library",
+            "no": "Tilgang til dokumentbibliotek"
+          },
+          "effect": {
+            "en": "Opens folder pages and processes in the library. It requires Documents (ID 12). Editing also depends on document administration and folder access.",
+            "no": "Åpner mappesider og prosesser i biblioteket. Krever Dokumenter (ID 12). Redigering avhenger også av dokumentadministrasjon og mappetilgang."
+          }
+        },
+        {
+          "id": "10903",
+          "key": "MARK_DOCUMENT_AS_TEMPLATE",
+          "label": {
+            "en": "Mark documents as templates",
+            "no": "Merke dokumenter som mal"
+          },
+          "effect": {
+            "en": "Can mark and unmark documents as templates. Existing document and folder access is still required. Using existing templates does not require this permission.",
+            "no": "Kan merke dokumenter som mal og fjerne malstatus. Krever fortsatt tilgang til dokumentet og mappen. Bruk av eksisterende maler krever ikke denne tillatelsen."
+          }
+        },
+        {
+          "id": "163",
+          "key": "ACCESS_PROCESS_DOCUMENT",
+          "label": {
+            "en": "Process document",
+            "no": "Dokument prosesering"
+          },
+          "effect": {
+            "en": "Covers processing a document in its workflow. Closing and publishing the document uses ID 10908.",
+            "no": "Gjelder behandling av et dokument i arbeidsflyten. Lukking og publisering av dokumentet bruker ID 10908."
+          }
+        },
+        {
+          "id": "10908",
+          "key": "CLOSE_PROCESS_DOCUMENT",
+          "label": {
+            "en": "Close documents",
+            "no": "Lukke dokumenter"
+          },
+          "effect": {
+            "en": "Can close a document workflow and publish the document.",
+            "no": "Kan avslutte arbeidsflyten og publisere dokumentet."
+          }
+        },
+        {
+          "id": "62",
+          "key": "ACCESS_SEE_ALL_DOCUMENTS",
+          "label": {
+            "en": "See all documents",
+            "no": "Se alle dokumenter"
+          },
+          "effect": {
+            "en": "Extends visibility to documents and document versions regardless of form roles. Library, folder and lifecycle checks still apply.",
+            "no": "Gir innsyn i dokumenter og dokumentversjoner uavhengig av skjemaroller. Bibliotek, mapper og dokumentstatus har fortsatt egne tilgangskontroller."
+          }
+        }
+      ]
+    },
+    {
+      "key": "case-management",
+      "label": {
+        "en": "Case Management",
+        "no": "Saksbehandling"
+      },
+      "roles": [
+        {
+          "id": "230",
+          "key": "MENU_CASE_MESSAGES",
+          "label": {
+            "en": "Message Cases",
+            "no": "Tilgang til Meldingsarkiv"
+          },
+          "effect": {
+            "en": "Opens the message archive in Cases. For processing a message, check ID 55.",
+            "no": "Åpner meldingsarkivet under Saker. Sjekk ID 55 for å behandle en melding."
+          }
+        },
+        {
+          "id": "231",
+          "key": "MENU_CASE_ACTION",
+          "label": {
+            "en": "Action Cases",
+            "no": "Tilgang til Tiltaksarkiv"
+          },
+          "effect": {
+            "en": "Opens the actions archive in Cases. For processing an action, check ID 160.",
+            "no": "Åpner tiltaksarkivet under Saker. Sjekk ID 160 for å behandle et tiltak."
+          }
+        },
+        {
+          "id": "232",
+          "key": "MENU_CASE_HEARING",
+          "label": {
+            "en": "Hearing Cases",
+            "no": "Tilgang til Høringsarkiv"
+          },
+          "effect": {
+            "en": "Opens the hearings archive in Cases. For processing a hearing, check ID 164.",
+            "no": "Åpner høringsarkivet under Saker. Sjekk ID 164 for å behandle en høring."
+          }
+        },
+        {
+          "id": "233",
+          "key": "MENU_CASE_AUDIT",
+          "label": {
+            "en": "Audit Cases",
+            "no": "Tilgang til Revisjonsarkiv"
+          },
+          "effect": {
+            "en": "Opens the audits archive in Cases. Check ID 10906 for visibility across audits.",
+            "no": "Åpner revisjonsarkivet under Saker. Sjekk ID 10906 for innsyn i alle revisjoner."
+          }
+        },
+        {
+          "id": "234",
+          "key": "MENU_CASE_DOCUMENT",
+          "label": {
+            "en": "Document Cases",
+            "no": "Tilgang til Dokumentarkiv"
+          },
+          "effect": {
+            "en": "Opens document cases in the case archive. For browsing library folders, check ID 10600.",
+            "no": "Åpner dokumentsaker i saksarkivet. Sjekk ID 10600 for å bla i bibliotekmapper."
+          }
+        },
+        {
+          "id": "110",
+          "key": "MENU_CASE_BOARD",
+          "label": {
+            "en": "Caseboard",
+            "no": "Sakstavle"
+          },
+          "effect": {
+            "en": "Opens the case board to follow work by status. Changing a case still depends on its workflow and the user’s processing permissions.",
+            "no": "Åpner sakstavlen for å følge arbeidet etter status. Endringer i en sak avhenger fortsatt av arbeidsflyten og brukerens behandlingstillatelser."
+          }
+        },
+        {
+          "id": "55",
+          "key": "ACCESS_PROCESS_MESSAGE",
+          "label": {
+            "en": "Process message",
+            "no": "Behandle meldinger"
+          },
+          "effect": {
+            "en": "Lets the handler process messages, register them on behalf of others and create or change actions. Closing a message has its own check (ID 162).",
+            "no": "Lar saksbehandleren behandle meldinger, registrere på vegne av andre og opprette eller endre tiltak. Lukking av meldinger har en egen kontroll (ID 162)."
+          }
+        },
+        {
+          "id": "61",
+          "key": "ACCESS_HIDDEN_FIELDS",
+          "label": {
+            "en": "Access hidden fields in form entries",
+            "no": "Tilgang til skjulte felter i meldinger"
+          },
+          "effect": {
+            "en": "Shows hidden form fields when the user opens a message and includes them when the user can edit that message.",
+            "no": "Viser skjulte skjemafelt når brukeren åpner en melding, også ved redigering hvis brukeren har skrivetilgang."
+          }
+        },
+        {
+          "id": "162",
+          "key": "CLOSE_PROCESS_MESSAGE",
+          "label": {
+            "en": "Close message",
+            "no": "Lukk melding"
+          },
+          "effect": {
+            "en": "Allows choosing a transition to Closed when the message workflow offers it.",
+            "no": "Lar brukeren velge en overgang til lukket status når meldingens arbeidsflyt tillater det."
+          }
+        },
+        {
+          "id": "160",
+          "key": "ACCESS_PROCESS_ACTION",
+          "label": {
+            "en": "Access process action",
+            "no": "Aksess tiltaks prosess"
+          },
+          "effect": {
+            "en": "Lets the handler process actions in a workflow. Check ID 10907 for closing an action.",
+            "no": "Lar saksbehandleren behandle tiltak i en arbeidsflyt. Sjekk ID 10907 for å lukke et tiltak."
+          }
+        },
+        {
+          "id": "10907",
+          "key": "CLOSE_PROCESS_ACTION",
+          "label": {
+            "en": "Close actions",
+            "no": "Lukke tiltak"
+          },
+          "effect": {
+            "en": "Allows closing an action when its workflow offers a closing transition. Other case types have separate close permissions.",
+            "no": "Tillater lukking av et tiltak når arbeidsflyten har en overgang til lukket status. Andre sakstyper har egne tillatelser for lukking."
+          }
+        },
+        {
+          "id": "165",
+          "key": "ACCESS_PROCESS_AUDIT",
+          "label": {
+            "en": "Process audit",
+            "no": "Prossesering av revisjon"
+          },
+          "effect": {
+            "en": "Lets the handler process an audit. Check ID 10906 for visibility across all audits and ID 10910 for closing an audit.",
+            "no": "Lar saksbehandleren behandle en revisjon. Sjekk ID 10906 for innsyn i alle revisjoner og ID 10910 for å lukke en revisjon."
+          }
+        },
+        {
+          "id": "10910",
+          "key": "CLOSE_PROCESS_AUDIT",
+          "label": {
+            "en": "Close audits",
+            "no": "Lukke revisjoner"
+          },
+          "effect": {
+            "en": "Allows closing an audit when the workflow offers that transition. Check ID 165 for processing the audit.",
+            "no": "Tillater lukking av en revisjon når arbeidsflyten har en slik overgang. Sjekk ID 165 for behandling av revisjonen."
+          }
+        },
+        {
+          "id": "164",
+          "key": "ACCESS_PROCESS_HEARING",
+          "label": {
+            "en": "Process hearing",
+            "no": "Prossesering av høring"
+          },
+          "effect": {
+            "en": "Covers handling a hearing as it moves through its workflow. Check ID 10909 for closure.",
+            "no": "Gjelder behandling av en høring i arbeidsflyten. Sjekk ID 10909 for å avslutte høringen."
+          }
+        },
+        {
+          "id": "10909",
+          "key": "CLOSE_PROCESS_HEARING",
+          "label": {
+            "en": "Close hearings",
+            "no": "Lukke høringer"
+          },
+          "effect": {
+            "en": "Allows completing a hearing through a closing transition in its workflow.",
+            "no": "Lar brukeren avslutte en høring via en overgang til lukket status i arbeidsflyten."
+          }
+        },
+        {
+          "id": "161",
+          "key": "DELETE_PROCESS_CASE",
+          "label": {
+            "en": "Delete case",
+            "no": "Slett sak"
+          },
+          "effect": {
+            "en": "Allows deleting a case where deletion is available. To complete a case and keep it in the archive, use the relevant close permission.",
+            "no": "Tillater sletting av en sak der sletting er tilgjengelig. For å avslutte saken og beholde den i arkivet bruker du tillatelsen for lukking av riktig sakstype."
+          }
+        },
+        {
+          "id": "57",
+          "key": "ACCESS_SEE_ALL_MESSAGES",
+          "label": {
+            "en": "See all messages",
+            "no": "Se alle meldinger"
+          },
+          "effect": {
+            "en": "Shows messages regardless of form roles. Actions, hearings, audits and documents each have their own visibility permission.",
+            "no": "Viser meldinger uavhengig av skjemaroller. Tiltak, høringer, revisjoner og dokumenter har hver sin tillatelse for innsyn."
+          }
+        },
+        {
+          "id": "10904",
+          "key": "ACCESS_SEE_ALL_ACTIONS",
+          "label": {
+            "en": "See all actions",
+            "no": "Se alle tiltak"
+          },
+          "effect": {
+            "en": "Extends visibility to all actions. Check ID 160 separately for processing them.",
+            "no": "Utvider innsynet til alle tiltak. Sjekk ID 160 for å behandle tiltakene."
+          }
+        },
+        {
+          "id": "10905",
+          "key": "ACCESS_SEE_ALL_HEARINGS",
+          "label": {
+            "en": "See all hearings",
+            "no": "Se alle høringer"
+          },
+          "effect": {
+            "en": "Extends visibility to all hearings. Processing hearings uses ID 164.",
+            "no": "Utvider innsynet til alle høringer. Behandling av høringer bruker ID 164."
+          }
+        },
+        {
+          "id": "10906",
+          "key": "ACCESS_SEE_ALL_REVISIONS",
+          "label": {
+            "en": "See all audits",
+            "no": "Se alle revisjoner"
+          },
+          "effect": {
+            "en": "Extends visibility to all audits. The word REVISIONS in the key refers to audits here. Document versions use ID 62.",
+            "no": "Utvider innsynet til alle revisjoner. Her gjelder tillatelsen revisjonssaker. Dokumentversjoner bruker ID 62."
+          }
+        },
+        {
+          "id": "88",
+          "key": "ACCESS_SEE_OTHER_USERS_CASES",
+          "label": {
+            "en": "See other users cases",
+            "no": "Se andre brukeres saker"
+          },
+          "effect": {
+            "en": "Makes other people’s cases visible where the case list checks this role. For broad access to one case type, check the separate “see all” roles.",
+            "no": "Gjør andres saker synlige der sakslisten bruker denne rollen. Se de egne «Se alle»-rollene for utvidet innsyn i én sakstype."
+          }
+        },
+        {
+          "id": "58",
+          "key": "ACCESS_EDIT_OTHER_USERS_MESSAGE",
+          "label": {
+            "en": "Edit other users message",
+            "no": "Rediger andre brukeres melding"
+          },
+          "effect": {
+            "en": "Allows editing messages registered by other people. Check the message status and the person’s visibility if editing is unavailable.",
+            "no": "Gir adgang til å redigere meldinger registrert av andre. Sjekk meldingsstatus og innsyn hvis redigering er utilgjengelig."
+          }
+        },
+        {
+          "id": "81",
+          "key": "ACCESS_MOVE_MESSAGE",
+          "label": {
+            "en": "Move message",
+            "no": "Flytt melding"
+          },
+          "effect": {
+            "en": "Moves a message the person can already edit. Check write access first if the move action is missing.",
+            "no": "Lar brukeren flytte en melding som vedkommende allerede kan redigere. Sjekk skrivetilgangen hvis valget mangler."
+          }
+        },
+        {
+          "id": "10500",
+          "key": "CASE_TASK_CREATE",
+          "label": {
+            "en": "Create case tasks",
+            "no": "Opprett saksoppgaver"
+          },
+          "effect": {
+            "en": "Task creation on an open case follows the user's existing write access to that case. Assigning this role alone grants no additional access.",
+            "no": "Oppretting av oppgaver i en åpen sak følger brukerens skrivetilgang til saken. Denne rollen alene gir ingen ekstra tilgang."
+          }
+        }
+      ]
+    },
+    {
+      "key": "messaging-routing",
+      "label": {
+        "en": "Messaging & Routing",
+        "no": "Meldinger og ruting"
+      },
+      "roles": [
+        {
+          "id": "53",
+          "key": "ACCESS_CREATE_MESSAGE",
+          "label": {
+            "en": "Create / Edit message",
+            "no": "Lage / Endre melding"
+          },
+          "effect": {
+            "en": "Lets a user create and edit messages in their own department. Check ID 58 for changing someone else’s message.",
+            "no": "Lar brukeren opprette og endre meldinger i egen avdeling. Sjekk ID 58 for å endre en annens melding."
+          }
+        },
+        {
+          "id": "50",
+          "key": "BEHAVIOUR_DEFAULT_MESSAGE_RECEIVER",
+          "label": {
+            "en": "Default message receiver",
+            "no": "Standard meldingsmottaker"
+          },
+          "effect": {
+            "en": "Routes new unassigned messages from the department to this person’s inbox. Check the departments selected for the assignment.",
+            "no": "Sender nye meldinger uten saksbehandler fra avdelingen til brukerens innboks. Sjekk hvilke avdelinger som er valgt for tildelingen."
+          },
+          "scope": "assignment"
+        },
+        {
+          "id": "51",
+          "key": "BEHAVIOUR_DEFAULT_POSSIBLE_MESSAGE_RECEIVER",
+          "label": {
+            "en": "Default possible message receiver",
+            "no": "Standard mulig meldingsmottaker"
+          },
+          "effect": {
+            "en": "Makes the person a candidate when someone chooses a message recipient. Use ID 50 for automatic receipt of unassigned messages.",
+            "no": "Gjør personen valgbar som meldingsmottaker. Bruk ID 50 for automatisk mottak av meldinger uten saksbehandler."
+          },
+          "scope": "assignment"
+        },
+        {
+          "id": "52",
+          "key": "BEHAVIOUR_DEFAULT_POSSIBLE_INFORMATION_RECEIVER",
+          "label": {
+            "en": "Default possible information receiver",
+            "no": "Standard mulig informasjonsmottaker"
+          },
+          "effect": {
+            "en": "Makes the person available as an information recipient. Use this when a colleague should be kept informed about a message.",
+            "no": "Gjør personen valgbar som informasjonsmottaker. Bruk denne når en kollega skal holdes orientert om en melding."
+          },
+          "scope": "assignment"
+        }
+      ]
+    },
+    {
+      "key": "dashboard-permissions",
+      "label": {
+        "en": "Dashboard Permissions",
+        "no": "Dashbordtillatelser"
+      },
+      "roles": [
+        {
+          "id": "120",
+          "key": "DASHBOARD_CREATE_PERMISSION",
+          "label": {
+            "en": "Create Dashboards",
+            "no": "Nytt Dashbord"
+          },
+          "effect": {
+            "en": "Creates a new dashboard. Check ID 121 for making later changes.",
+            "no": "Oppretter et nytt dashbord. Sjekk ID 121 for senere endringer."
+          }
+        },
+        {
+          "id": "121",
+          "key": "DASHBOARD_UPDATE_PERMISSION",
+          "label": {
+            "en": "Update Dashboards",
+            "no": "Oppdater Dashbord"
+          },
+          "effect": {
+            "en": "Allows changes to an existing dashboard, such as adjusting its layout.",
+            "no": "Tillater endringer på et eksisterende dashbord, for eksempel å tilpasse oppsettet."
+          }
+        },
+        {
+          "id": "122",
+          "key": "DASHBOARD_DELETE_PERMISSION",
+          "label": {
+            "en": "Delete Dashboards",
+            "no": "Slett Dashbord"
+          },
+          "effect": {
+            "en": "Allows deleting a dashboard. Removing a single component is an edit to the dashboard.",
+            "no": "Tillater sletting av et helt dashbord. Å fjerne én komponent er en endring på dashbordet."
+          }
+        },
+        {
+          "id": "1901",
+          "key": "REVISION_DASHBOARD_CREATE",
+          "label": {
+            "en": "Access to create Revision dashboard",
+            "no": "Tilgang til å lage Revisjonsdashbord"
+          },
+          "effect": {
+            "en": "Allows creating revision dashboards. The revision dashboard editor also accepts this permission for updates.",
+            "no": "Lar brukeren opprette revisjonsdashbord. Tillatelsen gir også adgang til å oppdatere dem."
+          }
+        },
+        {
+          "id": "1902",
+          "key": "REVISION_DASHBOARD_UPDATE",
+          "label": {
+            "en": "Access to update Revision dashboard",
+            "no": "Tilgang til å oppdatere Revisjonsdashbord"
+          },
+          "effect": {
+            "en": "Allows updating revision dashboards. The editor also accepts this permission when creating one.",
+            "no": "Lar brukeren oppdatere revisjonsdashbord. Tillatelsen gir også adgang til å opprette dem."
+          }
+        },
+        {
+          "id": "1903",
+          "key": "REVISION_DASHBOARD_DELETE",
+          "label": {
+            "en": "Access to delete Revision dashboard",
+            "no": "Tilgang til å slette Revisjonsdashbord"
+          },
+          "effect": {
+            "en": "Covers deleting a revision dashboard. For a regular dashboard, see ID 122.",
+            "no": "Gjelder sletting av et revisjonsdashbord. Se ID 122 for et vanlig dashbord."
+          }
+        },
+        {
+          "id": "124",
+          "key": "DASHBOARD_ADD_GENERAL_COMPONENT",
+          "label": {
+            "en": "Create dashboard general components",
+            "no": "Lage Delte dashboard komponenter"
+          },
+          "effect": {
+            "en": "Allows adding general components to a dashboard. Check the separate permission to edit the dashboard itself.",
+            "no": "Tillater å legge til generelle komponenter på et dashbord. Sjekk også tillatelsen for å redigere selve dashbordet."
+          }
+        }
+      ]
+    },
+    {
+      "key": "questionnaires",
+      "label": {
+        "en": "Questionnaires",
+        "no": "Spørreskjemaer"
+      },
+      "roles": [
+        {
+          "id": "902",
+          "key": "ACCESS_SEE_ALL_QUESTIONNAIRES",
+          "label": {
+            "en": "See all questionnaire entries",
+            "no": "Se alle spørreskjemabesvarelser"
+          },
+          "effect": {
+            "en": "Can view all questionnaire entries in this organization, regardless of activity participation. Does not grant editing access.",
+            "no": "Kan se alle spørreskjemabesvarelser i organisasjonen, uavhengig av deltakelse i aktiviteten. Gir ikke tilgang til redigering."
+          }
+        },
+        {
+          "id": "59",
+          "key": "ACCESS_EDIT_OTHER_USERS_QUESTIONNAIRE",
+          "label": {
+            "en": "Edit other users questionnaire",
+            "no": "Rediger andre brukeres spørreskjema"
+          },
+          "effect": {
+            "en": "Allows editing other users’ questionnaires. Answering on someone’s behalf uses ID 60.",
+            "no": "Tillater redigering av andre brukeres spørreskjemaer. Å svare på vegne av andre bruker ID 60."
+          }
+        },
+        {
+          "id": "60",
+          "key": "ACCESS_CREATE_OTHER_USERS_QUESTIONNAIRE",
+          "label": {
+            "en": "Answer other users questionnaires",
+            "no": "Svar på andre brukeres spørreskjema"
+          },
+          "effect": {
+            "en": "Allows submitting an answer on behalf of another person. Use ID 59 for editing the questionnaire.",
+            "no": "Gir adgang til å svare på vegne av en annen person. Bruk ID 59 for å redigere spørreskjemaet."
+          }
+        },
+        {
+          "id": "900",
+          "key": "QUESTIONNAIRE_DELETE_PERMISSION",
+          "label": {
+            "en": "Can delete questionnaires",
+            "no": "Kan slette spørreskjemaer"
+          },
+          "effect": {
+            "en": "Allows deleting a questionnaire. Check ID 902 if the goal is to review responses across the organization.",
+            "no": "Tillater sletting av et spørreskjema. Sjekk ID 902 hvis målet er å se besvarelser på tvers av virksomheten."
+          }
+        }
+      ]
+    },
+    {
+      "key": "marketplace-publisher",
+      "label": {
+        "en": "Marketplace & Publisher",
+        "no": "Markedsplass og utgiver"
+      },
+      "roles": [
+        {
+          "id": "140",
+          "key": "MENU_MARKETPLACE",
+          "label": {
+            "en": "Marketplace",
+            "no": "Markedsplass"
+          },
+          "effect": {
+            "en": "Opens the Marketplace to browse packages. Purchasing and importing packages have separate roles.",
+            "no": "Åpner markedsplassen for å bla i pakker. Kjøp og import av pakker har egne roller."
+          },
+          "features": [
+            "MARKETPLACE"
+          ]
+        },
+        {
+          "id": "141",
+          "key": "MARKETPLACE_PURCHASE",
+          "label": {
+            "en": "Marketplace purchase",
+            "no": "Markedsplass kjøp"
+          },
+          "effect": {
+            "en": "Allows buying packages in the Marketplace. Check ID 142 to bring the content into the organization.",
+            "no": "Tillater kjøp av pakker på markedsplassen. Sjekk ID 142 for å hente innholdet inn i virksomheten."
+          },
+          "features": [
+            "MARKETPLACE"
+          ]
+        },
+        {
+          "id": "142",
+          "key": "MARKETPLACE_IMPORT",
+          "label": {
+            "en": "Marketplace import",
+            "no": "Importer fra markedsplassen"
+          },
+          "effect": {
+            "en": "Allows importing Marketplace content into the organization. Purchase permission is separate.",
+            "no": "Tillater import av innhold fra markedsplassen til virksomheten. Kjøp har en egen tillatelse."
+          },
+          "features": [
+            "MARKETPLACE"
+          ]
+        },
+        {
+          "id": "130",
+          "key": "MENU_PUBLISHER",
+          "label": {
+            "en": "Publisher menu",
+            "no": "Meny for publisering"
+          },
+          "effect": {
+            "en": "Opens Publisher to work with packages for the Marketplace. Choose the specific package actions separately.",
+            "no": "Åpner publiseringsområdet for pakker til markedsplassen. Velg egne tillatelser for handlingene på pakkene."
+          },
+          "features": [
+            "MARKETPLACE"
+          ]
+        },
+        {
+          "id": "131",
+          "key": "PUBLISHER_UPDATE_PERMISSION",
+          "label": {
+            "en": "Update publisher",
+            "no": "Oppdater forlegger"
+          },
+          "effect": {
+            "en": "Allows editing the publisher’s settings. Package content and publication use separate roles.",
+            "no": "Tillater endring av utgiverens innstillinger. Pakkeinnhold og publisering har egne roller."
+          },
+          "features": [
+            "MARKETPLACE"
+          ]
+        },
+        {
+          "id": "132",
+          "key": "PUBLISHER_CREATE_PACKAGE_PERMISSION",
+          "label": {
+            "en": "Create publisher package",
+            "no": "Lag innholdspakke"
+          },
+          "effect": {
+            "en": "Allows starting a new package in Publisher. Check ID 134 for publishing it to the Marketplace.",
+            "no": "Lar brukeren opprette en ny pakke i publiseringsområdet. Sjekk ID 134 for å publisere på markedsplassen."
+          },
+          "features": [
+            "MARKETPLACE"
+          ],
+          "module": true
+        },
+        {
+          "id": "133",
+          "key": "PUBLISHER_UPDATE_PACKAGE_PERMISSION",
+          "label": {
+            "en": "Update publisher package",
+            "no": "Oppdater forlegger pakke"
+          },
+          "effect": {
+            "en": "Allows changing an existing publisher package before publication.",
+            "no": "Tillater endring av en eksisterende pakke før publisering."
+          },
+          "features": [
+            "MARKETPLACE"
+          ],
+          "module": true
+        },
+        {
+          "id": "134",
+          "key": "PUBLISHER_PUBLISH_PERMISSION",
+          "label": {
+            "en": "Publish right",
+            "no": "Publiser"
+          },
+          "effect": {
+            "en": "Allows publishing a prepared package to the Marketplace. Check who should make content available to others.",
+            "no": "Tillater publisering av en klargjort pakke på markedsplassen. Vurder hvem som skal kunne gjøre innholdet tilgjengelig for andre."
+          },
+          "features": [
+            "MARKETPLACE"
+          ],
+          "module": true
+        }
+      ]
+    },
+    {
+      "key": "integrations",
+      "label": {
+        "en": "Integrations",
+        "no": "Integrasjoner"
+      },
+      "roles": [
+        {
+          "id": "150",
+          "key": "MENU_INTEGRATIONS",
+          "label": {
+            "en": "Integrations",
+            "no": "Integrasjoner"
+          },
+          "effect": {
+            "en": "Opens Integrations. The role list hides this entry when the tenant has no features. The available connections depend on the tenant setup.",
+            "no": "Åpner Integrasjoner. Rollelisten skjuler valget hvis virksomheten ikke har noen funksjoner. Oppsettet avgjør hvilke tilkoblinger som vises."
+          },
+          "anyFeature": true
+        },
+        {
+          "id": "151",
+          "key": "INTEGRATIONS_UPDATE",
+          "label": {
+            "en": "Integration update",
+            "no": "Integrasjons oppdateringer"
+          },
+          "effect": {
+            "en": "Allows changes to integration settings. The role list hides it when the tenant has no features. Check ID 150 for the menu and the relevant service for availability.",
+            "no": "Tillater endringer i integrasjonsinnstillingene. Rollelisten skjuler valget hvis virksomheten ikke har noen funksjoner. Sjekk ID 150 for menyen og om den aktuelle tjenesten er tilgjengelig."
+          },
+          "anyFeature": true
+        }
+      ]
+    },
+    {
+      "key": "provisioning",
+      "label": {
+        "en": "Provisioning (SCIM)",
+        "no": "Provisjonering (SCIM)"
+      },
+      "roles": [
+        {
+          "id": "1300",
+          "key": "PROVISIONING_CREATE",
+          "label": {
+            "en": "Provisioning (SCIM) Can create users",
+            "no": "Provisioning (SCIM) Kan opprette en bruker"
+          },
+          "effect": {
+            "en": "Lets a provisioning client create QM+ accounts through SCIM. Choose this for the integration identity that creates users.",
+            "no": "Lar en integrasjonsklient opprette QM+-kontoer via SCIM. Velg denne for identiteten som oppretter brukere."
+          },
+          "features": [
+            "SCIM",
+            "PROVISIONING"
+          ]
+        },
+        {
+          "id": "1301",
+          "key": "PROVISIONING_UPDATE",
+          "label": {
+            "en": "Provisioning (SCIM) Can update users",
+            "no": "Provisioning (SCIM) Kan oppdatere en bruker"
+          },
+          "effect": {
+            "en": "Lets a SCIM client change an existing user, for example when contact details change in the directory.",
+            "no": "Lar en SCIM-klient endre en eksisterende bruker, for eksempel når kontaktopplysningene endres i katalogen."
+          },
+          "features": [
+            "SCIM",
+            "PROVISIONING"
+          ]
+        },
+        {
+          "id": "1302",
+          "key": "PROVISIONING_DELETE",
+          "label": {
+            "en": "Provisioning (SCIM) Can delete users",
+            "no": "Provisioning (SCIM) Kan slette en bruker"
+          },
+          "effect": {
+            "en": "Allows a SCIM client to request removal of a user through the directory integration. Check the integration’s removal settings before assigning it.",
+            "no": "Lar en SCIM-klient be om å fjerne en bruker via katalogintegrasjonen. Sjekk integrasjonens innstillinger for fjerning før tildeling."
+          },
+          "features": [
+            "SCIM",
+            "PROVISIONING"
+          ]
+        },
+        {
+          "id": "1303",
+          "key": "PROVISIONING_SEARCH",
+          "label": {
+            "en": "Provisioning (SCIM) Can search for users",
+            "no": "Provisioning (SCIM) Kan søke etter brukere"
+          },
+          "effect": {
+            "en": "Lets a SCIM client find users and retrieve an existing account, for example to match a directory entry before an update.",
+            "no": "Lar en SCIM-klient søke etter brukere og hente en konto, for eksempel for å finne riktig katalogoppføring før oppdatering."
+          },
+          "features": [
+            "SCIM",
+            "PROVISIONING"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "chat",
+      "label": {
+        "en": "Chat",
+        "no": "Chat"
+      },
+      "roles": [
+        {
+          "id": "300",
+          "key": "CHAT_CHANNEL_CREATE",
+          "label": {
+            "en": "Can create Chat channels",
+            "no": "Kan lage Chat kanaler"
+          },
+          "effect": {
+            "en": "Starts a channel for a group conversation, for example a department discussion. Check ID 302 for inviting more people.",
+            "no": "Oppretter en kanal for en gruppesamtale, for eksempel en diskusjon i avdelingen. Sjekk ID 302 for å invitere flere."
+          },
+          "features": [
+            "CHAT"
+          ]
+        },
+        {
+          "id": "301",
+          "key": "CHAT_CHANNEL_UPDATE",
+          "label": {
+            "en": "Can update Chat channels",
+            "no": "Kan oppdatere Chat kanaler"
+          },
+          "effect": {
+            "en": "Covers editing the settings of an existing chat channel.",
+            "no": "Gjelder endring av innstillingene for en eksisterende chattekanal."
+          },
+          "features": [
+            "CHAT"
+          ]
+        },
+        {
+          "id": "302",
+          "key": "CHAT_CHANNEL_INVITE_USERS",
+          "label": {
+            "en": "Can invite users to channel",
+            "no": "Kan invitere brukere til kanal"
+          },
+          "effect": {
+            "en": "Covers inviting additional participants to a chat channel.",
+            "no": "Gjelder invitasjon av flere deltakere til en chattekanal."
+          },
+          "features": [
+            "CHAT"
+          ]
+        },
+        {
+          "id": "303",
+          "key": "CHAT_CHANNEL_DELETE",
+          "label": {
+            "en": "Can delete Chat channels",
+            "no": "Kan slette Chat-kanaler"
+          },
+          "effect": {
+            "en": "Covers deleting a chat channel as a whole.",
+            "no": "Gjelder sletting av en hel chattekanal."
+          },
+          "features": [
+            "CHAT"
+          ]
+        },
+        {
+          "id": "304",
+          "key": "CONVERSATION_SEARCH",
+          "aliases": [
+            "CHAT_CHANNEL_SEARCH"
+          ],
+          "label": {
+            "en": "Can search for Chat channels",
+            "no": "Kan søke etter chattekanaler"
+          },
+          "effect": {
+            "en": "Finds channels in the chat directory. Use ID 305 to look up a particular channel and ID 324 to search direct conversations.",
+            "no": "Finner kanaler i kanaloversikten. Bruk ID 305 for å slå opp en bestemt kanal og ID 324 for å søke etter samtaler med direktemeldinger."
+          },
+          "features": [
+            "CHAT"
+          ]
+        },
+        {
+          "id": "305",
+          "key": "CHAT_CHANNEL_GET",
+          "label": {
+            "en": "Can retrieve Chat channel information",
+            "no": "Kan hente Chat-kanalinformasjon"
+          },
+          "effect": {
+            "en": "Covers looking up information about a particular chat channel.",
+            "no": "Gjelder oppslag av informasjon om en bestemt chattekanal."
+          },
+          "features": [
+            "CHAT"
+          ]
+        },
+        {
+          "id": "320",
+          "key": "CHAT_DIRECT_MESSAGE_CHANNEL_CREATE",
+          "label": {
+            "en": "Can create direct message chat",
+            "no": "Kan opprette direktemeldingchat"
+          },
+          "effect": {
+            "en": "Starts a direct conversation with selected people. To create a chat channel, check ID 300.",
+            "no": "Starter en samtale med direktemeldinger til utvalgte personer. Sjekk ID 300 for å opprette en chattekanal."
+          },
+          "features": [
+            "CHAT"
+          ]
+        },
+        {
+          "id": "321",
+          "key": "CHAT_DIRECT_MESSAGE_CHANNEL_UPDATE",
+          "label": {
+            "en": "Can update direct message chat",
+            "no": "Kan oppdatere direktemeldingchat"
+          },
+          "effect": {
+            "en": "Covers updating an existing direct message conversation.",
+            "no": "Gjelder endring av en eksisterende samtale med direktemeldinger."
+          },
+          "features": [
+            "CHAT"
+          ]
+        },
+        {
+          "id": "322",
+          "key": "CHAT_DIRECT_MESSAGE_CHANNEL_INVITE_USERS",
+          "label": {
+            "en": "Can invite users to direct message chat",
+            "no": "Kan invitere brukere til direktemeldingchat"
+          },
+          "effect": {
+            "en": "Covers inviting more people to an existing direct message conversation.",
+            "no": "Gjelder invitasjon av flere personer til en eksisterende samtale med direktemeldinger."
+          },
+          "features": [
+            "CHAT"
+          ]
+        },
+        {
+          "id": "323",
+          "key": "CHAT_DIRECT_MESSAGE_CHANNEL_DELETE",
+          "label": {
+            "en": "Can delete direct message chat",
+            "no": "Kan slette direktemeldingchat"
+          },
+          "effect": {
+            "en": "Covers deleting an entire direct message conversation.",
+            "no": "Gjelder sletting av en hel samtale med direktemeldinger."
+          },
+          "features": [
+            "CHAT"
+          ]
+        },
+        {
+          "id": "324",
+          "key": "CHAT_DIRECT_MESSAGE_CHANNEL_SEARCH",
+          "label": {
+            "en": "Can search direct message chat channels",
+            "no": "Kan søke direktemeldings-chatkanaler"
+          },
+          "effect": {
+            "en": "Covers finding direct message conversations in chat.",
+            "no": "Gjelder søk etter samtaler med direktemeldinger i chatten."
+          },
+          "features": [
+            "CHAT"
+          ]
+        },
+        {
+          "id": "325",
+          "key": "CHAT_DIRECT_MESSAGE_CHANNEL_GET",
+          "label": {
+            "en": "Can retrieve direct Chat channel information",
+            "no": "Kan hente direkte Chat-kanalinformasjon"
+          },
+          "effect": {
+            "en": "Covers looking up information about one direct message conversation.",
+            "no": "Gjelder oppslag av informasjon om en bestemt samtale med direktemeldinger."
+          },
+          "features": [
+            "CHAT"
+          ]
+        },
+        {
+          "id": "340",
+          "key": "CHAT_USER_CREATE",
+          "label": {
+            "en": "Create chat users",
+            "no": "Opprett chatbrukere"
+          },
+          "effect": {
+            "en": "Creates a user record in the chat service. For creating a QM+ account in Users, see ID 1.",
+            "no": "Oppretter en bruker i chattjenesten. Se ID 1 for å opprette en QM+-konto i Brukere."
+          },
+          "features": [
+            "CHAT"
+          ]
+        },
+        {
+          "id": "341",
+          "key": "CHAT_USER_UPDATE",
+          "label": {
+            "en": "Update chat users",
+            "no": "Oppdater chatbrukere"
+          },
+          "effect": {
+            "en": "Covers updating an existing user's details in the chat service.",
+            "no": "Gjelder endring av brukeropplysninger for en eksisterende chatbruker."
+          },
+          "features": [
+            "CHAT"
+          ]
+        },
+        {
+          "id": "342",
+          "key": "CHAT_USER_DELETE",
+          "label": {
+            "en": "Delete chat users",
+            "no": "Slett chatbrukere"
+          },
+          "effect": {
+            "en": "Deletes a user record from the chat service. For archiving the chat user, see ID 345.",
+            "no": "Sletter brukeren fra chattjenesten. Se ID 345 for å arkivere chatbrukeren."
+          },
+          "features": [
+            "CHAT"
+          ]
+        },
+        {
+          "id": "343",
+          "key": "CHAT_USER_SEARCH",
+          "label": {
+            "en": "Search for chat users",
+            "no": "Søk etter chatbrukere"
+          },
+          "effect": {
+            "en": "Finds people in the chat directory. ID 344 retrieves the details of an individual profile.",
+            "no": "Finner personer i chattjenestens brukerkatalog. ID 344 henter opplysninger om én bestemt chatprofil."
+          },
+          "features": [
+            "CHAT"
+          ]
+        },
+        {
+          "id": "344",
+          "key": "CHAT_USER_GET",
+          "label": {
+            "en": "View chat user information",
+            "no": "Se informasjon om chatbrukere"
+          },
+          "effect": {
+            "en": "Covers retrieving the chat profile of a particular user.",
+            "no": "Gjelder oppslag av chatprofilen til en bestemt bruker."
+          },
+          "features": [
+            "CHAT"
+          ]
+        },
+        {
+          "id": "345",
+          "key": "CHAT_USER_ARCHIVE",
+          "label": {
+            "en": "Archive chat users",
+            "no": "Arkiver chatbrukere"
+          },
+          "effect": {
+            "en": "Covers marking a chat user record as archived.",
+            "no": "Gjelder arkivering av en bruker i chattjenesten."
+          },
+          "features": [
+            "CHAT"
+          ]
+        },
+        {
+          "id": "360",
+          "key": "CHAT_NOTIFICATION_SEND",
+          "label": {
+            "en": "Send chat notifications",
+            "no": "Send chatvarsler"
+          },
+          "effect": {
+            "en": "Sends notifications through the chat service. For inviting people to a channel, see ID 302.",
+            "no": "Sender varsler gjennom chattjenesten. Se ID 302 for å invitere personer til en kanal."
+          },
+          "features": [
+            "CHAT"
+          ]
+        },
+        {
+          "id": "370",
+          "key": "CHAT_USER_TYPE_GET",
+          "label": {
+            "en": "View chat user types",
+            "no": "Se chatbrukertyper"
+          },
+          "effect": {
+            "en": "Looks up user type information in the chat service. For editing shared user types in Admin, see ID 3.",
+            "no": "Henter opplysninger om brukertyper i chattjenesten. Se ID 3 for å redigere felles brukertyper i Administrator."
+          },
+          "features": [
+            "CHAT"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "case-email",
+      "label": {
+        "en": "Case email",
+        "no": "E-post på saker"
+      },
+      "roles": [
+        {
+          "id": "10700",
+          "key": "MAIL_READ",
+          "label": {
+            "en": "Read connected mail",
+            "no": "Les tilkoblet e-post"
+          },
+          "effect": {
+            "en": "Lets the user read connected mail and see saved correspondence on cases they can access.",
+            "no": "Lar brukeren lese tilkoblet e-post og se lagret korrespondanse i saker vedkommende har tilgang til."
+          },
+          "features": [
+            "MAIL"
+          ]
+        },
+        {
+          "id": "10701",
+          "key": "CASE_EMAIL_ATTACH",
+          "label": {
+            "en": "Save email on cases",
+            "no": "Lagre e-post på saker"
+          },
+          "effect": {
+            "en": "Allows saving an email from a connected mailbox on an accessible open case. Reading connected mail is also required.",
+            "no": "Lar brukeren lagre e-post fra en tilkoblet postkasse i en åpen sak vedkommende har tilgang til. Krever også lesetilgang til e-posten."
+          },
+          "features": [
+            "MAIL"
+          ]
+        },
+        {
+          "id": "10702",
+          "key": "CASE_EMAIL_REPLY",
+          "label": {
+            "en": "Send and reply to case email",
+            "no": "Send og svar på e-post i saker"
+          },
+          "effect": {
+            "en": "Allows sending or replying to email from a case. Reading connected mail and attaching email to the case are also required.",
+            "no": "Lar brukeren sende og besvare e-post fra en sak. Krever også tillatelse til å lese tilkoblet e-post og lagre e-post i saken."
+          },
+          "features": [
+            "MAIL"
+          ]
+        },
+        {
+          "id": "10703",
+          "key": "CASE_EMAIL_REMOVE",
+          "label": {
+            "en": "Remove email from cases",
+            "no": "Fjern e-post fra saker"
+          },
+          "effect": {
+            "en": "Allows removing saved correspondence from a case. The original email stays in the mailbox.",
+            "no": "Lar brukeren fjerne lagret korrespondanse fra en sak. Den opprinnelige e-posten blir liggende i postkassen."
+          },
+          "features": [
+            "MAIL"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "mail-triage",
+      "label": {
+        "en": "Mail Triage",
+        "no": "Posttriage"
+      },
+      "roles": [
+        {
+          "id": "10000",
+          "key": "MENU_MAIL_TRIAGE",
+          "label": {
+            "en": "Mail triage",
+            "no": "Posttriage"
+          },
+          "effect": {
+            "en": "Shows Mail Triage in the menu. Reviewing proposals has a separate permission.",
+            "no": "Viser Posttriage i menyen. Gjennomgang av forslag har en egen tillatelse."
+          },
+          "features": [
+            "MAIL_TRIAGE_AGENT"
+          ]
+        },
+        {
+          "id": "10001",
+          "key": "ACCESS_MAIL_TRIAGE_REVIEW",
+          "label": {
+            "en": "Review mail triage proposals",
+            "no": "Gjennomgå post-triage forslag"
+          },
+          "effect": {
+            "en": "Allows reviewing the triage proposals for incoming mail.",
+            "no": "Gir tilgang til å gjennomgå forslag til behandling av innkommende e-post."
+          },
+          "features": [
+            "MAIL_TRIAGE_AGENT"
+          ]
+        },
+        {
+          "id": "10002",
+          "key": "BEHAVIOUR_MAIL_TRIAGE_DIGEST_RECIPIENT",
+          "label": {
+            "en": "Receive mail triage daily digest",
+            "no": "Motta daglig post-triage sammendrag"
+          },
+          "effect": {
+            "en": "Designates the user as a recipient of the daily mail triage summary.",
+            "no": "Angir brukeren som mottaker av det daglige sammendraget fra posttriage."
+          },
+          "features": [
+            "MAIL_TRIAGE_AGENT"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "inbound-email",
+      "label": {
+        "en": "Inbound Email",
+        "no": "Inngående e-post"
+      },
+      "roles": [
+        {
+          "id": "10004",
+          "key": "ACCESS_INBOUND_EMAIL_RAW",
+          "label": {
+            "en": "Access inbound email raw source",
+            "no": "Tilgang til rå innkommende e-post"
+          },
+          "effect": {
+            "en": "Lets the user inspect the original source of a received email, including the message headers.",
+            "no": "Lar brukeren se kilden til mottatt e-post, inkludert meldingshodene."
+          },
+          "features": [
+            "INBOUND_EMAIL"
+          ]
+        },
+        {
+          "id": "10005",
+          "key": "ADMIN_INBOUND_EMAIL",
+          "label": {
+            "en": "Administer inbound email",
+            "no": "Administrer innkommende e-post"
+          },
+          "effect": {
+            "en": "Covers administration of incoming email. Opening the inbox and viewing raw messages have separate permissions.",
+            "no": "Gjelder administrasjon av inngående e-post. Innboksen og visning av råmeldinger har egne tillatelser."
+          },
+          "features": [
+            "INBOUND_EMAIL"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "escalation-administration",
+      "label": {
+        "en": "Escalation administration",
+        "no": "Eskaleringsadministrasjon"
+      },
+      "roles": [
+        {
+          "id": "10200",
+          "key": "ESCALATION_ADMIN_READ",
+          "label": {
+            "en": "Read advanced escalation administration",
+            "no": "Les avansert eskaleringsadministrasjon"
+          },
+          "effect": {
+            "en": "Lets the user inspect advanced escalation settings and rules.",
+            "no": "Lar brukeren se innstillinger og regler for avansert eskalering."
+          },
+          "features": [
+            "ESCALATION_ADVANCED"
+          ]
+        },
+        {
+          "id": "10201",
+          "key": "ESCALATION_ADMIN_WRITE",
+          "label": {
+            "en": "Manage advanced escalations",
+            "no": "Administrer avanserte eskaleringer"
+          },
+          "effect": {
+            "en": "Allows viewing and changing advanced escalation rules and settings.",
+            "no": "Gir tilgang til å se og endre regler og innstillinger for avansert eskalering."
+          },
+          "features": [
+            "ESCALATION_ADVANCED"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "competence",
+      "label": {
+        "en": "Competence",
+        "no": "Kompetanse"
+      },
+      "roles": [
+        {
+          "id": "10101",
+          "key": "COMPETENCE_VIEW_OWN",
+          "label": {
+            "en": "View own competence",
+            "no": "Se egen kompetanse"
+          },
+          "effect": {
+            "en": "Lets users view their own competence passport and the records it contains.",
+            "no": "Lar brukere se sitt eget kompetansepass og registreringene i passet."
+          },
+          "features": [
+            "COMPETENCE"
+          ]
+        },
+        {
+          "id": "10102",
+          "key": "COMPETENCE_EDIT_OWN",
+          "label": {
+            "en": "Edit own competence drafts",
+            "no": "Rediger egne kompetanseutkast"
+          },
+          "effect": {
+            "en": "Lets users create and edit their own competence records when employee self-recording is enabled.",
+            "no": "Lar brukere opprette og redigere egne kompetanseregistreringer når egenregistrering er aktivert."
+          },
+          "features": [
+            "COMPETENCE"
+          ]
+        },
+        {
+          "id": "10103",
+          "key": "COMPETENCE_VIEW_TEAM",
+          "label": {
+            "en": "View team competence",
+            "no": "Se teamets kompetanse"
+          },
+          "effect": {
+            "en": "Shows competence records for people in the current department and its subdepartments.",
+            "no": "Viser kompetanseregistreringer for ansatte i gjeldende avdeling og tilhørende underavdelinger."
+          },
+          "features": [
+            "COMPETENCE"
+          ]
+        },
+        {
+          "id": "10104",
+          "key": "COMPETENCE_VIEW_ALL",
+          "label": {
+            "en": "View all competence",
+            "no": "Se all kompetanse"
+          },
+          "effect": {
+            "en": "Shows competence records across the organization. Viewing private evidence requires a separate permission.",
+            "no": "Viser kompetanseregistreringer i hele organisasjonen. Privat dokumentasjon krever en egen tillatelse."
+          },
+          "features": [
+            "COMPETENCE"
+          ]
+        },
+        {
+          "id": "10105",
+          "key": "COMPETENCE_MANAGE",
+          "label": {
+            "en": "Manage competence",
+            "no": "Administrer kompetanse"
+          },
+          "effect": {
+            "en": "Allows managing the competence module and changing its settings, including employee self-recording.",
+            "no": "Gir tilgang til å administrere kompetansemodulen og endre innstillinger, blant annet for egenregistrering."
+          },
+          "features": [
+            "COMPETENCE"
+          ]
+        },
+        {
+          "id": "10106",
+          "key": "COMPETENCE_VERIFY",
+          "label": {
+            "en": "Verify competence evidence",
+            "no": "Verifiser kompetansebevis"
+          },
+          "effect": {
+            "en": "Allows accepting or rejecting competence records under review, or asking for more evidence.",
+            "no": "Lar brukeren godkjenne eller avvise kompetanseregistreringer som er til vurdering, eller be om mer dokumentasjon."
+          },
+          "features": [
+            "COMPETENCE"
+          ]
+        },
+        {
+          "id": "10107",
+          "key": "COMPETENCE_VIEW_PRIVATE_EVIDENCE",
+          "label": {
+            "en": "View restricted competence evidence",
+            "no": "Se begrenset kompetansebevis"
+          },
+          "effect": {
+            "en": "Shows private supporting evidence on competence records the user can access.",
+            "no": "Viser privat dokumentasjon for kompetanseregistreringer som brukeren har tilgang til."
+          },
+          "features": [
+            "COMPETENCE"
+          ]
+        },
+        {
+          "id": "10108",
+          "key": "COMPETENCE_AUTHORIZE_WORK",
+          "label": {
+            "en": "Authorize work from competence",
+            "no": "Godkjenn arbeid basert på kompetanse"
+          },
+          "effect": {
+            "en": "Allows issuing, suspending or revoking work authorizations from a competence passport.",
+            "no": "Gir tilgang til å utstede, suspendere og tilbakekalle arbeidstillatelser fra et kompetansepass."
+          },
+          "features": [
+            "COMPETENCE"
+          ]
+        },
+        {
+          "id": "10109",
+          "key": "COMPETENCE_AI_INGEST",
+          "label": {
+            "en": "Use AI competence ingestion",
+            "no": "Bruk KI-import av kompetanse"
+          },
+          "effect": {
+            "en": "Lets the user import competence data with AI when self-import is enabled or the user manages competence.",
+            "no": "Lar brukeren importere kompetansedata med KI når egenimport er aktivert eller brukeren administrerer kompetanse."
+          },
+          "features": [
+            "COMPETENCE",
+            "COMPETENCE_AI_INGESTION"
+          ]
+        },
+        {
+          "id": "10110",
+          "key": "COMPETENCE_AI_QUERY",
+          "label": {
+            "en": "Use AI competence assistant",
+            "no": "Bruk KI-kompetanseassistent"
+          },
+          "effect": {
+            "en": "Lets users ask the AI assistant about competence information they can already access.",
+            "no": "Lar brukere stille KI-assistenten spørsmål om kompetanseopplysninger de har tilgang til."
+          },
+          "features": [
+            "COMPETENCE",
+            "COMPETENCE_AI_ASSISTANT"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "inventory",
+      "label": {
+        "en": "Inventory",
+        "no": "Lager"
+      },
+      "roles": [
+        {
+          "id": "1000",
+          "key": "INVENTORY_CREATE",
+          "label": {
+            "en": "Can create an inventory",
+            "no": "Kan opprette en beholdning"
+          },
+          "effect": {
+            "en": "Allows creating an inventory in the original inventory module.",
+            "no": "Lar brukeren opprette et lager i den opprinnelige lagermodulen."
+          },
+          "features": [
+            "INVENTORY"
+          ]
+        },
+        {
+          "id": "1001",
+          "key": "PRODUCT_CREATE",
+          "label": {
+            "en": "Can create a product",
+            "no": "kan opprette et element"
+          },
+          "effect": {
+            "en": "Covers adding products to the original inventory catalogue.",
+            "no": "Gjelder registrering av produkter i den opprinnelige lagerkatalogen."
+          },
+          "features": [
+            "INVENTORY"
+          ]
+        },
+        {
+          "id": "1002",
+          "key": "MEASURE_CREATE",
+          "label": {
+            "en": "Can create a measure",
+            "no": "kan lage et tiltak"
+          },
+          "effect": {
+            "en": "Covers adding units of measure such as kilograms to the original inventory catalogue.",
+            "no": "Gjelder oppretting av måleenheter som kilo i den opprinnelige lagerkatalogen. Den norske teksten i listen kan forveksles med et tiltak i en sak."
+          },
+          "features": [
+            "INVENTORY"
+          ]
+        },
+        {
+          "id": "1003",
+          "key": "MATERIAL_CREATE",
+          "label": {
+            "en": "Can create a material",
+            "no": "kan lage et materiale"
+          },
+          "effect": {
+            "en": "Covers adding material records in the original inventory module.",
+            "no": "Gjelder registrering av materialer i den opprinnelige lagermodulen."
+          },
+          "features": [
+            "INVENTORY"
+          ]
+        },
+        {
+          "id": "1004",
+          "key": "LOCATION_CREATE",
+          "label": {
+            "en": "Can create a location",
+            "no": "Du kan opprette et sted"
+          },
+          "effect": {
+            "en": "Allows adding a main storage location, such as a warehouse, in the original inventory module.",
+            "no": "Lar brukeren opprette en hovedlokasjon, for eksempel en lagerbygning, i den opprinnelige lagermodulen."
+          },
+          "features": [
+            "INVENTORY"
+          ]
+        },
+        {
+          "id": "1005",
+          "key": "LOCATION_UPDATE",
+          "label": {
+            "en": "Can update a location",
+            "no": "Du kan oppdatere et sted"
+          },
+          "effect": {
+            "en": "Defined for changing existing storage locations in the original inventory module.",
+            "no": "Gjelder endring av eksisterende lagerlokasjoner i den opprinnelige lagermodulen."
+          },
+          "features": [
+            "INVENTORY"
+          ]
+        },
+        {
+          "id": "1006",
+          "key": "MATERIAL_UPDATE",
+          "label": {
+            "en": "Can update a material",
+            "no": "Kan du oppdatere et materiale"
+          },
+          "effect": {
+            "en": "Covers editing existing material records in the original inventory module.",
+            "no": "Gjelder redigering av registrerte materialer i den opprinnelige lagermodulen."
+          },
+          "features": [
+            "INVENTORY"
+          ]
+        },
+        {
+          "id": "1007",
+          "key": "REVISION_CREATE",
+          "label": {
+            "en": "Can create a revision",
+            "no": "Kan opprette en revisjon"
+          },
+          "effect": {
+            "en": "Covers creating and updating inventory revisions in the original inventory module.",
+            "no": "Gjelder oppretting og oppdatering av lagerrevisjoner i den opprinnelige lagermodulen."
+          },
+          "features": [
+            "INVENTORY"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "inventory-v2",
+      "label": {
+        "en": "Inventory V2",
+        "no": "Lager V2"
+      },
+      "roles": [
+        {
+          "id": "10400",
+          "key": "INVENTORY_V2_VIEW",
+          "label": {
+            "en": "View Inventory V2",
+            "no": "Se Lager V2"
+          },
+          "effect": {
+            "en": "Lets users open Inventory V2 and view stock balances by item and location.",
+            "no": "Lar brukeren åpne Lager V2 og se beholdningen per vare og lokasjon."
+          },
+          "features": [
+            "INVENTORY"
+          ]
+        },
+        {
+          "id": "10401",
+          "key": "INVENTORY_V2_MANAGE_CATALOG",
+          "label": {
+            "en": "Manage Inventory V2 catalogue",
+            "no": "Administrer Lager V2-katalog"
+          },
+          "effect": {
+            "en": "Allows maintaining catalogue items and storage locations in Inventory V2.",
+            "no": "Gir tilgang til å vedlikeholde varer og lagerlokasjoner i Lager V2."
+          },
+          "features": [
+            "INVENTORY"
+          ]
+        },
+        {
+          "id": "10402",
+          "key": "INVENTORY_V2_MANAGE_STOCK",
+          "label": {
+            "en": "Manage Inventory V2 stock",
+            "no": "Administrer Lager V2-beholdning"
+          },
+          "effect": {
+            "en": "Allows recording stock movements in Inventory V2 within the assigned departments.",
+            "no": "Lar brukeren registrere lagerbevegelser i Lager V2 i tildelte avdelinger."
+          },
+          "features": [
+            "INVENTORY"
+          ],
+          "scope": "DEPARTMENT_AND_CHILDREN"
+        },
+        {
+          "id": "10403",
+          "key": "INVENTORY_VIEW_COST",
+          "label": {
+            "en": "View inventory cost",
+            "no": "Se lagerkostnad"
+          },
+          "effect": {
+            "en": "Shows the unit cost of stock items the user can view in Inventory V2.",
+            "no": "Viser enhetskostnaden for varer brukeren kan se i Lager V2."
+          },
+          "features": [
+            "INVENTORY"
+          ]
+        },
+        {
+          "id": "10404",
+          "key": "INVENTORY_VIEW_SALES_PRICE",
+          "label": {
+            "en": "View inventory sales price",
+            "no": "Se utsalgspris for lager"
+          },
+          "effect": {
+            "en": "Shows the sales price of stock items the user can view in Inventory V2.",
+            "no": "Viser utsalgsprisen for varer brukeren kan se i Lager V2."
+          },
+          "features": [
+            "INVENTORY"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "external-forms",
+      "label": {
+        "en": "External Forms",
+        "no": "Eksterne skjemaer"
+      },
+      "roles": [
+        {
+          "id": "701",
+          "key": "EXTERNAL_FORMS_CREATE",
+          "label": {
+            "en": "Access to External Forms Create",
+            "no": "Tilgang til eksterne skjemaer Opprett"
+          },
+          "effect": {
+            "en": "Creates an external form. A separate permission controls making it available to respondents (ID 704).",
+            "no": "Oppretter et eksternt skjema. Tilgjengeliggjøring for dem som skal svare, har en egen tillatelse (ID 704)."
+          },
+          "features": [
+            "EXTERNAL_FORM"
+          ]
+        },
+        {
+          "id": "702",
+          "key": "EXTERNAL_FORMS_UPDATE",
+          "label": {
+            "en": "Access to External Forms Update",
+            "no": "Tilgang til eksterne skjemaer Oppdater"
+          },
+          "effect": {
+            "en": "Changes an existing external form. Check ID 704 if the updated form also needs to be published.",
+            "no": "Endrer et eksisterende eksternt skjema. Sjekk ID 704 hvis det oppdaterte skjemaet også skal publiseres."
+          },
+          "features": [
+            "EXTERNAL_FORM"
+          ]
+        },
+        {
+          "id": "703",
+          "key": "EXTERNAL_FORMS_DELETE",
+          "label": {
+            "en": "Access to External Forms Delete",
+            "no": "Tilgang til eksterne skjemaer Slett"
+          },
+          "effect": {
+            "en": "Allows deleting an external form. Check that the selected form is the one the organization wants to remove.",
+            "no": "Tillater sletting av et eksternt skjema. Sjekk at det valgte skjemaet er det virksomheten vil fjerne."
+          },
+          "features": [
+            "EXTERNAL_FORM"
+          ]
+        },
+        {
+          "id": "704",
+          "key": "EXTERNAL_FORMS_PUBLISH",
+          "label": {
+            "en": "Access to External Forms Publish",
+            "no": "Tilgang til eksterne skjemaer Publiser"
+          },
+          "effect": {
+            "en": "Publishes an external form so it can be used by respondents. Creating the form uses ID 701.",
+            "no": "Publiserer et eksternt skjema slik at det kan fylles ut. Oppretting av skjemaet bruker ID 701."
+          },
+          "features": [
+            "EXTERNAL_FORM"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ai-features",
+      "label": {
+        "en": "AI Features",
+        "no": "AI-funksjoner"
+      },
+      "roles": [
+        {
+          "id": "800",
+          "key": "AI_DOCUMENT_SEARCH",
+          "label": {
+            "en": "Access to AI Document Search",
+            "no": "Tilgang til KI Document Søk"
+          },
+          "effect": {
+            "en": "Covers searching documents by meaning. Results still depend on which documents the user can open.",
+            "no": "Gjelder søk etter dokumenter ut fra meningsinnhold. Resultatet avhenger fortsatt av hvilke dokumenter brukeren kan åpne."
+          },
+          "features": [
+            "DOCUMENT_VECTOR_SEARCH"
+          ]
+        },
+        {
+          "id": "801",
+          "key": "AI_CREATE_QUESTIONNAIRE",
+          "label": {
+            "en": "Access to AI Create Questionnaire",
+            "no": "Tilgang til KI opprette spørreskjema"
+          },
+          "effect": {
+            "en": "Lets the user generate a questionnaire with AI. Access to the questionnaire editor is also relevant.",
+            "no": "Lar brukeren lage et spørreskjema med KI. Sjekk også tilgangen til redigering av spørreskjemaer."
+          },
+          "features": [
+            "AI_CREATE_QUESTIONNAIRE"
+          ]
+        },
+        {
+          "id": "802",
+          "key": "AI_CASE_SEARCH",
+          "label": {
+            "en": "Access to AI Case Search",
+            "no": "Tilgang til KI Sakssøk"
+          },
+          "effect": {
+            "en": "Covers finding cases by meaning. A user’s case visibility still limits the records they can open.",
+            "no": "Gjelder søk etter saker ut fra meningsinnhold. Brukerens innsyn i saker avgrenser hvilke treff som kan åpnes."
+          },
+          "features": [
+            "CASE_VECTOR_SEARCH"
+          ]
+        },
+        {
+          "id": "803",
+          "key": "AI_TRANSLATE",
+          "label": {
+            "en": "AI Translation",
+            "no": "KI Oversettelse"
+          },
+          "effect": {
+            "en": "Makes AI translation available in supported editors, for example when a category has more than one language.",
+            "no": "Gjør KI-oversettelse tilgjengelig i redigeringsvinduer som støtter det, for eksempel når en kategori har flere språk."
+          },
+          "features": [
+            "AI_TRANSLATE"
+          ]
+        },
+        {
+          "id": "804",
+          "key": "AI_FORM_BUILDER",
+          "label": {
+            "en": "AI Form Builder",
+            "no": "KI Skjemabygger"
+          },
+          "effect": {
+            "en": "Covers AI help with building a form template. For help entering a response in an existing form, see ID 805.",
+            "no": "Gjelder KI-hjelp til å lage en skjemamal. Se ID 805 for hjelp til å fylle ut et eksisterende skjema."
+          },
+          "features": [
+            "AI_AGENTS"
+          ]
+        },
+        {
+          "id": "805",
+          "key": "AI_FILL_FORM",
+          "label": {
+            "en": "AI New Message",
+            "no": "KI Ny Melding"
+          },
+          "effect": {
+            "en": "Covers AI assistance when filling out a form for a new message. The user still needs access to register the message.",
+            "no": "Gjelder KI-hjelp til utfylling av et skjema for en ny melding. Brukeren trenger fortsatt tilgang til å registrere meldingen."
+          },
+          "features": [
+            "AI_FILL_FORM"
+          ]
+        },
+        {
+          "id": "806",
+          "key": "AI_CHART_BUILDER",
+          "label": {
+            "en": "AI Chart Builder",
+            "no": "KI Diagrambygger"
+          },
+          "effect": {
+            "en": "Applies to creating and changing report charts with AI. By default the chart assistant does not require this role. Check the organization’s settings for the assistant if access differs.",
+            "no": "Gjelder oppretting og endring av rapportdiagrammer med KI. Som standard krever ikke diagramassistenten denne rollen. Sjekk virksomhetens innstillinger for assistenten hvis tilgangen avviker."
+          }
+        },
+        {
+          "id": "807",
+          "key": "AI_DASHBOARD_BUILDER",
+          "label": {
+            "en": "AI Dashboard Builder",
+            "no": "KI Dashbordbygger"
+          },
+          "effect": {
+            "en": "The AI assistant for individual dashboard components requires this role by default. The assistant for a whole dashboard has separate settings. Check ID 121 for editing the dashboard itself.",
+            "no": "KI-assistenten for enkeltkomponenter i et dashbord krever som standard denne rollen. Assistenten for hele dashbord har egne innstillinger. Sjekk ID 121 for å redigere selve dashbordet."
+          }
+        },
+        {
+          "id": "1900",
+          "key": "DOCUMENT_AI_REVISION",
+          "aliases": [
+            "AI_DOCUMENT_REVISION"
+          ],
+          "label": {
+            "en": "Access to AI Revision",
+            "no": "Tilgang til KI Revisjon"
+          },
+          "effect": {
+            "en": "Covers AI assistance during document revision. Check the document workflow separately for the right to close and publish (ID 10908).",
+            "no": "Gjelder KI-hjelp ved revisjon av dokumenter. Sjekk dokumentets arbeidsflyt for tilgang til å lukke og publisere (ID 10908)."
+          },
+          "features": [
+            "AI_DOCUMENT_REVISION"
+          ]
+        },
+        {
+          "id": "1904",
+          "key": "MCP_ACCESS",
+          "label": {
+            "en": "Can use MCP services",
+            "no": "Har tilgang til å bruke MCP-tjenester"
+          },
+          "effect": {
+            "en": "Lets an AI client connect through MCP with the user’s access. The client can only use operations and data available to that user. Check the MCP server settings and the token’s user type and department.",
+            "no": "Lar en KI-klient koble til via MCP med brukerens tilgang. Klienten kan bare bruke handlinger og data som brukeren har tilgang til. Sjekk MCP-serveren og tokenets brukertype og avdeling."
+          },
+          "features": [
+            "MCP"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "crm",
+      "label": {
+        "en": "CRM",
+        "no": "CRM"
+      },
+      "roles": [
+        {
+          "id": "2100",
+          "key": "CRM_SALES_REPRESENTATIVE",
+          "label": {
+            "en": "Sales Representative",
+            "no": "Salgsrepresentant"
+          },
+          "effect": {
+            "en": "Allows work on leads and deals, including assigning them and moving them between stages. Includes viewing contracts.",
+            "no": "Gir tilgang til å jobbe med kundeemner og salgsmuligheter, tildele dem og flytte dem mellom faser. Inkluderer innsyn i avtaler."
+          },
+          "features": [
+            "CRM"
+          ]
+        },
+        {
+          "id": "2101",
+          "key": "CRM_SALES_MANAGER",
+          "label": {
+            "en": "Sales Manager",
+            "no": "Salgssjef"
+          },
+          "effect": {
+            "en": "Adds management of incoming leads and contracts to sales work. CRM setup is a separate capability.",
+            "no": "Gir i tillegg til salgsarbeidet tilgang til å administrere mottak av kundeemner og avtaler. CRM-oppsettet har egen tilgang."
+          },
+          "features": [
+            "CRM"
+          ]
+        },
+        {
+          "id": "2102",
+          "key": "CRM_MARKETING_USER",
+          "label": {
+            "en": "Marketing User",
+            "no": "Markedsføringsbruker"
+          },
+          "effect": {
+            "en": "Allows editing leads and viewing deals. For assigning leads or moving them to another stage, check a sales role or the marketing manager role.",
+            "no": "Tillater redigering av kundeemner og innsyn i salgsmuligheter. Sjekk en salgsrolle eller rollen som markedssjef for å tildele kundeemner eller endre fase."
+          },
+          "features": [
+            "CRM"
+          ]
+        },
+        {
+          "id": "2103",
+          "key": "CRM_MARKETING_MANAGER",
+          "label": {
+            "en": "Marketing Manager",
+            "no": "Markedssjef"
+          },
+          "effect": {
+            "en": "Allows managing incoming leads and working with leads and deals through their stages. Includes reading contracts. Check ID 2101 for contract management.",
+            "no": "Tillater administrasjon av innkommende kundeemner og arbeid med kundeemner og salgsmuligheter gjennom salgsfasene. Gir innsyn i avtaler. Sjekk ID 2101 for avtaleadministrasjon."
+          },
+          "features": [
+            "CRM"
+          ]
+        },
+        {
+          "id": "2104",
+          "key": "CRM_ADMINISTRATOR",
+          "label": {
+            "en": "CRM Administrator",
+            "no": "CRM Administrator"
+          },
+          "effect": {
+            "en": "Includes CRM setup as well as sales, marketing, intake and contract management within CRM.",
+            "no": "Omfatter oppsett av CRM i tillegg til salg, markedsføring, mottak av kundeemner og avtaleadministrasjon i CRM."
+          },
+          "features": [
+            "CRM"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "wiki",
+      "label": {
+        "en": "Wiki",
+        "no": "Wiki"
+      },
+      "roles": [
+        {
+          "id": "1100",
+          "key": "WIKI_CREATE",
+          "label": {
+            "en": "Can create a wiki",
+            "no": "Kan opprette en wiki"
+          },
+          "effect": {
+            "en": "Creates a new wiki. To add a page to an existing wiki, check ID 1104.",
+            "no": "Oppretter en ny wiki. Sjekk ID 1104 for å legge til en side i en eksisterende wiki."
+          },
+          "features": [
+            "WIKI"
+          ]
+        },
+        {
+          "id": "1101",
+          "key": "WIKI_UPDATE",
+          "label": {
+            "en": "Can update a wiki",
+            "no": "Kan oppdatere en wiki"
+          },
+          "effect": {
+            "en": "Allows changes to the wiki itself. Use ID 1105 for changing content on an individual page.",
+            "no": "Tillater endringer i selve wikien. Bruk ID 1105 for å endre innholdet på en enkelt side."
+          },
+          "features": [
+            "WIKI"
+          ]
+        },
+        {
+          "id": "1102",
+          "key": "WIKI_DELETE",
+          "label": {
+            "en": "Can delete a wiki",
+            "no": "Kan slette en wiki"
+          },
+          "effect": {
+            "en": "Covers deleting a whole wiki. For removal of one page, check ID 1106.",
+            "no": "Gjelder sletting av en hel wiki. Sjekk ID 1106 for å fjerne én side."
+          },
+          "features": [
+            "WIKI"
+          ]
+        },
+        {
+          "id": "1104",
+          "key": "WIKI_PAGE_CREATE",
+          "label": {
+            "en": "Can create a wiki page",
+            "no": "Kan lese wiki sider"
+          },
+          "effect": {
+            "en": "Creates a page within an existing wiki. ID 1103 opens the wiki for reading.",
+            "no": "Oppretter en side i en eksisterende wiki. Navnet i listen er det samme som for ID 1103, som er lesetilgangen."
+          },
+          "features": [
+            "WIKI"
+          ]
+        },
+        {
+          "id": "1105",
+          "key": "WIKI_PAGE_UPDATE",
+          "label": {
+            "en": "Can update a wiki page",
+            "no": "Kan oppdatere wiki sider"
+          },
+          "effect": {
+            "en": "Edits the content of existing wiki pages. Creating a page uses ID 1104.",
+            "no": "Redigerer innholdet på eksisterende wikisider. Oppretting av en side bruker ID 1104."
+          },
+          "features": [
+            "WIKI"
+          ]
+        },
+        {
+          "id": "1106",
+          "key": "WIKI_PAGE_DELETE",
+          "label": {
+            "en": "Can delete a wiki page",
+            "no": "Kan slette wiki sider"
+          },
+          "effect": {
+            "en": "Covers deleting an individual page within a wiki. Deleting the entire wiki has its own role (ID 1102).",
+            "no": "Gjelder sletting av en enkelt wikiside. Sletting av hele wikien har en egen rolle (ID 1102)."
+          },
+          "features": [
+            "WIKI"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "risk",
+      "label": {
+        "en": "Risk",
+        "no": "Risiko"
+      },
+      "roles": [
+        {
+          "id": "1400",
+          "key": "MENU_RISK_ANALYSIS",
+          "label": {
+            "en": "Access to Risk Analysis",
+            "no": "Tilgang til Risikoanalyse"
+          },
+          "effect": {
+            "en": "Opens Risk Analysis. To change the risk models used for analysis, check ID 170.",
+            "no": "Åpner Risikoanalyse. Sjekk ID 170 for å endre risikomodellene som brukes i analysen."
+          }
+        },
+        {
+          "id": "1501",
+          "key": "ACCESS_STATUS_RISK",
+          "label": {
+            "en": "Access to Risk status page",
+            "no": "Tilgang til Risiko status side"
+          },
+          "effect": {
+            "en": "Opens the risk page under Status (ID 1500) to review risk status. Risk reports use ID 1601.",
+            "no": "Åpner risikosiden under Status (ID 1500) for å følge opp risikostatus. Risikorapporter bruker ID 1601."
+          }
+        }
+      ]
+    },
+    {
+      "key": "reports-status",
+      "label": {
+        "en": "Reports & Status",
+        "no": "Rapporter og status"
+      },
+      "roles": [
+        {
+          "id": "1600",
+          "key": "MENU_REPORT_CASES",
+          "label": {
+            "en": "Access to Cases reports",
+            "no": "Tilgang til Saker rapporter"
+          },
+          "effect": {
+            "en": "Opens reports based on cases. A person who needs to process the cases also needs the relevant handling permissions.",
+            "no": "Åpner rapporter basert på saker. Skal brukeren også behandle sakene, trengs de aktuelle behandlingstillatelsene."
+          }
+        },
+        {
+          "id": "1601",
+          "key": "MENU_REPORT_CASES_RISK",
+          "label": {
+            "en": "Access to Risk reports",
+            "no": "Tilgang til Risiko rapporter"
+          },
+          "effect": {
+            "en": "Opens risk reports. Check ID 1400 if the person also needs to open Risk Analysis.",
+            "no": "Åpner risikorapporter. Sjekk ID 1400 hvis brukeren også skal åpne Risikoanalyse."
+          }
+        },
+        {
+          "id": "1602",
+          "key": "MENU_REPORT_QUESTIONNAIRES",
+          "label": {
+            "en": "Access to Questionnaires reports",
+            "no": "Tilgang til Spørreskjema rapporter"
+          },
+          "effect": {
+            "en": "Opens questionnaire reports. To view individual responses across the organization, check ID 902.",
+            "no": "Åpner rapporter om spørreskjemaer. Sjekk ID 902 for å se enkeltbesvarelser på tvers av virksomheten."
+          }
+        },
+        {
+          "id": "1603",
+          "key": "MENU_REPORT_QUERIES",
+          "label": {
+            "en": "Access to Queries reports",
+            "no": "Tilgang til Spørringer rapporter"
+          },
+          "effect": {
+            "en": "Opens the Queries area of reports. The data available to a particular query still depends on the user’s access.",
+            "no": "Åpner området for spørringer i rapporter. Hvilke data en spørring kan vise, avhenger fortsatt av brukerens tilgang."
+          }
+        },
+        {
+          "id": "70",
+          "key": "MENU_GRAPHS_USER_REPORTS",
+          "label": {
+            "en": "Reports",
+            "no": "Rapporter"
+          },
+          "effect": {
+            "en": "Opens user reports under Graphs. Check the report-specific permission if a particular report is missing.",
+            "no": "Åpner brukerrapporter under Grafer. Sjekk tillatelsen for den aktuelle rapporttypen hvis en rapport mangler."
+          }
+        },
+        {
+          "id": "1502",
+          "key": "ACCESS_STATUS_MESSAGES",
+          "label": {
+            "en": "Access to Message status page",
+            "no": "Tilgang til Melding status side"
+          },
+          "effect": {
+            "en": "Opens the message status page under Status (ID 1500). The message archive uses ID 230.",
+            "no": "Åpner siden for meldingsstatus under Status (ID 1500). Meldingsarkivet bruker ID 230."
+          }
+        },
+        {
+          "id": "1503",
+          "key": "ACCESS_STATUS_ACTION",
+          "label": {
+            "en": "Access to Action status page",
+            "no": "Tilgang til Tiltak status side"
+          },
+          "effect": {
+            "en": "Covers the action status page under Status (ID 1500). For the action archive, check ID 231.",
+            "no": "Gjelder siden for tiltaksstatus under Status (ID 1500). Sjekk ID 231 for tiltaksarkivet."
+          }
+        },
+        {
+          "id": "1504",
+          "key": "ACCESS_STATUS_DOCUMENTS",
+          "label": {
+            "en": "Access to Document status page",
+            "no": "Tilgang til Dokument status side"
+          },
+          "effect": {
+            "en": "Opens the document status page under Status (ID 1500). The document archive uses ID 234.",
+            "no": "Åpner siden for dokumentstatus under Status (ID 1500). Dokumentarkivet bruker ID 234."
+          }
+        }
+      ]
+    },
+    {
+      "key": "revisions",
+      "label": {
+        "en": "Revisions",
+        "no": "Revisjoner"
+      },
+      "roles": [
+        {
+          "id": "239",
+          "key": "MENU_REVISIONS_RISK",
+          "label": {
+            "en": "Revisions Risk",
+            "no": "Revisjoner Risiko"
+          },
+          "effect": {
+            "en": "Makes the risk submenu available within Revisions (ID 237). Risk Analysis has its own entry (ID 1400).",
+            "no": "Viser undermenyen for risiko under Revisjoner (ID 237). Risikoanalyse har en egen inngang (ID 1400)."
+          }
+        },
+        {
+          "id": "240",
+          "key": "MENU_REVISIONS_ACTION",
+          "label": {
+            "en": "Revisions Action",
+            "no": "Revisjoner Tiltak"
+          },
+          "effect": {
+            "en": "Shows the actions submenu within Revisions (ID 237). For the action archive in Cases, use ID 231.",
+            "no": "Viser undermenyen for tiltak under Revisjoner (ID 237). Bruk ID 231 for tiltaksarkivet i Saker."
+          }
+        },
+        {
+          "id": "241",
+          "key": "MENU_REVISIONS_AUDIT",
+          "label": {
+            "en": "Revisions Audit",
+            "no": "Revisjoner Revisjon"
+          },
+          "effect": {
+            "en": "Shows the audits submenu within Revisions (ID 237). For the audit archive in Cases, use ID 233.",
+            "no": "Viser undermenyen for revisjonssaker under Revisjoner (ID 237). Bruk ID 233 for revisjonsarkivet i Saker."
+          }
+        },
+        {
+          "id": "242",
+          "key": "MENU_REVISIONS_HEARING",
+          "label": {
+            "en": "Revisions Hearing",
+            "no": "Revisjoner Høring"
+          },
+          "effect": {
+            "en": "Shows the hearings submenu within Revisions (ID 237). For the hearing archive in Cases, use ID 232.",
+            "no": "Viser undermenyen for høringer under Revisjoner (ID 237). Bruk ID 232 for høringsarkivet i Saker."
+          }
+        },
+        {
+          "id": "243",
+          "key": "MENU_REVISIONS_DOCUMENT",
+          "label": {
+            "en": "Revisions Document",
+            "no": "Revisjoner Dokument"
+          },
+          "effect": {
+            "en": "Shows the documents submenu within Revisions (ID 237). For advanced checklists, choose ID 244 even if both entries have the same label.",
+            "no": "Viser undermenyen for dokumenter under Revisjoner (ID 237). Dokumentflyten har egne tillatelser for behandling og lukking."
+          }
+        }
+      ]
+    },
+    {
+      "key": "routines",
+      "label": {
+        "en": "Routines",
+        "no": "Rutiner"
+      },
+      "roles": [
+        {
+          "id": "1701",
+          "key": "MENU_ROUTINE_ADMIN",
+          "label": {
+            "en": "Access to Routine admin",
+            "no": "Tilgang til Rutineadministrasjon"
+          },
+          "effect": {
+            "en": "Opens administration of routines. Check ID 1702 for the tasks attached to them.",
+            "no": "Åpner administrasjon av rutiner. Sjekk ID 1702 for oppgavene som hører til rutinene."
+          },
+          "features": [
+            "ROUTINE"
+          ]
+        },
+        {
+          "id": "1702",
+          "key": "MENU_ROUTINES_TASK_ADMIN",
+          "label": {
+            "en": "Access to Routine task admin",
+            "no": "Tilgang til Rutineoppgaveadministrasjon"
+          },
+          "effect": {
+            "en": "Opens administration of tasks associated with routines. Check ID 1700 for the reports.",
+            "no": "Åpner administrasjon av oppgaver som er knyttet til rutiner. Sjekk ID 1700 for rapportene."
+          },
+          "features": [
+            "ROUTINE"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "other",
+      "label": {
+        "en": "Other",
+        "no": "Annet"
+      },
+      "roles": [
+        {
+          "id": "500",
+          "key": "EXPORT_TO_EXTERNAL_ARCHIVE",
+          "label": {
+            "en": "Can export documents to external archive",
+            "no": "Kan eksportere dokumenter til eksternt arkiv"
+          },
+          "effect": {
+            "en": "Exports documents to a configured external archive. Check ID 501 to set up the connection.",
+            "no": "Eksporterer dokumenter til et konfigurert eksternt arkiv. Sjekk ID 501 for å sette opp tilkoblingen."
+          },
+          "features": [
+            "EXTERNAL_ARCHIVE"
+          ]
+        },
+        {
+          "id": "181",
+          "key": "BILLING_NOTIFICATIONS",
+          "label": {
+            "en": "Billing notifications",
+            "no": "Faktureringsvarsler"
+          },
+          "effect": {
+            "en": "Includes the user among the recipients of billing notices, such as a trial ending or a payment issue.",
+            "no": "Gjør brukeren til mottaker av faktureringsvarsler, for eksempel når en prøveperiode utløper eller en betaling mislykkes."
+          }
+        },
+        {
+          "id": "501",
+          "key": "ADMIN_EXTERNAL_ARCHIVE",
+          "label": {
+            "en": "Can administer external archive settings",
+            "no": "Kan administrere eksterne arkivinnstillinger"
+          },
+          "effect": {
+            "en": "Maintains archive connections. NOARK5 is an additional service option for organizations using that archive type. Export uses ID 500.",
+            "no": "Vedlikeholder arkivtilkoblinger. NOARK5 er et eget tjenestevalg for virksomheter som bruker denne arkivtypen. Eksport bruker ID 500."
+          },
+          "features": [
+            "EXTERNAL_ARCHIVE"
+          ],
+          "module": true
+        },
+        {
+          "id": "99999",
+          "key": "DEBUG",
+          "label": {
+            "en": "Debug",
+            "no": "Debug"
+          },
+          "effect": {
+            "en": "A diagnostic role in the permission list. The current interface defines no separate troubleshooting screen for this role.",
+            "no": "En rolle for feilsøking i tillatelseslisten. Dagens grensesnitt har ingen egen feilsøkingsside knyttet til rollen."
+          }
+        }
+      ]
+    },
+    {
+      "key": "reserved",
+      "label": {
+        "en": "Reserved roles",
+        "no": "Reserverte roller"
+      },
+      "roles": [
+        {
+          "id": "0",
+          "key": "MENU_QMPLUS_SUPERADMIN",
+          "label": {
+            "en": "Superuser",
+            "no": "Superbruker"
+          },
+          "effect": {
+            "en": "Reserved for QM+ platform administration across tenants. The standard role list excludes this role. For a tenant administrator, check ID 9.",
+            "no": "Reservert for administrasjon av QM+ på tvers av virksomheter. Rollen er utelatt fra den vanlige rollelisten. Se ID 9 for en systemadministrator i virksomheten."
+          },
+          "reserved": true
+        },
+        {
+          "id": "380",
+          "key": "CHAT_SUPER_USER",
+          "label": {
+            "en": "Chat superuser",
+            "no": "Superbruker for chat"
+          },
+          "effect": {
+            "en": "Reserved chat service role. It has no selectable entry in the user or user type editor.",
+            "no": "Reservert rolle for chattjenesten. Du kan ikke velge den i redigering av brukere eller brukertyper."
+          },
+          "features": [
+            "CHAT"
+          ],
+          "reserved": true
+        }
+      ]
+    }
+  ]
+}

@@ -3,7 +3,7 @@ title: "Cases board"
 description: "A user guide for working with the Cases boards"
 lead: "A user guide for working with the Cases boards. We cover how to create, update and manage Cases boards."
 date: 2020-10-06T08:48:57+00:00
-lastmod: 2020-10-06T08:48:57+00:00
+lastmod: 2026-12-29
 draft: false
 images: []
 menu:
@@ -12,6 +12,9 @@ menu:
 weight: 2
 toc: true
 ---
+
+> Read the updated guide [Find work on the cases board](../case-handling/board/).
+
 This section deals with utilizing the Cases Board.
 
 Upon clicking on the `Cases board`, you gain access to the Cases board interface.

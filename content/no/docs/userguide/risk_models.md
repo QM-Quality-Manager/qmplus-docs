@@ -3,7 +3,7 @@ title: "Administrator/Risikomodeler"
 description: "En brukerveiledning for arbeid med risikomodeller"
 lead: "En brukerveiledning for arbeid med risikomodeller. Vi dekker hvordan du oppretter og modifiserer risikomodeller."
 date: 2020-10-06T08:48:57+00:00
-lastmod: 2020-10-06T08:48:57+00:00
+lastmod: 2026-12-29
 draft: false
 images: []
 menu:
@@ -12,6 +12,9 @@ menu:
 weight: 12
 toc: true
 ---
+
+> Les den oppdaterte veiledningen [Bygg en risikomodell](../risk-assessment/models/).
+
 Denne delen omhandler håndtering av risikomodeller i systemet.
 
 Ved å klikke på `Administrator/Risikomodeler` får du tilgang til listen over risikomodeller.

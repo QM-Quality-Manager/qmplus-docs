@@ -3,7 +3,7 @@ title: "Documents"
 description: "A user guide for browsing published document dashboards"
 lead: "A user guide for browsing document dashboards."
 date: 2020-10-06T08:48:57+00:00
-lastmod: 2020-10-06T08:48:57+00:00
+lastmod: 2026-12-29
 draft: false
 images: []
 menu:
@@ -12,6 +12,9 @@ menu:
 weight: 3
 toc: true
 ---
+
+> Read the updated guide [Find the current procedure](../document-lifecycle/read/).
+
 This section allows you to browse through the published document dashboards, access individual documents, and mark your favorite documents for easy access later.
 
 Clicking on the `Documents` option provides access to the published document dashboards.

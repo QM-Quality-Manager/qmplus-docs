@@ -3,7 +3,7 @@ title: "Administrator/User Types"
 description: "A user guide for working with user types"
 lead: "A user guide for working with user types. We cover how to create and modify user types."
 date: 2020-10-06T08:48:57+00:00
-lastmod: 2020-10-06T08:48:57+00:00
+lastmod: 2026-12-29
 draft: false
 images: []
 menu:
@@ -12,6 +12,9 @@ menu:
 weight: 7
 toc: true
 ---
+
+> Set up shared permissions and form filters in the [current User types guide](../user-types/).
+
 A user type is a collection of roles that represents specific groupings of permissions with an assigned name. Examples of user types can include **Administrator**, **Employee**, and **Inspector**, where each user type contains a set of roles that grant the user permissions to perform different actions or access specific features of the platform.
 
 ## Main Administrator Screen

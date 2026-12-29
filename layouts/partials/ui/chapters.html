@@ -1,0 +1,11 @@
+{{ $guide := .CurrentSection }}
+<nav class="chapter-nav" aria-label="{{ if eq .Lang "no" }}Kapitler{{ else }}Chapters{{ end }}">
+  <a class="guide-back" href="{{ $guide.RelPermalink }}">{{ partial "ui/icon.html" "back" }} {{ $guide.Title }}</a>
+  {{ range $i, $label := $guide.Params.groups }}
+    <h3>{{ $label }}</h3>
+    {{ range where $guide.RegularPages.ByWeight "Params.group" $i }}
+      <a href="{{ .RelPermalink }}" {{ if eq . $ }}aria-current="page"{{ end }}><span>{{ printf "%02d" .Weight }}</span> {{ .LinkTitle }}</a>
+    {{ end }}
+  {{ end }}
+  <a class="all-guides" href="{{ $guide.Parent.RelPermalink }}">{{ partial "ui/icon.html" "book" }}{{ if eq .Lang "no" }}Alle veiledninger{{ else }}All guides{{ end }}</a>
+</nav>

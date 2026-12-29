@@ -1,0 +1,19 @@
+# Short navigation labels where the original titles overlap or need context.
+case_board: {en: Case board, "no": Sakstavle}
+tokens: {en: Tokens (earlier), "no": Tokener (tidligere)}
+workflows: {en: Workflows (earlier), "no": Arbeidsflyter (tidligere)}
+rules: {en: Rules (earlier), "no": Regler (tidligere)}
+user: {en: Users (earlier), "no": Brukere (tidligere)}
+department: {en: Departments (earlier), "no": Avdelinger (tidligere)}
+roles: {en: User permissions (earlier), "no": Brukertillatelser (tidligere)}
+usertypes: {en: User types (earlier), "no": Brukertyper (tidligere)}
+dashboards: {en: Dashboards (earlier), "no": Dashbord (tidligere)}
+document_dashboard: {en: Document dashboards (earlier), "no": Dokumentdashbord (tidligere)}
+document_manager: {en: Manage documents, "no": Administrer dokumenter}
+preferences: {en: System preferences, "no": Systeminnstillinger}
+user_preferences: {en: Personal preferences, "no": Personlige innstillinger}
+questionnaires: {en: Manage questionnaires, "no": Administrer spørreskjemaer}
+questionnaires_entries: {en: Questionnaires, "no": Spørreskjemaer}
+form_types: {en: Form types, "no": Skjematyper}
+tasks_templates: {en: Task templates, "no": Oppgavemaler}
+risk_models: {en: Risk models, "no": Risikomodeller}

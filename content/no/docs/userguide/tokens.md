@@ -3,7 +3,7 @@ title: "Administrator/Tokens"
 description: "En brukerveiledning for arbeid med tokens"
 lead: "En brukerveiledning for arbeid med tokens. Vi dekker hvordan du oppretter og endrer tokens."
 date: 2020-10-06T08:48:57+00:00
-lastmod: 2020-10-06T08:48:57+00:00
+lastmod: 2026-12-29
 draft: false
 images: []
 menu:
@@ -12,6 +12,9 @@ menu:
 weight: 25
 toc: true
 ---
+
+> [Åpne den nye veiledningen om tokener](../tokens-workspace/) for å opprette et API-token eller avslutte en mobiløkt. Se [Sikkerhet og pålogginger](../security/) hvis påloggingen mislyktes.
+
 Denne delen handler om å håndtere tokens i systemet.
 
 Klikk på `Administrator/Tokens` gir tilgang til listen over tokens.

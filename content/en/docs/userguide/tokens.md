@@ -3,7 +3,7 @@ title: "Administrator/Tokens"
 description: "A user guide for working with tokens"
 lead: "A user guide for working with tokens. We cover how to create and modify tokens."
 date: 2020-10-06T08:48:57+00:00
-lastmod: 2020-10-06T08:48:57+00:00
+lastmod: 2026-12-29
 draft: false
 images: []
 menu:
@@ -12,6 +12,9 @@ menu:
 weight: 25
 toc: true
 ---
+
+> [Open the current Tokens guide](../tokens-workspace/) to create an API token or disconnect a mobile session. For failed sign-ins, see [Security and login history](../security/).
+
 This section is concerned with managing tokens within the system.
 
 Clicking on the `Administrator/Tokens` grants access to the list of tokens.

@@ -3,7 +3,7 @@ title: "Administrator/Skjematyper"
 description: "En brukerveiledning for arbeid med skjematyper"
 lead: "En brukerveiledning for arbeid med skjematyper. Vi dekker hvordan du oppretter og endrer skjematyper."
 date: 2020-10-06T08:48:57+00:00
-lastmod: 2020-10-06T08:48:57+00:00
+lastmod: 2026-12-29
 draft: false
 images: []
 menu:
@@ -12,6 +12,9 @@ menu:
 weight: 17
 toc: true
 ---
+
+> Les den oppdaterte veiledningen [Velg arbeidsflyt for en skjematype](../incident-forms/form-types/).
+
 Denne delen fokuserer på å håndtere skjematype innen systemet.
 
 Ved å klikke på `Administrator/Skjematyper` får du tilgang til listen over skjematyper.

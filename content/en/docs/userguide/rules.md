@@ -3,7 +3,7 @@ title: "Administrator/Rules"
 description: "A user guide for working with rules"
 lead: "A user guide for working with rules. We cover how to create and modify rules."
 date: 2020-10-06T08:48:57+00:00
-lastmod: 2020-10-06T08:48:57+00:00
+lastmod: 2026-12-28
 draft: false
 images: []
 menu:
@@ -12,13 +12,16 @@ menu:
 weight: 23
 toc: true
 ---
+
+> [Open the new Rules guide](../rules-workspace/) to configure workflow and notification rules and test them in the simulator.
+
 This section deals with managing rules in the system.
 
 Clicking on the `Administrator/Rule` gives access to the list of rules.
 
 ## Workflow Rules
 
-{{< zoomableImage src="/images/rules/rules_img_7.png" caption="rules_img_7.png" width="1600" height="600px">}}
+{{< zoomableImage src="/images/rules/rules_img_7.png" caption="Workflow rules in the earlier list view" width="1600" height="600px">}}
 
 Workflow rules impact the workflow of entities such as messages and actions. They include the following types.
 
@@ -34,9 +37,9 @@ Workflow rules impact the workflow of entities such as messages and actions. The
 
 ### Creating a new rule
 
-{{< zoomableImage src="/images/rules/rules_img_1.png" caption="rules_img_1.png" width="1600" height="800px">}}
+{{< zoomableImage src="/images/rules/rules_img_1.png" caption="Fields for a new workflow rule" width="1600" height="800px">}}
 
-#### When creating a new rule that return case handlers we have the following fields**.
+#### Fields for a case handler rule
 
 | Field | Description |
 | --- | --- |
@@ -62,9 +65,9 @@ Workflow rules impact the workflow of entities such as messages and actions. The
 | `Category groups` | Set the category groups and categories that will trigger this rule. |
 | `Priorities` | Set the priorities that will trigger this rule. |
 
-#### When creating a new rule that overrides a case status.
+#### Fields for a starting status rule
 
-{{< zoomableImage src="/images/rules/rules_img_18.png" caption="rules_img_18.png" width="1600" height="600px">}}
+{{< zoomableImage src="/images/rules/rules_img_18.png" caption="A rule that changes the starting status" width="1600" height="600px">}}
 
 | Field | Description |
 | --- | --- |
@@ -80,7 +83,7 @@ Workflow rules impact the workflow of entities such as messages and actions. The
 Below are some examples of rules.
 
 #### Early case handler
-{{< zoomableImage src="/images/rules/rules_img_2.png" caption="rules_img_2.png" width="1600" height="600px">}}
+{{< zoomableImage src="/images/rules/rules_img_2.png" caption="Selecting early case handlers" width="1600" height="600px">}}
 
 An example of an `Early case handler` rule that will match on the following combined criteria.
 
@@ -96,7 +99,7 @@ If the rule matches the following users will be added.
 > `Qmplus Qmplus Qmplus`
 
 #### Extra case handler
-{{< zoomableImage src="/images/rules/rules_img_3.png" caption="rules_img_3.png" width="1600" height="600px">}}
+{{< zoomableImage src="/images/rules/rules_img_3.png" caption="Adding extra case handlers" width="1600" height="600px">}}
 
 An example of an `Extra case handler` rule that will match on the following combined criteria.
 
@@ -112,7 +115,7 @@ If the rule matches the following users will be added.
 > `Taras Yevchyk`, `Vlad Fedorenko`
 
 #### Approve Action
-{{< zoomableImage src="/images/rules/rules_img_5.png" caption="rules_img_5.png" width="1600" height="600px">}}
+{{< zoomableImage src="/images/rules/rules_img_5.png" caption="Choosing who can approve an action" width="1600" height="600px">}}
 
 An example of an `Approve Action` rule that will match on the following combined criteria.
 
@@ -128,7 +131,7 @@ If the rule matches the following users will be added.
 > `Qmplus Qmplus Qmplus`
 
 #### Override case status
-{{< zoomableImage src="/images/rules/rules_img_4.png" caption="rules_img_4.png" width="1600" height="600px">}}
+{{< zoomableImage src="/images/rules/rules_img_4.png" caption="Selecting a status by category" width="1600" height="600px">}}
 
 An example of an `Override case status when category selected` rule that will match on the following combined criteria.
 
@@ -143,7 +146,7 @@ If the rule matches the following case status is set.
 > `Open`
 
 #### Message escalation
-{{< zoomableImage src="/images/rules/rules_img_16.png" caption="rules_img_16.png" width="1600" height="600px">}}
+{{< zoomableImage src="/images/rules/rules_img_16.png" caption="Escalating a message" width="1600" height="600px">}}
 
 An example of an `Escalation case handlers` rule that will match on the following combined criteria.
 
@@ -169,7 +172,7 @@ Notification rules will trigger notifications to the users specified in the rule
 | `Notify about new case` | `All` | Notify the users of the rule when a new case is created. |
 
 ### Creating a new rule
-{{< zoomableImage src="/images/rules/rules_img_8.png" caption="rules_img_8.png" width="1600" height="600px">}}
+{{< zoomableImage src="/images/rules/rules_img_8.png" caption="Settings for a notification rule" width="1600" height="600px">}}
 
 When creating a new rule we have the following fields.
 
@@ -193,7 +196,7 @@ When creating a new rule we have the following fields.
 Below are some examples of rules.
 
 #### Notify about closing case
-{{< zoomableImage src="/images/rules/rules_img_9.png" caption="rules_img_9.png" width="1600" height="600px">}}
+{{< zoomableImage src="/images/rules/rules_img_9.png" caption="Notifying recipients when a case closes" width="1600" height="600px">}}
 
 An example of an `Notify about closing case` rule that will match on the following combined criteria.
 
@@ -209,7 +212,7 @@ If the rule matches the following users are notified.
 > `Ihor Samilo`
 
 #### Notify about new case
-{{< zoomableImage src="/images/rules/rules_img_10.png" caption="rules_img_10.png" width="1600" height="600px">}}
+{{< zoomableImage src="/images/rules/rules_img_10.png" caption="Notifying recipients about a new case" width="1600" height="600px">}}
 
 An example of an `Notify about new case` rule that will match on the following combined criteria.
 
@@ -226,12 +229,12 @@ If the rule matches the following users are notified.
 
 ## Test Rules
 
-{{< zoomableImage src="/images/rules/rules_img_12.png" caption="rules_img_12.png" width="1600" height="600px">}}
+{{< zoomableImage src="/images/rules/rules_img_12.png" caption="The earlier rule testing screen" width="1600" height="600px">}}
 
 The `Test Rule` tab allows you to run test scenarios against the rules you have added to the system. This lets you make sure the intended actions happen when an event is triggered.
 
 ### Rules matching users
-{{< zoomableImage src="/images/rules/rules_img_14.png" caption="rules_img_14.png" width="1600" height="600px">}}
+{{< zoomableImage src="/images/rules/rules_img_14.png" caption="Testing which users match a rule" width="1600" height="600px">}}
 
 Lets look at how we can test casehandler rules to see what matches. Case handler rules are the following rule types.
 
@@ -246,14 +249,14 @@ Lets look at how we can test casehandler rules to see what matches. Case handler
 
 All these rules return a set of candidate users.
 
-{{< zoomableImage src="/images/rules/rules_img_17.png" caption="rules_img_17.png" width="1600" height="600px">}}
+{{< zoomableImage src="/images/rules/rules_img_17.png" caption="Matching rules and users" width="1600" height="600px">}}
 
 > `Escalation case handlers` is a little bit special as if no rule matches it will look for users in the department hierarchy that have one of the following roles (`BEHAVIOUR_DEFAULT_MESSAGE_RECEIVER`, `BEHAVIOUR_DEFAULT_POSSIBLE_MESSAGE_RECEIVER`).
 
 | Field | Case type support | Description |
 | --- | --- | --- |
 | `Rule type` | `All` | The type of rule we wish to test. |
-| `Case type` | `All` | The case type we wish test against (`Message`, `Action`, `Hearing`, `Audit` and `Document). |
+| `Case type` | `All` | The case type we wish test against (`Message`, `Action`, `Hearing`, `Audit` and `Document`). |
 | `Form` | `Message` | A form type that we are entering. |
 | `Department` | `All` | A department that we are entering. |
 | `Priority` | `Message` | A priority that we are entering. |
@@ -265,7 +268,7 @@ Any users defined on the matching rules will be shown in the matching users list
 
 ### Testing Override Case Status
 
-{{< zoomableImage src="/images/rules/rules_img_15.png" caption="rules_img_15.png" width="1600" height="600px">}}
+{{< zoomableImage src="/images/rules/rules_img_15.png" caption="Testing a starting status by category" width="1600" height="600px">}}
 
 The Override Case status are rules that let you change the starting case status of a new message depending on if a specific category was selected in the form by the user. This lets you do things like putting a message directly in a closed state if they click on a category named `Closed` in the form.
 

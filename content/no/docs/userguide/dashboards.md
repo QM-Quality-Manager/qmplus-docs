@@ -12,6 +12,9 @@ menu:
 weight: 1
 toc: true
 ---
+
+**Oppdaterte veiledninger** · [Bygg et dashbord for en brukertype](../user-type-dashboards/) · [Velg en komponent](../user-type-dashboards/components/) · [Lag et privat dashbord](../private-dashboards/)
+
 Denne delen fokuserer på å administrere brukerdashbord.
 
 Ved å klikke på `Dashboards` får du tilgang til listen over en brukers dashbord.

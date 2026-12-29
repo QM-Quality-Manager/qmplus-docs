@@ -1,0 +1,26 @@
+{{ $book := eq .Type "handbook" }}
+{{ $no := eq .Lang "no" }}
+{{ $toc := and (ne .Params.toc false) (in .TableOfContents "<a ") }}
+<div class="frame grid-page reading">
+  <aside class="left">{{ if $book }}{{ partial "ui/chapters.html" . }}{{ else }}{{ partial "ui/navigation.html" . }}{{ end }}</aside>
+  <article class="article">
+    {{ partial "ui/crumbs.html" . }}
+    <h1>{{ if $book }}{{ .Title }}{{ else }}{{ partial "ui/title.html" . }}{{ end }}</h1>
+    {{ with .Params.lead | default .Description }}<p class="lead">{{ . | markdownify }}</p>{{ end }}
+    {{ if or $book .Params.permission_reference }}{{ partial "ui/dates.html" . }}{{ end }}
+    {{ if $toc }}<details class="toc mobile-toc"><summary>{{ partial "ui/icon.html" "list" }}{{ if $no }}På denne siden{{ else }}On this page{{ end }}{{ partial "ui/icon.html" "down" }}</summary>{{ replace .TableOfContents "id=\"TableOfContents\"" "class=\"toc-links\"" | safeHTML }}</details>{{ end }}
+    <div class="prose">{{ .Content }}</div>
+    {{ if .Params.permission_reference }}{{ partial "ui/permissions.html" . }}{{ end }}
+    {{ partial "ui/next.html" . }}
+  </article>
+  <aside class="right">
+    {{ if $toc }}<div class="toc"><h3>{{ partial "ui/icon.html" "list" }}{{ if $no }}På denne siden{{ else }}On this page{{ end }}</h3>{{ .TableOfContents }}</div>{{ end }}
+    {{ if .Params.permission_reference }}
+      <div class="toc"><h3>{{ if $no }}Tillatelsesgrupper{{ else }}Permission groups{{ end }}</h3>
+        <ul>{{ range site.Data.privileges.groups }}<li><a href="#group-{{ .key }}">{{ index .label $.Lang }}</a></li>{{ end }}</ul>
+      </div>
+    {{ end }}
+    <button class="copy-link" data-copy-link data-success="{{ if $no }}Lenke kopiert{{ else }}Link copied{{ end }}">{{ partial "ui/icon.html" "copy" }}<span>{{ if $no }}Kopier lenke{{ else }}Copy page link{{ end }}</span></button>
+    <a class="back-top" href="#top">{{ partial "ui/icon.html" "up" }}{{ if $no }}Til toppen{{ else }}Back to top{{ end }}</a>
+  </aside>
+</div>

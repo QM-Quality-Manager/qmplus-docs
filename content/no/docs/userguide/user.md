@@ -3,7 +3,7 @@ title: "Administrator/Bruker"
 description: "En brukerveiledning for arbeid med brukere"
 lead: "En brukerveiledning for arbeid med brukere. Vi dekker hvordan du oppretter og endrer brukere."
 date: 2020-10-06T08:48:57+00:00
-lastmod: 2020-10-06T08:48:57+00:00
+lastmod: 2026-12-29
 draft: false
 images: []
 menu:
@@ -12,6 +12,9 @@ menu:
 weight: 6
 toc: true
 ---
+
+> Finn en konto, tildel tilgang eller legg inn en vikar i [den nye veiledningen for brukere](../users/).
+
 Denne delen omhandler administrasjon av brukere i systemet.
 
 Ved å klikke på `Administrator/Bruker` får du tilgang til listen over brukere.

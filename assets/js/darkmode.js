@@ -1,38 +1,15 @@
-const mode = document.getElementById('mode');
-
-if (mode !== null) {
-
-  window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', event => {
-
-    if (event.matches) {
-
-      localStorage.setItem('theme', 'dark');
-      document.documentElement.setAttribute('data-dark-mode', '');
-
-    } else {
-
-      localStorage.setItem('theme', 'light');
-      document.documentElement.removeAttribute('data-dark-mode');
-
-    }
-
-  })
-
-  mode.addEventListener('click', () => {
-
-    document.documentElement.toggleAttribute('data-dark-mode');
-    localStorage.setItem('theme', document.documentElement.hasAttribute('data-dark-mode') ? 'dark' : 'light');
-
-  });
-
-  if (localStorage.getItem('theme') === 'dark') {
-
-    document.documentElement.setAttribute('data-dark-mode', '');
-
-  } else {
-
-    document.documentElement.removeAttribute('data-dark-mode');
-
-  }
-
+const root = document.documentElement;
+const toggle = document.getElementById('mode');
+function applyMode(dark) {
+  root.toggleAttribute('data-dark-mode', dark);
+  toggle.setAttribute('aria-pressed', String(dark));
 }
+applyMode(root.hasAttribute('data-dark-mode'));
+toggle.addEventListener('click', () => {
+  const dark = !root.hasAttribute('data-dark-mode');
+  localStorage.setItem('theme', dark ? 'dark' : 'light');
+  applyMode(dark);
+});
+window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', event => {
+  if (!localStorage.getItem('theme')) applyMode(event.matches);
+});

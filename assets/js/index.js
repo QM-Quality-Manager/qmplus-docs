@@ -1,179 +1,114 @@
-var suggestions = document.getElementById('suggestions');
-var search = document.getElementById('search');
-
-if (search !== null) {
-  document.addEventListener('keydown', inputFocus);
-}
-
-function inputFocus(e) {
-  if (e.ctrlKey && e.key === '/' ) {
-    e.preventDefault();
-    search.focus();
-  }
-  if (e.key === 'Escape' ) {
-    search.blur();
-    suggestions.classList.add('d-none');
-  }
-}
-
-document.addEventListener('click', function(event) {
-
-  var isClickInsideElement = suggestions.contains(event.target);
-
-  if (!isClickInsideElement) {
-    suggestions.classList.add('d-none');
-  }
-
-});
-
-/*
-Source:
-  - https://dev.to/shubhamprakash/trap-focus-using-javascript-6a3
-*/
-
-document.addEventListener('keydown',suggestionFocus);
-
-function suggestionFocus(e) {
-  const suggestionsHidden = suggestions.classList.contains('d-none');
-  if (suggestionsHidden) return;
-
-  const focusableSuggestions= [...suggestions.querySelectorAll('a')];
-  if (focusableSuggestions.length === 0) return;
-
-  const index = focusableSuggestions.indexOf(document.activeElement);
-
-  if (e.key === "ArrowUp") {
-    e.preventDefault();
-    const nextIndex = index > 0 ? index - 1 : 0;
-    focusableSuggestions[nextIndex].focus();
-  }
-  else if (e.key === "ArrowDown") {
-    e.preventDefault();
-    const nextIndex= index + 1 < focusableSuggestions.length ? index + 1 : index;
-    focusableSuggestions[nextIndex].focus();
-  }
-
-}
-
-/*
-Source:
-  - https://github.com/nextapps-de/flexsearch#index-documents-field-search
-  - https://raw.githack.com/nextapps-de/flexsearch/master/demo/autocomplete.html
-*/
-
-(function(){
-
-  var index = new FlexSearch.Document({
-    tokenize: "forward",
-    cache: 100,
-    document: {
-      id: 'id',
-      store: [
-        "href", "title", "description"
-      ],
-      index: ["title", "description", "content"]
-    }
-  });
-
-
-  // Not yet supported: https://github.com/nextapps-de/flexsearch#complex-documents
-
-  /*
-  var docs = [
-    {{ range $index, $page := (where .Site.Pages "Section" "docs") -}}
-      {
-        id: {{ $index }},
-        href: "{{ .Permalink }}",
-        title: {{ .Title | jsonify }},
-        description: {{ .Params.description | jsonify }},
-        content: {{ .Content | jsonify }}
-      },
-    {{ end -}}
+/* global FlexSearch */
+(() => {
+  const modal = document.getElementById('finder');
+  const input = document.getElementById('search');
+  const results = document.getElementById('suggestions');
+  const no = document.documentElement.lang.toLowerCase().startsWith('nb');
+  const data = [
+    {{- range where .Site.Pages "Section" "docs" }}
+    { title: {{ partial "ui/title.html" . | jsonify }}, href: {{ .RelPermalink | jsonify }},
+      section: {{ .Parent.Title | jsonify }}, description: {{ .Description | jsonify }},
+      {{ if or .Params.permission_reference (and .IsSection (eq .Type "handbook")) }}
+      guideNames: [{{ .Title | jsonify }}{{ range .Params.search_terms }}, {{ . | jsonify }}{{ end }}],
+      {{ end }}
+      content: {{ printf "%s %s" .Title .Plain | jsonify }} },
+    {{- if .Params.permission_reference }}
+    {{- $reference := . }}
+    {{- range site.Data.privileges.groups }}{{ $group := index .label $reference.Lang }}
+      {{- range .roles }}
+      { title: {{ index .label $reference.Lang | jsonify }},
+        href: {{ printf "%s#role-%s" $reference.RelPermalink .id | jsonify }},
+        section: {{ printf "%s · %s · ID %s" $reference.LinkTitle $group .id | jsonify }},
+        description: {{ .key | jsonify }}, content: {{ index .effect $reference.Lang | jsonify }},
+        roleKeys: [{{ .id | jsonify }}, {{ .key | jsonify }}{{ range .aliases }}, {{ . | jsonify }}{{ end }}] },
+      {{- end }}
+    {{- end }}
+    {{- end }}
+    {{- end }}
   ];
-  */
-
-  // https://discourse.gohugo.io/t/range-length-or-last-element/3803/2
-
-  {{ $list := slice }}
-  {{- if and (isset .Site.Params.options "searchsectionsindex") (not (eq (len .Site.Params.options.searchSectionsIndex) 0)) }}
-  {{- if eq .Site.Params.options.searchSectionsIndex "ALL" }}
-  {{- $list = .Site.Pages }}
-  {{- else }}
-  {{- $list = (where .Site.Pages "Type" "in" .Site.Params.options.searchSectionsIndex) }}
-  {{- if (in .Site.Params.options.searchSectionsIndex "HomePage") }}
-  {{ $list = $list | append .Site.Home }}
-  {{- end }}
-  {{- end }}
-  {{- else }}
-  {{- $list = (where .Site.Pages "Section" "docs") }}
-  {{- end }}
-
-  {{ $len := (len $list) -}}
-
-  {{ range $index, $element := $list -}}
-    index.add(
-      {
-        id: {{ $index }},
-        href: "{{ .RelPermalink }}",
-        title: {{ .Title | jsonify }},
-        {{ with .Description -}}
-          description: {{ . | jsonify }},
-        {{ else -}}
-          description: {{ .Summary | plainify | jsonify }},
-        {{ end -}}
-        content: {{ .Plain | jsonify }}
-      }
-    );
-  {{ end -}}
-
-  search.addEventListener('input', show_results, true);
-
-  function show_results(){
-    const maxResult = 5;
-    var searchQuery = this.value;
-    var results = index.search(searchQuery, {limit: maxResult, enrich: true});
-
-    // flatten results since index.search() returns results for each indexed field
-    const flatResults = new Map(); // keyed by href to dedupe results
-    for (const result of results.flatMap(r => r.result)) {
-      if (flatResults.has(result.doc.href)) continue;
-      flatResults.set(result.doc.href, result.doc);
+  const index = new FlexSearch.Document({
+    tokenize: 'forward',
+    document: { id: 'id', index: ['title', 'description', 'content'] },
+  });
+  const guides = new Map();
+  const roleKeys = new Map();
+  data.forEach((doc, id) => {
+    index.add({ id, title: doc.title, description: doc.description, content: doc.content });
+    (doc.roleKeys || []).forEach(key => roleKeys.set(key.toLowerCase(), id));
+    (doc.guideNames || []).forEach(name => {
+      const key = name.toLowerCase();
+      if (!guides.has(key)) guides.set(key, new Set());
+      guides.get(key).add(id);
+    });
+  });
+  const defaults = ['prologue/introduction', 'userguide/workflow-designer', 'userguide/rules-workspace', 'userguide/tokens-workspace', 'userguide/security', 'userguide/case-handling', 'userguide/document-lifecycle'];
+  let selected = 0;
+  const navigate = position => {
+    const links = Array.from(results.querySelectorAll('a'));
+    if (!links.length) return;
+    selected = (position + links.length) % links.length;
+    links.forEach((link, i) => link.classList.toggle('selected', selected === i));
+    links[selected].scrollIntoView({ block: 'nearest' });
+  };
+  function render() {
+    const query = input.value.trim();
+    const ids = new Set();
+    if (query) {
+      // Keep direct matches ahead of earlier articles that share the same name.
+      const key = query.toLowerCase();
+      const role = roleKeys.get(key.replace(/^id\s+(?=\d+$)/, ''));
+      if (role !== undefined) ids.add(role);
+      guides.get(key)?.forEach(id => ids.add(id));
+      index.search(query, { limit: 12 }).forEach(group => group.result.forEach(id => ids.add(id)));
+    } else {
+      defaults.forEach(path => {
+        const id = data.findIndex(doc => doc.href.endsWith('/docs/' + path + '/'));
+        if (id >= 0) ids.add(id);
+      });
     }
-
-    suggestions.innerHTML = "";
-    suggestions.classList.remove('d-none');
-
-    // inform user that no results were found
-    if (flatResults.size === 0 && searchQuery) {
-      const noResultsMessage = document.createElement('div')
-      noResultsMessage.innerHTML = `No results for "<strong>${searchQuery}</strong>"`
-      noResultsMessage.classList.add("suggestion__no-results");
-      suggestions.appendChild(noResultsMessage);
+    const label = document.createElement('p');
+    label.textContent = query ? (no ? 'Søkeresultater' : 'Search results') : (no ? 'Snarveier' : 'Quick links');
+    results.replaceChildren(label);
+    if (query && !ids.size) label.textContent = (no ? 'Ingen treff for ' : 'No results for ') + '“' + query + '”';
+    Array.from(ids).slice(0, 12).forEach(id => {
+      const item = data[id];
+      const row = document.createElement('a');
+      const section = document.createElement('small');
+      row.href = item.href;
+      row.textContent = item.title;
+      section.textContent = item.section;
+      row.append(section);
+      results.append(row);
+    });
+    navigate(0);
+  }
+  results.addEventListener('click', event => {
+    if (event.target.closest('a')) modal.close();
+  });
+  input.addEventListener('input', render);
+  input.addEventListener('focus', render);
+  modal.addEventListener('close', () => { input.value = ''; });
+  document.addEventListener('keydown', event => {
+    if ((event.metaKey || event.ctrlKey) && ['k', '/'].includes(event.key.toLowerCase())) {
+      event.preventDefault();
+      if (!modal.open) modal.showModal();
+      input.focus();
+    }
+    if (modal.open && event.key === 'Escape') {
+      event.preventDefault();
+      modal.close();
       return;
     }
-
-    // construct a list of suggestions
-    for(const [href, doc] of flatResults) {
-        const entry = document.createElement('div');
-        suggestions.appendChild(entry);
-
-        const a = document.createElement('a');
-        a.href = href;
-        entry.appendChild(a);
-
-        const title = document.createElement('span');
-        title.textContent = doc.title;
-        title.classList.add("suggestion__title");
-        a.appendChild(title);
-
-        const description = document.createElement('span');
-        description.textContent = doc.description;
-        description.classList.add("suggestion__description");
-        a.appendChild(description);
-
-        suggestions.appendChild(entry);
-
-        if(suggestions.childElementCount == maxResult) break;
+    if (!modal.open || event.target !== input) return;
+    if (event.key === 'ArrowDown' || event.key === 'ArrowUp') {
+      event.preventDefault();
+      navigate(selected + (event.key === 'ArrowDown' ? 1 : -1));
+    } else if (event.key === 'Enter') {
+      const link = results.querySelector('.selected');
+      if (link) link.click();
     }
+  });
+  if (!/Mac|iPhone|iPad/.test(navigator.platform)) {
+    document.querySelectorAll('[data-open="finder"] kbd').forEach(key => { key.textContent = 'Ctrl K'; });
   }
-}());
+})();

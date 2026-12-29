@@ -1,10 +1,8 @@
 {{ define "main" }}
-<div class="row justify-content-center">
-  <div class="col-md-12 col-lg-10 col-xl-8">
-    <article>
-      <h1 class="text-center">{{ i18n "404-title" }}</h1>
-      <p class="text-center">{{ i18n "404-text" }}</p>
-    </article>
-  </div>
-</div>
+{{ $no := eq .Lang "no" }}
+<section class="narrow"><p class="eyebrow">404</p>
+<h1>{{ if $no }}Siden finnes ikke{{ else }}Page not found{{ end }}</h1>
+<p class="lead">{{ if $no }}Prøv å søke etter emnet eller gå tilbake til oversikten.{{ else }}Search for the topic or return to the documentation home page.{{ end }}</p>
+<button class="home-search" data-open="finder">{{ partial "ui/icon.html" "search" }}{{ if $no }}Søk i dokumentasjonen…{{ else }}Search documentation…{{ end }}</button>
+<a class="primary" href="{{ .Site.Home.RelPermalink }}">{{ partial "ui/icon.html" "back" }} QM+ Docs</a></section>
 {{ end }}

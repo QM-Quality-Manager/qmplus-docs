@@ -1,0 +1,6 @@
+{{ $no := eq .Lang "no" }}{{ $fmt := cond $no "02.01.2006" "2 January 2006" }}
+<div class="dates">
+  {{ partial "ui/icon.html" "calendar" }}
+  <span>{{ if $no }}Opprettet{{ else }}Created{{ end }} <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format $fmt }}</time></span>
+  <span>{{ if $no }}Sist gjennomgått{{ else }}Last reviewed{{ end }} <time datetime="{{ .Params.last_reviewed }}">{{ time.Format $fmt .Params.last_reviewed }}</time></span>
+</div>

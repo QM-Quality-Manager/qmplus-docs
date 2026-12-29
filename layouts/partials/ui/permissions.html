@@ -1,0 +1,73 @@
+{{- $no := eq .Lang "no" -}}
+{{- $lang := .Lang -}}
+{{- $data := site.Data.privileges -}}
+{{- $total := 0 -}}
+{{- range $data.groups }}{{ $total = add $total (len .roles) }}{{ end -}}
+<div class="permission-list" id="permissions">
+  <div class="permission-tools" hidden>
+    <div class="permission-query">
+      <label>{{ partial "ui/icon.html" "search" }}<input type="search" autocomplete="off" aria-label="{{ if $no }}Søk i systemtillatelser{{ else }}Search system permissions{{ end }}" placeholder="{{ if $no }}Søk på navn, ID eller kode{{ else }}Search name, ID or code{{ end }}"></label>
+      <select aria-label="{{ if $no }}Filtrer etter gruppe{{ else }}Filter by group{{ end }}" data-group>
+        <option value="">{{ if $no }}Alle grupper{{ else }}All groups{{ end }}</option>
+        {{ range $data.groups }}<option value="{{ .key }}">{{ index .label $lang }}</option>{{ end }}
+      </select>
+      <select aria-label="{{ if $no }}Filtrer etter modul eller funksjon{{ else }}Filter by module or feature{{ end }}" data-feature>
+        <option value="">{{ if $no }}Alle moduler{{ else }}All modules{{ end }}</option>
+        <option value="linked">{{ if $no }}Med modul- eller funksjonskrav{{ else }}Requires a module or feature{{ end }}</option>
+        <option value="plain">{{ if $no }}Uten oppgitt krav{{ else }}No listed requirement{{ end }}</option>
+        <option value="restriction">{{ if $no }}Fjerner tilgang{{ else }}Removes access{{ end }}</option>
+        <option value="reserved">{{ if $no }}Reservert{{ else }}Reserved{{ end }}</option>
+        <optgroup label="{{ if $no }}Moduler og funksjoner{{ else }}Modules and features{{ end }}">
+          {{ $options := slice }}
+          {{ range $key, $label := $data.features }}{{ $options = $options | append (dict "key" $key "name" (index $label $lang)) }}{{ end }}
+          {{ range sort $options "name" }}<option value="{{ .key }}">{{ .name }}</option>{{ end }}
+        </optgroup>
+      </select>
+    </div>
+    <div class="permission-count">
+      <span role="status" aria-live="polite"><b>{{ $total }}</b> {{ if $no }}av {{ $total }} tillatelser{{ else }}of {{ $total }} permissions{{ end }}</span>
+      <button type="button" disabled>{{ if $no }}Nullstill filtre{{ else }}Reset filters{{ end }}</button>
+    </div>
+  </div>
+  <p data-empty hidden>{{ if $no }}Ingen treff. Prøv en kortere tekst eller nullstill filtrene.{{ else }}No matches. Try a shorter search or reset the filters.{{ end }}</p>
+  {{ range $data.groups }}
+    <section class="permission-group" id="group-{{ .key }}" data-category="{{ .key }}">
+      <h2>{{ index .label $lang }}</h2>
+      {{ if eq .key "provisioning" }}
+        <p>{{ if $no }}Rollelisten på serveren sjekker SCIM. I rollevalget sjekker QM+ også at Provisjonering er aktivert både for virksomheten og i integrasjonsinnstillingene.{{ else }}The server’s role list checks SCIM. The role picker also checks that Provisioning is enabled for the tenant and in its integration settings.{{ end }}</p>
+      {{ end }}
+      {{ range .roles }}
+        <div class="permission-row" id="role-{{ .id }}" data-id="{{ .id }}" data-features="{{ if .features }}{{ delimit .features " " }}{{ else if .anyFeature }}any{{ end }}"{{ if .restriction }} data-restricts{{ end }}{{ if .reserved }} data-reserved{{ end }}>
+          <div class="permission-title">
+            <h3><a href="#role-{{ .id }}">{{ index .label $lang }}</a></h3>
+            <a class="permission-id" href="#role-{{ .id }}" aria-label="{{ if $no }}Lenke til tillatelse{{ else }}Link to permission{{ end }} {{ .id }}">ID {{ .id }}</a>
+          </div>
+          <div class="permission-keys"><code>{{ .key }}</code>{{ range .aliases }} · <code>{{ . }}</code>{{ end }}</div>
+          <p>{{ index .effect $lang | htmlEscape | replaceRE "ID ([0-9]+)" `<a href="#role-$1">ID $1</a>` | safeHTML }}</p>
+          {{ if eq .id "66" }}
+            <p><a href="{{ relref $ "/docs/userguide/calendars" }}">{{ if $no }}Administrer felles kalendere{{ else }}Manage shared calendars{{ end }}</a></p>
+            <p><a href="{{ relref $ "/docs/userguide/activities" }}">{{ if $no }}Opprett og endre aktiviteter{{ else }}Create and update activities{{ end }}</a></p>
+          {{ else if eq .id "15" }}
+            <p><a href="{{ relref $ "/docs/userguide/calendars/plan" }}">{{ if $no }}Vis kalendere i Aktivitetsplan{{ else }}Show calendars in Activity plan{{ end }}</a></p>
+          {{ end }}
+          {{ if or .features .anyFeature .scope .restriction .reserved }}
+            <div class="permission-tags">
+              {{ if .restriction }}<strong>{{ if $no }}Fjerner tilgang{{ else }}Removes access{{ end }}</strong>{{ end }}
+              {{ if .reserved }}<strong>{{ if $no }}Reservert{{ else }}Reserved{{ end }}</strong>{{ end }}
+              {{ if eq .scope "DEPARTMENT_AND_CHILDREN" }}<span>{{ if $no }}Avdeling og underavdelinger{{ else }}Department and children{{ end }}</span>{{ end }}
+              {{ if eq .scope "assignment" }}<span>{{ if $no }}Avdelingsvalg på bruker{{ else }}Department selection on user{{ end }}</span>{{ end }}
+              {{ if .anyFeature }}<span>{{ if $no }}Minst én funksjon{{ else }}At least one feature{{ end }}</span>{{ end }}
+              {{ $module := .module }}
+              {{ range .features }}
+                <span>{{ if $module }}{{ if $no }}Modul{{ else }}Module{{ end }}{{ else }}{{ if $no }}Funksjon{{ else }}Feature{{ end }}{{ end }} · {{ $title := index (index $data.features .) $lang }}{{ $title }}{{ if ne $title . }} <code>{{ . }}</code>{{ end }}</span>
+              {{ end }}
+              {{ if and .features (not .reserved) }}
+                <a href="{{ relref $ "/docs/userguide/permissions/assign" }}#modules">{{ if $no }}Slik ber du QM+ om aktivering{{ else }}How to request activation from QM+{{ end }}</a>
+              {{ end }}
+            </div>
+          {{ end }}
+        </div>
+      {{ end }}
+    </section>
+  {{ end }}
+</div>

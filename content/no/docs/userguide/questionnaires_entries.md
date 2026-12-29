@@ -3,7 +3,7 @@ title: "Spørreskjemaer"
 description: "En brukerveiledning for arbeid med spørreskjemaer"
 lead: "En brukerveiledning for arbeid med spørreskjemaer."
 date: 2020-10-06T08:48:57+00:00
-lastmod: 2020-10-06T08:48:57+00:00
+lastmod: 2026-12-29
 draft: false
 images: []
 menu:
@@ -12,6 +12,9 @@ menu:
 weight: 32
 toc: true
 ---
+
+> Les den oppdaterte veiledningen [Finn et innlevert svar](../survey-guide/responses/).
+
 Denne delen fokuserer på å søke og få tilgang til `spørreskjemaer`.
 
 Å klikke på `spørreskjemaer` gir tilgang til listen over registrerte spørreskjemaer i systemet.

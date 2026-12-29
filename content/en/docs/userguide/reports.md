@@ -3,7 +3,7 @@ title: "Reports"
 description: "A user guide for working with reports"
 lead: "A user guide for working with reports."
 date: 2020-10-06T08:48:57+00:00
-lastmod: 2020-10-06T08:48:57+00:00
+lastmod: 2026-12-29
 draft: false
 images: []
 menu:
@@ -12,6 +12,9 @@ menu:
 weight: 4
 toc: true
 ---
+
+> Read the updated guide [Reports and status](../reports-guide/).
+
 This section deals with creating and updating `reports`.
 
 Clicking on the `reports` gives access to the list of the reports available.

@@ -1,0 +1,2086 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="description" content="Editorial map of the QM+ web app, bilingual handbook coverage and draft links. Reviewed 29 December 2026.">
+<title>Web app coverage · QM+ documentation</title>
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:light;--bg:#f7f9fc;--panel:#fff;--fg:#142039;--sub:#54657b;--muted:#66748a;--line:#dfe5ec;--soft:#f1f5fa;--brand:#2056cb;--tint:#edf4ff;--shadow:0 2px 3px #162c4b03;--u:#0e886f;--n:#3e6ee3;--r:#cd8316;--e:#8759d4}
+body{margin:0;color:var(--fg);background:var(--bg);font:14px/1.53 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;-webkit-font-smoothing:antialiased}
+button,input,select{font:inherit;color:inherit}button,select{cursor:pointer}a{color:var(--brand);text-decoration:none}a:hover{text-decoration:underline}button{border:0;background:none;padding:0}button:hover{color:var(--brand)}:focus-visible{outline:3px solid #6f9fff;outline-offset:3px}p,h1,h2,h3{margin:0}h1,h2,h3,strong,b{font-weight:640}h1{font-size:clamp(29px,4vw,43px);line-height:1.13;letter-spacing:-.046em}h2{font-size:21px;letter-spacing:-.035em;line-height:1.28}h3{font-size:16px;letter-spacing:-.02em}p{color:var(--sub)}svg{vertical-align:middle;flex-shrink:0}small,.sm{font-size:12px;color:var(--sub)}code{font:12px/1.45 ui-monospace,SFMono-Regular,Consolas,monospace;overflow-wrap:anywhere}
+.wrap{max-width:1188px;margin:auto;padding-inline:32px}.flex,header .wrap,.nav,.rowhead,.legend,.badges,.line,.crumb,.steps,.steps a,.controls,.filters,.footer,.app{display:flex;align-items:center;gap:12px}.between,header .wrap,.rowhead,.footer,.line{justify-content:space-between}
+header{background:var(--panel);border-bottom:1px solid var(--line)}header .wrap{min-height:63px}.mark{font-size:20px;letter-spacing:-1.3px;font-weight:780}.mark span{color:var(--brand)}.crumb{gap:15px;font-size:13px;font-weight:550}.slash{color:var(--muted);font-weight:400}.pill,.doclink{border-radius:7px;display:inline-flex;align-items:center;gap:7px;padding:7px 11px;background:var(--panel);border:1px solid var(--line);font-size:13px;font-weight:550;color:var(--fg)}.pill:hover,.doclink:hover{border-color:var(--brand);color:var(--brand);text-decoration:none}
+.hero{padding-block:35px 27px;display:grid;grid-template-columns:1.26fr 1fr;gap:40px;align-items:center}.kicker{color:var(--brand);font-weight:670;letter-spacing:.105em;text-transform:uppercase;font-size:11px;margin:0 0 9px}.hero p{margin-top:13px;max-width:585px;font-size:15px}.panel,.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow)}.score{padding:18px 22px}.bar{height:8px;display:flex;gap:2px;overflow:hidden;border-radius:4px}.bar i{background:var(--c)}.bar i:first-child{border-radius:4px 0 0 4px}.bar i:last-child{border-radius:0 4px 4px 0}.U{--c:var(--u)}.N{--c:var(--n)}.E{--c:var(--e)}.R{--c:var(--r)}
+.dot{height:9px;width:9px;border-radius:3px;background:var(--c);display:inline-block;flex:none}.numbers{display:grid;grid-template-columns:repeat(4,1fr);margin:11px 0 15px;gap:6px}.numbers button{display:grid;text-align:left;gap:3px}.numbers strong{font-size:27px;letter-spacing:-.03em;line-height:1.2}.numbers span,.legend button,.badge{display:flex;align-items:center;gap:6px;font-size:12px;font-weight:550}.numbers span{color:var(--sub)}.score b{font-size:13px}.score .bar{height:10px}
+.journey{padding:20px 22px 18px;background:linear-gradient(110deg,var(--tint),var(--panel) 88%);border-color:color-mix(in srgb,var(--brand) 21%,var(--line))}.journey h2{font-size:18px}.journey p{font-size:13px;margin:5px 0 15px}.steps{align-items:stretch;gap:20px}.steps a{min-width:0;gap:10px;justify-content:flex-start;flex:1;position:relative;font-size:13px;font-weight:620;line-height:1.35;color:var(--fg);background:var(--panel);border:1px solid var(--line);border-radius:9px;padding:12px 10px}.steps a:hover{color:var(--brand);text-decoration:none;border-color:var(--brand)}.steps a:not(:last-child):after{content:"→";position:absolute;left:calc(100% + 4px);color:var(--muted)}.steps em,.idx{font-size:11px;font-style:normal;font-weight:650;font-variant-numeric:tabular-nums;color:var(--brand)}.steps em{padding:6px 5px;border-radius:6px;background:var(--tint)}
+.nav{gap:25px;margin-top:18px;border-bottom:1px solid var(--line)}.nav a{font-size:14px;padding:13px 0 12px;color:var(--sub);font-weight:580;border-bottom:2px solid transparent;margin-bottom:-1px}.nav a:hover,.nav a[aria-current]{color:var(--brand);text-decoration:none;border-color:var(--brand)}.nav span{font-size:11px;font-weight:550;background:var(--soft);border:1px solid var(--line);padding:2px 6px;border-radius:9px;margin-left:3px}
+.rowhead{margin:25px 0 16px;gap:18px;flex-wrap:wrap}.rowhead p,.caption{font-size:13px;margin-top:5px}.legend,.badges{flex-wrap:wrap;gap:14px;color:var(--sub)}.legend button:hover{text-decoration:underline}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px}.card{padding:17px 18px 16px;display:flex;flex-direction:column;color:var(--fg);transition:box-shadow .16s}.card:hover{text-decoration:none;border-color:var(--brand);box-shadow:0 3px 14px #2056cb11}.card .line{color:var(--muted);margin-bottom:10px;font-size:12px}.card h3{line-height:1.25;font-size:17px}.card p{margin:7px 0 18px;font-size:13px;line-height:1.45;flex:1}.card .bar{height:6px}.badges{gap:11px;margin-top:10px;min-height:19px}.badge{gap:5px;font-weight:500;white-space:nowrap}.badge .dot{height:7px;width:7px}.number{font-variant-numeric:tabular-nums}.idx{font-weight:700;letter-spacing:.06em}.card .go{color:var(--brand)}
+.controls,.filters{flex-wrap:wrap;gap:8px}.controls{margin-top:19px;margin-bottom:12px}.filters{margin:0 0 18px}.controls input,.controls select,.filters button{min-width:0;max-width:100%;border:1px solid var(--line);border-radius:8px;padding:8px 11px;background:var(--panel);font-size:13px}.controls input{flex:1 1 270px}.filters button{padding:6px 10px;display:flex;align-items:center;gap:7px}.filters button[aria-pressed=true]{color:var(--brand);border-color:var(--brand);background:var(--tint);font-weight:600}.controls .clear{color:var(--brand);font-size:13px;padding:6px}.count{margin-left:auto;font-size:13px;color:var(--sub)}
+.block{margin:13px 0 23px;overflow:hidden}.blockhead{padding:15px 20px;background:var(--soft);display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}.blockhead h3{font-size:17px}.blockhead small:last-child{margin-left:auto}.topic{display:grid;grid-template-columns:1.02fr 1.65fr .79fr;gap:24px;padding:18px 20px;border-top:1px solid var(--line);scroll-margin-top:12px;overflow-wrap:anywhere}.topic.target{box-shadow:inset 4px 0 0 var(--brand);background:var(--tint)}.topic h3{font-size:15px;line-height:1.4;margin:6px 0 5px}.topic p{font-size:14px}.topic .app{gap:5px;font-size:12px;align-items:baseline}.topic .app svg{align-self:center}.topic .route{color:var(--sub);font-size:11px;margin-top:4px;display:block}.topic .badge{font-weight:600;font-size:12px}.topic .badge:after{font-size:12px;color:var(--sub);font-weight:450}.topic .dot{height:8px;width:8px}.topic .meta{gap:10px;font-size:12px;color:var(--sub);flex-wrap:wrap}.current{color:var(--sub);font-size:12px}.source{margin-bottom:8px;line-height:1.35}.source:last-child{margin-bottom:0}.draft .doclink{font-weight:650;font-size:13px}.source.draft b{color:var(--u)}.source b{display:block;color:var(--fg);margin-bottom:4px}.doclink{padding:2px 7px;margin:2px 5px 0 0;font-size:11px;border-radius:5px}.gate{display:block;font-size:12px;margin-top:7px;color:var(--sub)}.gate code{font-size:11px}.observed{font-size:11px;color:var(--sub);margin-top:6px}.observed b{color:var(--u)}.empty{text-align:center;padding:35px 16px}
+.notes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:20px}.note{padding:21px}.note h3{margin-bottom:8px}.note p,.note li{font-size:14px;color:var(--sub)}.note p+p,.note li+li{margin-top:10px}.note ul,.note ol{padding-left:19px;margin:8px 0 0}.note b{color:var(--fg)}.note .badge{color:var(--fg);font-size:14px;margin-top:12px}.note.full{grid-column:1/-1}.footer{margin-top:27px;padding:20px 0 35px;border-top:1px solid var(--line);font-size:12px;color:var(--sub);flex-wrap:wrap}.footer a{font-weight:550}.muted{color:var(--sub)}
+@media(max-width:980px){.hero{gap:20px;grid-template-columns:1fr 1fr}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.steps a{font-size:12px;padding:10px 8px;gap:5px}.steps{gap:17px}.steps a:not(:last-child):after{left:calc(100% + 2px)}.topic{grid-template-columns:1fr 1.35fr .73fr;gap:15px}.wrap{padding-inline:20px}}
+@media(max-width:760px){.hero,.notes{grid-template-columns:1fr}.steps{display:grid;grid-template-columns:1fr 1fr;gap:7px}.steps a:not(:last-child):after{display:none}.steps a{font-size:13px}.journey{padding:16px}.hero{padding-block:24px 18px}.crumb .optional,header small{display:none}.topic{grid-template-columns:1fr;gap:10px}.current{display:flex;gap:12px;flex-wrap:wrap}.source{margin:0}.count{width:100%;margin:4px 0}.nav{gap:19px;flex-wrap:wrap}.rowhead{margin-top:18px}.note{padding:16px}.blockhead,.topic{padding:15px}.blockhead{gap:4px 10px}.blockhead small:last-child{margin:0;flex-basis:100%}.controls select{flex:auto}}
+@media(max-width:560px){.grid{grid-template-columns:1fr}.wrap{padding-inline:14px}.crumb{gap:9px}.hero p{font-size:14px}.score{padding:14px}.numbers span{font-size:11px;gap:4px}.numbers strong{font-size:23px}.nav{gap:15px}.nav a{font-size:13px}.nav span{display:none}.steps{grid-template-columns:1fr}.steps a{padding:6px 10px;gap:9px}.legend{gap:10px}.journey .line{align-items:flex-start;flex-wrap:wrap;gap:6px}.rowhead{gap:11px}.footer{display:block}.footer a{display:block;margin-top:8px}.card p{margin-bottom:14px}.controls input{flex-basis:100%}}
+@media(prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#0e1420;--fg:#edf3ff;--sub:#b1bed3;--muted:#a3b2ca;--panel:#161f30;--soft:#1d293b;--line:#2f3e57;--tint:#192d50;--brand:#91b7ff;--n:#739cff;--u:#52c5a4;--e:#bb91ff;--r:#f4b655}}
+@media print{body{background:white;color:black}.wrap{padding:0}.hero{grid-template-columns:1fr 1fr;padding:12px 0}.hero h1{font-size:28px}.hero p,.card p,.topic p{font-size:11px}.score{padding:10px}.card,.topic,.note,.journey{break-inside:avoid}.nav,.controls,.filters,.footer,header a{display:none}.grid{grid-template-columns:1fr 1fr;gap:7px}.card{padding:12px}.bar,.dot{print-color-adjust:exact;-webkit-print-color-adjust:exact}.topic{grid-template-columns:1fr 1.6fr .7fr;gap:15px;padding:12px}.block{overflow:visible}.steps a{font-size:11px}.steps{gap:4px}.steps a:after{display:none}.card h3,.topic h3{font-size:14px}.blockhead{break-after:avoid}}
+</style>
+</head>
+<body>
+<header id="top"><div class="wrap">
+<div class="crumb"><div class="mark">QM<span>+</span></div><span class="slash">/</span>Documentation<span class="slash optional">/</span><span class="muted optional">Planning</span></div>
+<div class="flex"><small>29 December 2026</small><a class="pill" href="http://127.0.0.1:1387/docs/userguide/" target="_blank" rel="noopener noreferrer">Local guides ↗</a></div>
+</div></header>
+<main class="wrap">
+<section class="hero">
+<div><div class="kicker">Web app &nbsp; / &nbsp; English + Bokmål</div>
+<h1>Documentation coverage</h1>
+<p><strong>19 new handbooks · 96 chapters in each language.</strong> Open <a href="#topics">All topics</a> to review the English and Bokmål drafts. The colours show coverage before this writing pass.</p></div>
+<div class="panel score" id="score"></div>
+</section>
+<section class="panel journey">
+<div class="line"><h2>Review &nbsp;·&nbsp; From report to resolution</h2><a href="#wave-1"><strong>See all 14 topics →</strong></a></div>
+<p>A teacher spots a loose handrail. Follow the report from form setup to the completed repair. Each step opens the topic with links to both drafts.</p>
+<div class="steps">
+<a href="#topic-forms"><em>01</em>Build the form</a>
+<a href="#topic-caseprefs"><em>02</em>Set deadlines & alerts</a>
+<a href="#topic-register"><em>03</em>Report the hazard</a>
+<a href="#topic-handler"><em>04</em>Assign the case</a>
+<a href="#topic-actions"><em>05</em>Verify & close</a>
+</div>
+</section>
+<nav id="views" class="nav" aria-label="Coverage views"><a id="mapTab" href="#map">Area map <span>13</span></a><a id="listTab" href="#topics">All topics <span>111</span></a><a id="notesTab" href="#review">Evidence & scope</a></nav>
+<section id="view"><noscript>Open this local report in a browser with JavaScript enabled to browse the map and its topic links.</noscript></section>
+<footer class="footer"><div>Planning snapshot &nbsp;·&nbsp; 29 December 2026 &nbsp;·&nbsp; QM+ web app &nbsp;·&nbsp; EN / NB</div><a href="#top" onclick="window.scrollTo(0,0);return false">Back to top ↑</a></footer>
+</main>
+<script id="data" type="application/json">
+{
+ "groups": [
+  [
+   "forms",
+   "Forms & Data",
+   "Skjema og data",
+   "Start with an incident form for a loose handrail. Use it again when teaching registration, routing and reporting.",
+   "Admin → Forms & Data"
+  ],
+  [
+   "work",
+   "Registration, board & archive",
+   "Registrering, sakstavle og arkiv",
+   "Follow the same report as the person who submitted it, the handler and the action owner.",
+   "Header · Home · Cases board · Archive"
+  ],
+  [
+   "prefs",
+   "Organisation preferences",
+   "Preferanser for virksomheten",
+   "Map the whole Preferences column. Case defaults, notification policy and outgoing email affect the same report at different points.",
+   "Admin → Preferences"
+  ],
+  [
+   "docs",
+   "Documents, hearings & audits",
+   "Dokumenter, høringer og revisjoner",
+   "Use one procedure, from creating its folder to showing the published version to a reader.",
+   "Documents · Admin → Documents · Archive · Revisions"
+  ],
+  [
+   "daily",
+   "Getting started & daily work",
+   "Kom i gang og finn frem",
+   "A new employee needs to know which organisation, department and user type are active before looking for work.",
+   "Sign-in · Header · Home · Personal settings"
+  ],
+  [
+   "reports",
+   "Reports, status & risk",
+   "Rapporter, status og risiko",
+   "Use the incident and its corrective action to explain why different totals can all be valid.",
+   "Reports · Status · Risk Analysis · Revisions"
+  ],
+  [
+   "planning",
+   "Activity plan & dashboards",
+   "Aktivitetsplan og dashbord",
+   "Calendar and activity setup are covered. Complete the participant and supervisor journeys.",
+   "Activity plan · Admin → Calendars · Dashboard"
+  ],
+  [
+   "admin",
+   "Access, workflows & security",
+   "Tilgang, arbeidsflyter og sikkerhet",
+   "Most administration basics are covered. Add context for choosing the right area and a separate advanced escalation guide.",
+   "Admin → Users & Departments · Workflows & Rules · Security"
+  ],
+  [
+   "tools",
+   "Administrative tools",
+   "Administrative verktøy",
+   "Use fictional examples for changes that affect shared data. Give a clear way to check the outcome.",
+   "Admin → Tools"
+  ],
+  [
+   "connections",
+   "Integrations & mail",
+   "Integrasjoner og e-post",
+   "Show what QM+ enables, which settings an administrator controls and how to recognise a working connection.",
+   "Admin → Preferences → Integrations · AI"
+  ],
+  [
+   "optional",
+   "Quality & specialist modules",
+   "Kvalitet og tilleggsmoduler",
+   "These areas have their own audiences. Pick the next module according to customer demand and verify with an enabled account.",
+   "Routines · Competence · Certifications · Inventory · Marketplace"
+  ],
+  [
+   "knowledge",
+   "Knowledge, AI & collaboration",
+   "Kunnskap, KI og samarbeid",
+   "Document what people can find, who can see it and how to verify generated content with the source.",
+   "Search · Corpus · Wiki · Forum · Chat · Meetings"
+  ],
+  [
+   "crm",
+   "CRM",
+   "CRM",
+   "Use one example from intake to contract. Include both the salesperson and the administrator.",
+   "CRM → Workspace · Pipeline · Accounts · Revenue · Insights · Administration"
+  ]
+ ],
+ "topics": [
+  [
+   "forms",
+   "forms",
+   1,
+   "R",
+   "Build and test a form",
+   "Forms",
+   "Skjemaer",
+   "/admin/forms-hub/forms",
+   "forms",
+   "Cover the builder, field types, required answers, conditions, draft and preview. Connect the workflow, compare versions and check who can register.",
+   ""
+  ],
+  [
+   "form-types",
+   "forms",
+   1,
+   "R",
+   "Choose a form type",
+   "Form Types",
+   "Skjematyper",
+   "/admin/forms-hub/form-types",
+   "form_types",
+   "Set the workflow, risk option, colour and default fields. Compare a new form with an existing form of the same type.",
+   ""
+  ],
+  [
+   "categories",
+   "forms",
+   1,
+   "R",
+   "Build a category tree",
+   "Categories",
+   "Kategorier",
+   "/admin/forms-hub/categories",
+   "categories",
+   "Create and reorder a hierarchy, use it on a form and check references before changing a category.",
+   ""
+  ],
+  [
+   "fields",
+   "forms",
+   1,
+   "E",
+   "Field reference and restricted answers",
+   "Forms",
+   "Skjemaer",
+   "/admin/forms-hub/forms",
+   "!tutorials/hidden_fields,permissions/custom",
+   "Show what each component collects and how to configure it. Compare a reporter and a handler viewing a restricted field. The existing hidden-field example is English only.",
+   ""
+  ],
+  [
+   "tasks",
+   "forms",
+   1,
+   "R",
+   "Attach a task template",
+   "Task Templates",
+   "Oppgavemaler",
+   "/admin/forms-hub/task-templates",
+   "tasks_templates",
+   "Set up repeatable steps, map them to the form and check the tasks on a new case.",
+   ""
+  ],
+  [
+   "themes",
+   "forms",
+   2,
+   "N",
+   "Design a form theme",
+   "Themes",
+   "Temaer",
+   "/admin/forms-hub/themes",
+   "",
+   "Use a reusable appearance, preview a long form on a phone and show where the theme is selected.",
+   ""
+  ],
+  [
+   "tags",
+   "forms",
+   2,
+   "N",
+   "Manage tag clouds",
+   "Tag Clouds",
+   "Taggskyer",
+   "/admin/forms-hub/tag-clouds",
+   "",
+   "Create a vocabulary, add translated tags and check where they can be selected.",
+   ""
+  ],
+  [
+   "survey",
+   "forms",
+   2,
+   "R",
+   "Design a questionnaire",
+   "Questionnaires",
+   "Spørreskjemaer",
+   "/admin/forms-hub/questionnaires",
+   "questionnaires",
+   "Build pages, choose question types and scoring, preview, version and hand off to respondents.",
+   ""
+  ],
+  [
+   "models",
+   "forms",
+   3,
+   "R",
+   "Define a risk model",
+   "Risk Models",
+   "Risikomodeller",
+   "/admin/forms-hub/risk-models",
+   "risk_models",
+   "Build a matrix and scales, check the calculated level with a sample response and explain version changes.",
+   ""
+  ],
+  [
+   "external",
+   "forms",
+   4,
+   "N",
+   "Offer an external form",
+   "Forms",
+   "Skjemaer",
+   "/admin/forms-hub/forms",
+   "",
+   "Explain the external settings, embedding, public submission and how a handler receives the entry. Include privacy and duplicate checks.",
+   "EXTERNAL_FORM"
+  ],
+  [
+   "register",
+   "work",
+   1,
+   "N",
+   "Register a message",
+   "Register new message",
+   "Registrer ny melding",
+   "/form/:id/entry",
+   "workflow-designer/use",
+   "Choose a form and department, save a draft, attach evidence and submit. Show where to check an uncertain submission and how to retry an attachment.",
+   ""
+  ],
+  [
+   "board",
+   "work",
+   1,
+   "R",
+   "Find work on the cases board",
+   "Cases board",
+   "Sakstavle",
+   "/case-board",
+   "case_board",
+   "Filter by department and status, open a card and explain missing transitions or a dialog that asks for a reason.",
+   ""
+  ],
+  [
+   "handler",
+   "work",
+   1,
+   "E",
+   "Handle a message from assignment to closure",
+   "Messages",
+   "Meldinger",
+   "/case/message",
+   "cases,workflow-designer/use",
+   "Find the right entry, check handler and deadline, record the decision and verify the outcome in history. Existing Archive instructions focus on columns and filters.",
+   ""
+  ],
+  [
+   "actions",
+   "work",
+   1,
+   "E",
+   "Assign and follow up an action",
+   "Actions",
+   "Tiltak",
+   "/case/action",
+   "cases,workflow-designer/examples",
+   "Create a corrective action from the report. Explain responsibility, evidence, approval when configured and the effect on the parent case.",
+   ""
+  ],
+  [
+   "archive",
+   "work",
+   1,
+   "R",
+   "Find a previous case",
+   "Archive",
+   "Arkiv",
+   "/case/message",
+   "cases",
+   "Explain Archive versus Cases board, filters, saved columns and finding the same message, action, document, hearing or audit later.",
+   ""
+  ],
+  [
+   "respond",
+   "work",
+   2,
+   "N",
+   "Answer a questionnaire",
+   "New questionnaire",
+   "Opprett nytt spørreskjema",
+   "/questionnaire/:versionId/entry",
+   "questionnaires_entries",
+   "Choose the right questionnaire, complete responses and confirm registration. Show what to check when an answer is required.",
+   ""
+  ],
+  [
+   "responses",
+   "work",
+   2,
+   "R",
+   "Review questionnaire entries",
+   "Questionnaire entries",
+   "Spørreskjemar",
+   "/case/questionnaire",
+   "questionnaires_entries",
+   "Find the right response and version in Archive, inspect answers and explain which report to open next.",
+   ""
+  ],
+  [
+   "general",
+   "prefs",
+   0,
+   "U",
+   "General preferences",
+   "General",
+   "Generell",
+   "/admin/preferences/general",
+   "general-preferences",
+   "Company details, sign-in heading, user search scope, time zone and the shared email switch. Link from the more specific tabs.",
+   ""
+  ],
+  [
+   "caseprefs",
+   "prefs",
+   1,
+   "R",
+   "Set case defaults",
+   "Case related",
+   "Saksrelatert",
+   "/admin/preferences/case-related",
+   "preferences,workflow-designer/case-settings",
+   "Compare organisation, workflow and form settings for due dates, reminders and escalation. Show board options and the effect of resetting saved user views.",
+   ""
+  ],
+  [
+   "policy",
+   "prefs",
+   1,
+   "R",
+   "Decide who gets notified",
+   "Notification policy",
+   "Varslingspolicy",
+   "/admin/preferences/notification-policy",
+   "preferences,workflow-designer/notifications",
+   "Replace the old Notifications section. Explain event defaults, channels, overrides and personal controls. Trace a missing notification from a case.",
+   ""
+  ],
+  [
+   "email",
+   "prefs",
+   1,
+   "R",
+   "Set up outgoing email",
+   "Email",
+   "E-post",
+   "/admin/preferences/email",
+   "preferences,general-preferences/email",
+   "Separate the General switch from sender, SMTP and test settings. Show how to diagnose delivery and where inbound mail is configured.",
+   ""
+  ],
+  [
+   "templates",
+   "prefs",
+   1,
+   "N",
+   "Edit a notification template",
+   "Templates",
+   "Maler",
+   "/admin/preferences/templates",
+   "",
+   "Choose language, insert fields in subject and body, preview a realistic message and show how to restore defaults.",
+   ""
+  ],
+  [
+   "searchdefault",
+   "prefs",
+   2,
+   "N",
+   "Set the starting search tab",
+   "Search",
+   "Søk",
+   "/admin/preferences/search",
+   "general-preferences/search",
+   "Choose which entity type opens first. Explain how this differs from the department scope of a user picker under General.",
+   ""
+  ],
+  [
+   "secsettings",
+   "prefs",
+   2,
+   "R",
+   "Set sign-in and token policies",
+   "Security settings",
+   "Sikkerhetsinnstillinger",
+   "/admin/preferences/security",
+   "preferences,tokens-workspace",
+   "Cover password checks, two-factor requirements, single sign-on display and API token lifetime. Link to the separate login history guide.",
+   ""
+  ],
+  [
+   "mobile",
+   "prefs",
+   2,
+   "R",
+   "Configure mobile access",
+   "Mobile settings",
+   "Mobilinnstillinger",
+   "/admin/preferences/mobile",
+   "preferences,tokens-workspace/mobile",
+   "Explain location recording, AI and app links, what a user sees on the device and where an administrator reviews sessions.",
+   ""
+  ],
+  [
+   "logos",
+   "prefs",
+   2,
+   "R",
+   "Change logos",
+   "Upload Logos",
+   "Last opp logoer",
+   "/admin/preferences/logos",
+   "preferences",
+   "Choose the image slot, crop a logo and check sign-in, document and department-specific results.",
+   ""
+  ],
+  [
+   "storage",
+   "prefs",
+   3,
+   "R",
+   "Check storage and file counts",
+   "Status overview",
+   "Statusoversikt",
+   "/admin/preferences/status",
+   "preferences",
+   "Explain size, file counts and units. Distinguish storage figures from the operational Status menu.",
+   ""
+  ],
+  [
+   "aiprefs",
+   "prefs",
+   4,
+   "N",
+   "Choose visible AI features",
+   "AI Settings",
+   "AI Instillinger",
+   "/admin/preferences/ai",
+   "",
+   "List the available search, questionnaire and summary controls. Verify each switch with the relevant feature enabled before describing it.",
+   "AI features vary by module"
+  ],
+  [
+   "integrations",
+   "prefs",
+   3,
+   "R",
+   "Navigate the integration cards",
+   "Integrations",
+   "Integrasjoner",
+   "/admin/preferences/integrations",
+   "preferences",
+   "Explain feature availability, activation, configuration and update permissions. Link to the separate setup tasks below.",
+   ""
+  ],
+  [
+   "corpusconfig",
+   "prefs",
+   4,
+   "N",
+   "Set up corpus sources",
+   "Corpus",
+   "Corpus",
+   "/admin/preferences/corpus",
+   "",
+   "Explain available sources and access. Check in the explorer that the intended source can be read.",
+   "CORPUS"
+  ],
+  [
+   "logs",
+   "prefs",
+   3,
+   "N",
+   "Read integration errors",
+   "Error Logs",
+   "Feillogger",
+   "/admin/preferences/logs",
+   "",
+   "Find a failed operation, relate it to its integration and identify safe details to give support. The tab depends on integration update access.",
+   "Integration update access"
+  ],
+  [
+   "sync",
+   "prefs",
+   4,
+   "N",
+   "Monitor sync and provisioning",
+   "Sync & Provisioning",
+   "Systemprovisjonering",
+   "/admin/preferences/provisioning",
+   "",
+   "Explain how to check the sync scope, account outcomes and failures. Compare with configuring a connector under Integrations.",
+   "Provisioning search access"
+  ],
+  [
+   "billing",
+   "prefs",
+   4,
+   "N",
+   "Review billing",
+   "Billing",
+   "Fakturering",
+   "/admin/preferences/billing",
+   "",
+   "Walk an authorised billing contact through subscription status, invoices and usage. Use example records.",
+   "Billing menu access"
+  ],
+  [
+   "read",
+   "docs",
+   2,
+   "R",
+   "Find the current procedure",
+   "Documents",
+   "Dokumenter",
+   "/documents",
+   "documents,document-dashboards",
+   "Browse a published dashboard, open the procedure, check the version and favourite it. Explain why a colleague may see a different selection.",
+   ""
+  ],
+  [
+   "folders",
+   "docs",
+   2,
+   "R",
+   "Manage document folders",
+   "Documents Manager",
+   "Dokumentbehandler",
+   "/admin/documents-hub/documents",
+   "document_manager,user-groups/folders",
+   "Build a folder tree, set scope and inherited group access, move or copy a document and verify the reader’s access.",
+   ""
+  ],
+  [
+   "author",
+   "docs",
+   2,
+   "R",
+   "Create and edit documents",
+   "Documents Manager",
+   "Dokumentbehandler",
+   "/admin/documents-hub/documents",
+   "document_manager",
+   "Walk through the currently offered file, link and editor formats. Include metadata, drafts, conflicts and the correct place to continue editing.",
+   ""
+  ],
+  [
+   "publish",
+   "docs",
+   2,
+   "E",
+   "Approve, publish and revise",
+   "Documents",
+   "Dokumenter",
+   "/case/document",
+   "cases,document_manager",
+   "Compare draft and published versions, route for review, record the decision and verify the version readers receive.",
+   ""
+  ],
+  [
+   "hearing",
+   "docs",
+   2,
+   "E",
+   "Run and answer a hearing",
+   "Hearings",
+   "Høringer",
+   "/case/hearing",
+   "cases,user-groups/reviews",
+   "Start a hearing from the document, choose participants and a deadline, respond and show how the owner handles feedback.",
+   ""
+  ],
+  [
+   "audit",
+   "docs",
+   2,
+   "E",
+   "Run and follow up an audit",
+   "Audits",
+   "Revisjoner",
+   "/case/audit",
+   "cases,user-groups/reviews",
+   "Assign reviewers, work through an audit, record findings and verify closure or follow-up actions.",
+   ""
+  ],
+  [
+   "worklists",
+   "docs",
+   3,
+   "N",
+   "Manage reviews and link monitoring",
+   "Revisions",
+   "Revisjoner",
+   "/revision/views/hearings",
+   "",
+   "Explain the Documents, Hearings and Monitoring worklists in Revisions. Find outstanding reviews and trace a monitored link to its document.",
+   ""
+  ],
+  [
+   "sharepointdocs",
+   "docs",
+   4,
+   "R",
+   "Work with SharePoint sources",
+   "External Sources",
+   "Eksterne kilder",
+   "/admin/documents-hub/external-sources",
+   "document_manager",
+   "Update the older import and export examples. Show external sources, linked documents and sync errors with an active SharePoint configuration.",
+   "MICROSOFT_SHAREPOINT"
+  ],
+  [
+   "document-dashboards",
+   "docs",
+   0,
+   "U",
+   "Build a document dashboard",
+   "Dashboards",
+   "Dashbord",
+   "/admin/documents-hub/dashboards",
+   "document-dashboards",
+   "Audience, components, layout, preview and history are covered. Reuse the reader example in the publishing walkthrough.",
+   ""
+  ],
+  [
+   "login",
+   "daily",
+   2,
+   "N",
+   "Sign in and recover access",
+   "Sign-in",
+   "Innlogging",
+   "/auth/",
+   "security",
+   "Select an organisation, sign in, handle two-factor prompts, choose a user type and recover a password. Explain when to contact an administrator.",
+   ""
+  ],
+  [
+   "switch",
+   "daily",
+   2,
+   "N",
+   "Switch department or user type",
+   "Account and department",
+   "Konto og avdeling",
+   "/home",
+   "user-types,users/access",
+   "Show the active context, switch it, then check the opening page, forms, cases and documents. Explain how to sign out.",
+   ""
+  ],
+  [
+   "home",
+   "daily",
+   2,
+   "N",
+   "Use Home",
+   "Home",
+   "Hjem",
+   "/home",
+   "",
+   "Walk through Messages, Cases, Documents and Activities. Pick the right starting point and return to an item after leaving it.",
+   ""
+  ],
+  [
+   "personal",
+   "daily",
+   2,
+   "R",
+   "Set personal preferences",
+   "Personal preferences",
+   "Personlige innstillinger",
+   "/user/preferences/general",
+   "user_preferences",
+   "Update the personal profile, user type choices, notifications and appearance. Explain what resetting personal views affects.",
+   ""
+  ],
+  [
+   "search",
+   "daily",
+   2,
+   "N",
+   "Search for a case or document",
+   "Search",
+   "Søk",
+   "/search/all",
+   "",
+   "Start in the header, choose the record type, narrow by scope, open a result and distinguish no match from restricted access.",
+   ""
+  ],
+  [
+   "saved",
+   "daily",
+   2,
+   "N",
+   "Use bookmarks and notifications",
+   "Bookmarks and notifications",
+   "Bokmerker og varsler",
+   "/home",
+   "",
+   "Save and reopen a shortcut, follow a notification, and find personal delivery options. Include a target that is no longer available.",
+   ""
+  ],
+  [
+   "help",
+   "daily",
+   3,
+   "N",
+   "Find help and recent changes",
+   "Q Help",
+   "Q Hjelp",
+   "/documentation",
+   "!prologue/introduction",
+   "Explain the help menu, contextual help, documentation and Latest changes. Show how to ask for support without sharing case data.",
+   ""
+  ],
+  [
+   "case-report",
+   "reports",
+   3,
+   "R",
+   "Build a case report",
+   "Case reports",
+   "Saksrapporter",
+   "/report/case",
+   "reports",
+   "Choose case types and date range, configure a grouping, preview and check a total against the filtered Archive.",
+   ""
+  ],
+  [
+   "risk-report",
+   "reports",
+   3,
+   "R",
+   "Build a risk report",
+   "Risk reports",
+   "Risikorapporter",
+   "/report/risk",
+   "reports,risk_models",
+   "Select the model and scope, explain the measures and compare a sample with the underlying risk messages.",
+   ""
+  ],
+  [
+   "survey-report",
+   "reports",
+   3,
+   "N",
+   "Analyse questionnaire results",
+   "Questionnaire/Checklist",
+   "Spørreskjema/sjekkliste",
+   "/report/questionnaire",
+   "questionnaires_entries",
+   "Choose responses and a version, interpret unanswered questions and compare totals with Archive.",
+   ""
+  ],
+  [
+   "queries",
+   "reports",
+   3,
+   "N",
+   "Build and check a query report",
+   "Queries",
+   "Rapportspørringer",
+   "/report/query",
+   "",
+   "Choose data, fields and filters. Preview, verify row counts and explain when to use a query over a standard report.",
+   ""
+  ],
+  [
+   "operational",
+   "reports",
+   3,
+   "N",
+   "Read status overviews",
+   "Status",
+   "Status",
+   "/status/message",
+   "",
+   "Compare Messages, Risk and Documents. Explain time period, department selection and why these totals can differ from a report.",
+   ""
+  ],
+  [
+   "risk-entry",
+   "reports",
+   3,
+   "N",
+   "Follow up risk messages",
+   "Risk Messages",
+   "Risikomeldinger",
+   "/risk/messages",
+   "risk_models",
+   "Open a risk entry, read the assessment and trace actions back to the source case. Show how model changes affect interpretation.",
+   ""
+  ],
+  [
+   "risk-analysis",
+   "reports",
+   4,
+   "N",
+   "Group and analyse risks",
+   "Risk Analysis",
+   "Risikoanalyse",
+   "/risk/analysis",
+   "",
+   "Follow the Groups, Risk Status and Risk analysis views. Use a single assessed risk to explain scope and changes over time.",
+   "RISK_NEW_GEN"
+  ],
+  [
+   "risk-review",
+   "reports",
+   3,
+   "N",
+   "Run a risk revision",
+   "Risk",
+   "Risiko",
+   "/revision/risk",
+   "",
+   "Create a review, choose the data set, compare two assessments and explain the comparison output.",
+   ""
+  ],
+  [
+   "action-review",
+   "reports",
+   3,
+   "N",
+   "Review corrective actions",
+   "Actions",
+   "Tiltak",
+   "/revision/action",
+   "",
+   "Choose the review population and period, inspect open actions and explain how a revision differs from updating an individual action.",
+   ""
+  ],
+  [
+   "calendars",
+   "planning",
+   0,
+   "U",
+   "Administer calendars",
+   "Calendars",
+   "Kalendere",
+   "/admin/calendar",
+   "calendars",
+   "Create, edit, set department visibility and manage status. Personal show or hide controls are covered too.",
+   ""
+  ],
+  [
+   "activities",
+   "planning",
+   0,
+   "U",
+   "Create and update activities",
+   "Activity plan",
+   "Aktivitetsplan",
+   "/calendar/activity-overview/resourceTimelineWeek",
+   "activities",
+   "Dates, repetitions, tasks, documents, participants, reminders and updates are covered for the organiser.",
+   ""
+  ],
+  [
+   "plan",
+   "planning",
+   2,
+   "R",
+   "Work from the activity plan",
+   "Activity plan",
+   "Aktivitetsplan",
+   "/calendar/activity-overview/resourceTimelineWeek",
+   "activity_plan,calendars/plan",
+   "Compare the timeline, calendar and annual wheel. Find a specific occurrence as a participant and complete an assigned task.",
+   ""
+  ],
+  [
+   "status-activities",
+   "planning",
+   3,
+   "N",
+   "Monitor activity completion",
+   "Status Activities",
+   "Status Aktiviteter",
+   "/activity/status",
+   "",
+   "Compare the views by activity, department and user. Verify missing or incomplete work against a specific occurrence.",
+   ""
+  ],
+  [
+   "feeds",
+   "planning",
+   3,
+   "R",
+   "Subscribe to a calendar",
+   "Calendar subscription",
+   "Kalenderabonnement",
+   "/calendar/activity-overview/resourceTimelineWeek",
+   "!tutorials/calendaricallinkcreator",
+   "Refresh the subscription example, including where to find the link, how to handle it privately and how to diagnose stale events.",
+   ""
+  ],
+  [
+   "shared",
+   "planning",
+   0,
+   "U",
+   "Build a user type dashboard",
+   "User Types",
+   "Brukertyper",
+   "/admin/user-management/usertypes",
+   "user-type-dashboards",
+   "The component catalogue, visibility, editing, owners and maintenance are covered. Reuse its examples in the reports guide.",
+   ""
+  ],
+  [
+   "private",
+   "planning",
+   0,
+   "U",
+   "Build a private dashboard",
+   "Dashboard",
+   "Dashbord",
+   "/dashboard",
+   "private-dashboards",
+   "Personal dashboard creation, components and management are covered. Link this from the first sign-in guide.",
+   ""
+  ],
+  [
+   "dashboard-use",
+   "planning",
+   2,
+   "E",
+   "Use a shared dashboard",
+   "Dashboard",
+   "Dashbord",
+   "/dashboard",
+   "user-type-dashboards,private-dashboards",
+   "Teach readers to choose a board, interpret tiles, open source items and diagnose empty components without editing the shared layout.",
+   ""
+  ],
+  [
+   "overview",
+   "admin",
+   3,
+   "N",
+   "Choose an administration area",
+   "Overview",
+   "Oversikt",
+   "/admin/overview",
+   "",
+   "Give new administrators a short decision tree for finding people, preferences, forms, documents and access. Include missing menu entries.",
+   ""
+  ],
+  [
+   "users",
+   "admin",
+   0,
+   "U",
+   "Manage users and substitutes",
+   "Users",
+   "Brukere",
+   "/admin/user-management/users",
+   "users",
+   "User accounts, assignments, permissions and substitution periods are covered.",
+   ""
+  ],
+  [
+   "groups",
+   "admin",
+   0,
+   "U",
+   "Manage groups",
+   "Groups",
+   "Grupper",
+   "/admin/user/groups",
+   "user-groups",
+   "Membership, administrators, folders, hearings and audits are covered. Keep the direct Groups route because the hub may omit the tab.",
+   ""
+  ],
+  [
+   "types",
+   "admin",
+   0,
+   "U",
+   "Manage user types",
+   "User Types",
+   "Brukertyper",
+   "/admin/user-management/usertypes",
+   "user-types",
+   "Starting pages, shared and fine-grained permissions are covered. Dashboard setup has a separate handbook.",
+   ""
+  ],
+  [
+   "permission",
+   "admin",
+   0,
+   "U",
+   "Assign permissions",
+   "Permissions",
+   "Tillatelser",
+   "/admin/user-management/permissions",
+   "permissions,!references/permissions",
+   "System permissions, custom permissions, role associations and the separate system reference are covered. Keep module activation notes current.",
+   ""
+  ],
+  [
+   "departments",
+   "admin",
+   0,
+   "U",
+   "Maintain departments",
+   "Departments",
+   "Avdelinger",
+   "/admin/user-management/departments",
+   "departments",
+   "Create, move, edit and deactivate departments. Cross-link to the Tools guide for moving records.",
+   ""
+  ],
+  [
+   "workflow",
+   "admin",
+   0,
+   "U",
+   "Design a workflow",
+   "Workflows",
+   "Arbeidsflyter",
+   "/admin/workflow-hub/workflows",
+   "workflow-designer",
+   "Statuses, transitions, dialogs, diagrams, deadlines and testing are covered. Use this example in the form builder guide.",
+   ""
+  ],
+  [
+   "rules",
+   "admin",
+   0,
+   "U",
+   "Create and test rules",
+   "Rules",
+   "Regler",
+   "/admin/workflow-hub/rules",
+   "rules-workspace",
+   "Handler selection, conditions, status and notification rules, simulation and troubleshooting are covered.",
+   ""
+  ],
+  [
+   "escalations",
+   "admin",
+   4,
+   "N",
+   "Configure advanced escalations",
+   "Escalations",
+   "Eskaleringer",
+   "/admin/workflow-hub/escalations",
+   "rules-workspace/rule-types,workflow-designer/case-settings",
+   "Walk through policies, bindings, business calendars, simulation and run history. The Rules guide explains recipient selection only. This tab also checks escalation read access.",
+   "ESCALATION_ADVANCED"
+  ],
+  [
+   "tokens",
+   "admin",
+   0,
+   "U",
+   "Manage API tokens and mobile sessions",
+   "Tokens",
+   "Tokener",
+   "/admin/security-hub/tokens",
+   "tokens-workspace",
+   "Creation, assignment, client credentials, replacement, deletion and mobile sessions are covered. Reuse the MCP client chapter.",
+   ""
+  ],
+  [
+   "security",
+   "admin",
+   0,
+   "U",
+   "Investigate login history",
+   "Security",
+   "Sikkerhet",
+   "/admin/security-hub/security",
+   "security",
+   "The login table, map, failure details and missing results are covered. Link to Security settings for changes to policy.",
+   ""
+  ],
+  [
+   "qr",
+   "tools",
+   3,
+   "N",
+   "Build and print a QR link collection",
+   "Tools",
+   "Verktøy",
+   "/admin/tools-hub/tools",
+   "",
+   "Choose a destination and visibility, generate a code and test the scan as a reader with the intended permissions.",
+   ""
+  ],
+  [
+   "move",
+   "tools",
+   3,
+   "N",
+   "Move data between departments",
+   "Move Data",
+   "Flytt data",
+   "/admin/tools-hub/move-data",
+   "departments",
+   "Show how to choose source, destination and affected records. Explain what changes and how to confirm the result. Moving a department is a separate task.",
+   ""
+  ],
+  [
+   "convert",
+   "tools",
+   3,
+   "N",
+   "Convert Word documents",
+   "Convert",
+   "Konverter",
+   "/admin/tools-hub/convert",
+   "",
+   "Explain eligible source documents, progress, failed items and how to compare the converted result with the original.",
+   ""
+  ],
+  [
+   "mcp",
+   "connections",
+   4,
+   "E",
+   "Connect an MCP client",
+   "MCP server",
+   "MCP-server",
+   "/admin/preferences/integrations",
+   "tokens-workspace/connect",
+   "Expand the existing token example to cover the MCP server card, browser sign-in, API token alternative, scopes and a read-only connection check. Keep credentials out of examples.",
+   "MCP"
+  ],
+  [
+   "sso",
+   "connections",
+   4,
+   "R",
+   "Configure single sign-on",
+   "OAuth / SSO",
+   "OAuth / SSO",
+   "/admin/preferences/integrations",
+   "!references/azure_oauth,preferences",
+   "Recheck the English-only Azure example against the current OAuth settings. Document configuration, sign-in verification and recovery for both languages.",
+   "OAUTH_AUTHENTICATION"
+  ],
+  [
+   "directory",
+   "connections",
+   4,
+   "N",
+   "Connect a directory",
+   "Directory sync",
+   "Katalogsynkronisering",
+   "/admin/preferences/integrations",
+   "users,departments",
+   "Give LDAP and Microsoft Graph separate examples. Explain source scope, matching accounts, departments and diagnosing a missing user.",
+   "LDAP · MICROSOFT_GRAPH_SYNC"
+  ],
+  [
+   "provision",
+   "connections",
+   4,
+   "N",
+   "Connect SCIM or the provisioning API",
+   "SCIM / Provisioning",
+   "SCIM / provisjonering",
+   "/admin/preferences/integrations",
+   "tokens-workspace/connect",
+   "Compare connectors, token assignment and user versus department sync. Trace an example in Sync & Provisioning.",
+   "SCIM · PROVISIONING"
+  ],
+  [
+   "ms",
+   "connections",
+   4,
+   "E",
+   "Set up Microsoft services",
+   "Microsoft 365",
+   "Microsoft 365",
+   "/admin/preferences/integrations",
+   "preferences,document_manager",
+   "Distinguish calendar and Teams options from SharePoint configuration. Check OAuth dependencies and show which results to verify in each service.",
+   "MICROSOFT_TEAMS · MICROSOFT_CALENDAR · MICROSOFT_SHAREPOINT"
+  ],
+  [
+   "noark",
+   "connections",
+   4,
+   "N",
+   "Export to an external archive",
+   "NOARK5",
+   "NOARK5",
+   "/admin/preferences/integrations",
+   "",
+   "Map the NOARK5 connection and the role needed for export. Follow a document through a successful export and an error in a safe example.",
+   "NOARK5 · EXTERNAL_ARCHIVE"
+  ],
+  [
+   "mail",
+   "connections",
+   4,
+   "N",
+   "Connect a mailbox",
+   "Mail",
+   "E-post",
+   "/admin/preferences/integrations",
+   "",
+   "Separate the Mail integration, outgoing SMTP and inbound message routing. Show connection status and who owns each setting.",
+   "MAIL"
+  ],
+  [
+   "inbound",
+   "connections",
+   4,
+   "N",
+   "Route inbound email",
+   "Inbound email",
+   "Innkommende e-post",
+   "/inbound-email",
+   "",
+   "Pair the administrator’s inbound configuration with the inbox view. Trace a delivery, inspect its route and diagnose an unmatched item.",
+   "INBOUND_EMAIL"
+  ],
+  [
+   "triage",
+   "connections",
+   4,
+   "N",
+   "Review the mail triage inbox",
+   "Mail triage",
+   "E-posttriage",
+   "/triage/mail",
+   "",
+   "Explain suggested handling, the human review step, corrections and how to confirm the final destination.",
+   "MAIL_TRIAGE_AGENT"
+  ],
+  [
+   "routines",
+   "optional",
+   4,
+   "N",
+   "Design a routine and its tasks",
+   "Routines",
+   "Rutiner",
+   "/routines/routines",
+   "",
+   "Build a reusable task and a routine, choose when and where it applies, and show how it reaches the assignee.",
+   "ROUTINE"
+  ],
+  [
+   "run",
+   "optional",
+   4,
+   "N",
+   "Carry out and review routine work",
+   "Routines",
+   "Rutiner",
+   "/routines/work",
+   "",
+   "Complete an assigned run, find the previous result in History and interpret Insights as a supervisor.",
+   "ROUTINE"
+  ],
+  [
+   "competence",
+   "optional",
+   4,
+   "N",
+   "Maintain the competence catalogue",
+   "Catalogue",
+   "Katalog",
+   "/competence/catalog",
+   "",
+   "Describe qualifications and requirements, how a person is linked to them and how evidence is reviewed.",
+   "COMPETENCE"
+  ],
+  [
+   "renewals",
+   "optional",
+   4,
+   "N",
+   "Follow up competence gaps",
+   "Competence",
+   "Kompetanse",
+   "/competence/people",
+   "",
+   "Show People, Competence map and Renewals. Trace a missing qualification and an upcoming expiry back to one person.",
+   "COMPETENCE"
+  ],
+  [
+   "certify",
+   "optional",
+   4,
+   "N",
+   "Follow a certification cycle",
+   "Certifications",
+   "Sertifiseringer",
+   "/certifications",
+   "",
+   "Use a single example across aspects, operational work, follow-up and legislation. Confirm the available actions in each view.",
+   "CERTIFICATIONS"
+  ],
+  [
+   "inventory",
+   "optional",
+   4,
+   "N",
+   "Set up and check inventory",
+   "Inventory",
+   "Lager",
+   "/admin/inventory/inventories",
+   "",
+   "Create the relationship between manufacturer, product and inventory. Cover stock visibility and clarify which inventory view the organisation uses.",
+   "INVENTORY"
+  ],
+  [
+   "marketplace",
+   "optional",
+   4,
+   "R",
+   "Find and import a package",
+   "Marketplace",
+   "Markedsplass",
+   "/marketplace/published-packages",
+   "marketplace",
+   "Explain selection, package details, purchase or access, import scope and how to verify the result using example data.",
+   "MARKETPLACE"
+  ],
+  [
+   "publisher",
+   "optional",
+   4,
+   "R",
+   "Manage a package as a publisher",
+   "Our packages",
+   "Våre pakker",
+   "/marketplace/our-packages",
+   "marketplace",
+   "Separate publisher account setup, package content, updates and sharing from the buyer journey.",
+   "MARKETPLACE"
+  ],
+  [
+   "semantic",
+   "knowledge",
+   4,
+   "N",
+   "Search messages and document content",
+   "Search",
+   "Søk",
+   "/search/entities",
+   "",
+   "Compare the message and document searches with the header search. Show how to inspect a match and check the original document.",
+   "CASE_VECTOR_SEARCH · DOCUMENT_VECTOR_SEARCH"
+  ],
+  [
+   "assist",
+   "knowledge",
+   4,
+   "N",
+   "Use AI assistance in context",
+   "AI assistance",
+   "KI-hjelp",
+   "/home",
+   "",
+   "Give separate examples for form filling, questionnaire creation, translation and summaries. Verify input, output and which steps a person still performs.",
+   "AI_FILL_FORM · AI_CREATE_QUESTIONNAIRE · AI_TRANSLATE · DOCUMENT_AI_SUMMARIZE · CASE_AI_SUMMARIZE"
+  ],
+  [
+   "bots",
+   "knowledge",
+   4,
+   "N",
+   "Configure and use a bot",
+   "Bots",
+   "Boter",
+   "/admin/bot",
+   "",
+   "Separate the builder from AI Bot Chat. Explain eligible sources, how to check an answer and what to do when sources are missing.",
+   "BOT"
+  ],
+  [
+   "corpus",
+   "knowledge",
+   4,
+   "N",
+   "Browse corpus sources and Lovdata",
+   "Corpus explorer",
+   "Corpus-utforsker",
+   "/corpus/explorer",
+   "",
+   "Select a source, locate a provision and check its context. Link back to source configuration and permissions.",
+   "CORPUS"
+  ],
+  [
+   "wiki",
+   "knowledge",
+   4,
+   "N",
+   "Create and read Wiki pages",
+   "Wiki",
+   "Wiki",
+   "/admin/wiki",
+   "",
+   "Explain wiki setup and page editing, then follow the reader’s route to a page. Cover visibility and navigation.",
+   "WIKI"
+  ],
+  [
+   "forum",
+   "knowledge",
+   4,
+   "N",
+   "Participate in a forum",
+   "Forum",
+   "Forum",
+   "/forum",
+   "",
+   "Find a discussion, start a topic and reply. Explain the audience and available moderation controls.",
+   "FORUM"
+  ],
+  [
+   "chat",
+   "knowledge",
+   4,
+   "N",
+   "Work in a conversation",
+   "Chat",
+   "Chat",
+   "/chat",
+   "",
+   "Verify which entry point is available for full Chat. Cover conversations and sharing separately from the experimental Quick Chat sidebar.",
+   "CHAT"
+  ],
+  [
+   "meetings",
+   "knowledge",
+   4,
+   "N",
+   "Join or host a meeting",
+   "Meetings",
+   "Møter",
+   "/meetings/rooms",
+   "",
+   "Choose a room, check devices, explain guest access and show what to check when someone cannot join.",
+   "LIVE_MEETINGS"
+  ],
+  [
+   "crm-work",
+   "crm",
+   4,
+   "N",
+   "Start the day in My Workspace",
+   "My Workspace",
+   "Min arbeidsflate",
+   "/admin/crm/my-workspace",
+   "",
+   "Find assigned leads, deals and calendar commitments. Explain the difference between personal and shared pipeline views.",
+   "CRM"
+  ],
+  [
+   "crm-pipeline",
+   "crm",
+   4,
+   "N",
+   "Qualify a lead and follow a deal",
+   "Pipeline",
+   "Pipeline",
+   "/admin/crm/leads",
+   "",
+   "Connect lead intake, owner assignment, activity and deal stages. Show the next action after an opportunity is won or lost.",
+   "CRM"
+  ],
+  [
+   "crm-people",
+   "crm",
+   4,
+   "N",
+   "Link organisations and contacts",
+   "Accounts",
+   "Kontoer",
+   "/admin/crm/organizations",
+   "",
+   "Find existing records, connect a contact to an organisation and verify the link from the related opportunity.",
+   "CRM"
+  ],
+  [
+   "crm-contracts",
+   "crm",
+   4,
+   "N",
+   "Manage contracts",
+   "Contracts",
+   "Kontrakter",
+   "/admin/crm/contracts",
+   "",
+   "Explain the link between a deal, its organisation and the agreement. Check important dates and who can make changes.",
+   "CRM"
+  ],
+  [
+   "crm-insights",
+   "crm",
+   4,
+   "N",
+   "Read CRM status",
+   "Insights",
+   "Innsikt",
+   "/admin/crm/status/overview",
+   "",
+   "Interpret the pipeline for a period and check a figure against the source records and the viewer’s scope.",
+   "CRM"
+  ],
+  [
+   "crm-setup",
+   "crm",
+   4,
+   "N",
+   "Configure CRM",
+   "CRM setup",
+   "CRM-oppsett",
+   "/admin/crm/setup",
+   "",
+   "Explain the available setup options, how changes affect users and how to check a sample pipeline after configuration.",
+   "CRM"
+  ]
+ ],
+ "docs": {
+  "forms": [
+   "userguide/forms",
+   "Forms",
+   "Skjemaer"
+  ],
+  "form_types": [
+   "userguide/form_types",
+   "Form Types",
+   "Skjematyper"
+  ],
+  "categories": [
+   "userguide/categories",
+   "Categories",
+   "Kategorier"
+  ],
+  "!tutorials/hidden_fields": [
+   "tutorials/hidden_fields",
+   "Hidden Fields"
+  ],
+  "permissions/custom": [
+   "userguide/permissions/custom",
+   "Custom permissions",
+   "Egendefinerte tillatelser"
+  ],
+  "tasks_templates": [
+   "userguide/tasks_templates",
+   "Task Templates",
+   "Oppgavemaler"
+  ],
+  "questionnaires": [
+   "userguide/questionnaires",
+   "Questionnaires",
+   "Spørreskjemaer"
+  ],
+  "risk_models": [
+   "userguide/risk_models",
+   "Riskmodels",
+   "Risikomodeler"
+  ],
+  "workflow-designer/use": [
+   "userguide/workflow-designer/use",
+   "Connect and test",
+   "Ta i bruk og test"
+  ],
+  "case_board": [
+   "userguide/case_board",
+   "Cases board",
+   "Sakstavle"
+  ],
+  "cases": [
+   "userguide/cases",
+   "Cases",
+   "Saker"
+  ],
+  "workflow-designer/examples": [
+   "userguide/workflow-designer/examples",
+   "Worked examples",
+   "Praktiske eksempler"
+  ],
+  "questionnaires_entries": [
+   "userguide/questionnaires_entries",
+   "Questionnaires",
+   "Spørreskjemaer"
+  ],
+  "general-preferences": [
+   "userguide/general-preferences",
+   "General preferences",
+   "Generelle innstillinger"
+  ],
+  "preferences": [
+   "userguide/preferences",
+   "Preferences",
+   "Preferanser"
+  ],
+  "workflow-designer/case-settings": [
+   "userguide/workflow-designer/case-settings",
+   "Case settings",
+   "Saksinnstillinger"
+  ],
+  "workflow-designer/notifications": [
+   "userguide/workflow-designer/notifications",
+   "Notifications",
+   "Varsler og mottakere"
+  ],
+  "general-preferences/email": [
+   "userguide/general-preferences/email",
+   "Outgoing email",
+   "Utgående e-post"
+  ],
+  "general-preferences/search": [
+   "userguide/general-preferences/search",
+   "User search",
+   "Brukersøk"
+  ],
+  "tokens-workspace": [
+   "userguide/tokens-workspace",
+   "Tokens",
+   "Tokener"
+  ],
+  "tokens-workspace/mobile": [
+   "userguide/tokens-workspace/mobile",
+   "Mobile sessions",
+   "Mobiløkter"
+  ],
+  "documents": [
+   "userguide/documents",
+   "Documents",
+   "Dokumenter"
+  ],
+  "document-dashboards": [
+   "userguide/document-dashboards",
+   "Document dashboards",
+   "Dokumentdashbord"
+  ],
+  "document_manager": [
+   "userguide/document_manager",
+   "Document Administrator",
+   "Dokument Administrator"
+  ],
+  "user-groups/folders": [
+   "userguide/user-groups/folders",
+   "Set folder access",
+   "Angi mappetilgang"
+  ],
+  "user-groups/reviews": [
+   "userguide/user-groups/reviews",
+   "Hearings and audits",
+   "Høringer og revisjoner"
+  ],
+  "security": [
+   "userguide/security",
+   "Security and login history",
+   "Sikkerhet og pålogginger"
+  ],
+  "user-types": [
+   "userguide/user-types",
+   "User types",
+   "Brukertyper"
+  ],
+  "users/access": [
+   "userguide/users/access",
+   "Types and permissions",
+   "Typer og tillatelser"
+  ],
+  "user_preferences": [
+   "userguide/user_preferences",
+   "Preferences",
+   "Preferanser"
+  ],
+  "!prologue/introduction": [
+   "prologue/introduction",
+   "Getting started",
+   "Kom i gang"
+  ],
+  "reports": [
+   "userguide/reports",
+   "Reports",
+   "Rapporter"
+  ],
+  "calendars": [
+   "userguide/calendars",
+   "Calendars",
+   "Kalendere"
+  ],
+  "activities": [
+   "userguide/activities",
+   "Activities",
+   "Aktiviteter"
+  ],
+  "activity_plan": [
+   "userguide/activity_plan",
+   "Activity plan",
+   "Aktivitetsplan"
+  ],
+  "calendars/plan": [
+   "userguide/calendars/plan",
+   "Your activity plan",
+   "Din aktivitetsplan"
+  ],
+  "!tutorials/calendaricallinkcreator": [
+   "tutorials/calendaricallinkcreator",
+   "Subscribe to Calendar",
+   "Abonner på kalender"
+  ],
+  "user-type-dashboards": [
+   "userguide/user-type-dashboards",
+   "User type dashboards",
+   "Dashbord for brukertyper"
+  ],
+  "private-dashboards": [
+   "userguide/private-dashboards",
+   "Private dashboards",
+   "Private dashbord"
+  ],
+  "users": [
+   "userguide/users",
+   "Users",
+   "Brukere"
+  ],
+  "user-groups": [
+   "userguide/user-groups",
+   "User groups",
+   "Brukergrupper"
+  ],
+  "permissions": [
+   "userguide/permissions",
+   "Permissions",
+   "Tillatelser"
+  ],
+  "!references/permissions": [
+   "references/permissions",
+   "System permissions",
+   "Systemtillatelser"
+  ],
+  "departments": [
+   "userguide/departments",
+   "Departments",
+   "Avdelinger"
+  ],
+  "workflow-designer": [
+   "userguide/workflow-designer",
+   "Workflow designer",
+   "Arbeidsflytdesigneren"
+  ],
+  "rules-workspace": [
+   "userguide/rules-workspace",
+   "Rules",
+   "Regler"
+  ],
+  "rules-workspace/rule-types": [
+   "userguide/rules-workspace/rule-types",
+   "Rule types",
+   "Regeltyper"
+  ],
+  "tokens-workspace/connect": [
+   "userguide/tokens-workspace/connect",
+   "Connect a client",
+   "Koble til en klient"
+  ],
+  "!references/azure_oauth": [
+   "references/azure_oauth",
+   "Setting up Azure OAuth Application"
+  ],
+  "marketplace": [
+   "userguide/marketplace",
+   "Marketplace",
+   "Markedsplass"
+  ]
+ }
+}
+</script>
+<script>
+'use strict';
+const data=JSON.parse(document.getElementById('data').textContent);
+const topics=data.topics.map(([id,g,wave,status,title,en,no,path,refs,scope,gate])=>({id,g,wave,status,title,en,no,path,refs,scope,gate}));
+const groups=data.groups.map(([id,name,no,desc,nav])=>({id,name,no,desc,nav}));
+const byGroup=Object.fromEntries(groups.map(g=>[g.id,g]));
+const order=['U','R','E','N'],states={U:'Updated',R:'Refresh',E:'Extend',N:'New'};
+const waves=['Maintain','Case handling','Everyday work','Reporting & admin','Specialist modules'];
+const legend={U:'A current handbook exists in both languages for this task.',R:'An older article covers the task. Recheck it against the current UI and rewrite the steps.',E:'Related material exists. Add a missing part of the task or a full example for a different audience.',N:'No dedicated public walkthrough was found. Linked chapters may supply context.'};
+const docRoot='http://127.0.0.1:1387/';
+const get=id=>document.getElementById(id);
+const esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
+const dot=k=>'<i aria-hidden="true" class="dot '+k+'"></i>';
+const count=(rows,k)=>rows.filter(r=>r.status===k).length;
+const bar=rows=>'<div class="bar" aria-hidden="true">'+order.filter(k=>count(rows,k)).map(k=>'<i class="'+k+'" style="flex:'+count(rows,k)+'"></i>').join('')+'</div>';
+const link=(href,label,cls='',tip='')=>'<a target="_blank" rel="noopener noreferrer" href="'+esc(href)+'" class="'+cls+'" title="'+esc(tip||label)+'">'+esc(label)+'</a>';
+const notebook=ref=>{
+ const [path,en,no]=data.docs[ref], u='docs/'+path+'/';
+ return '<div class="source"><b>'+esc(en)+'</b>'+link(docRoot+u,'EN ↗','doclink',en+' · English')+(no?link(docRoot+'no/'+u,'NB ↗','doclink',no+' · Bokmål'):'<small>English only</small>')+'</div>';
+};
+const live=new Set(['categories','form-types','forms','tasks','themes','tags','survey','models','folders','document-dashboards','qr','move','convert','workflow','rules','tokens','security','types','permission','departments','users','general','caseprefs','policy','email','templates','searchdefault','secsettings','mobile','logos','storage','aiprefs','integrations','logs']);
+const titleForWave=n=>n===0?'Maintain':'Batch '+n+' · '+waves[n];
+get('score').innerHTML='<div class="line"><b>'+topics.length+' topics · baseline</b><a href="#review" class="sm">How to read this ↗</a></div><div class="numbers">'+order.map(k=>'<button title="'+esc(legend[k])+'" onclick="location.hash=\'status-'+k+'\'"><strong>'+count(topics,k)+'</strong><span>'+dot(k)+states[k]+'</span></button>').join('')+'</div>'+bar(topics);
+function mapView(){
+ const chips=order.map(k=>'<button title="'+esc(legend[k])+'" onclick="location.hash=\'status-'+k+'\'">'+dot(k)+states[k]+'</button>').join('');
+ get('view').innerHTML='<div class="rowhead"><div><h2>Browse by area</h2><p>Select an area for draft links, app paths and earlier articles. Status filters show the original gaps.</p></div><div class="legend">'+chips+'</div></div><div class="grid">'+groups.map((g,i)=>{
+  const rows=topics.filter(r=>r.g===g.id);
+  return '<a href="#area-'+g.id+'" class="card"><div class="line"><span class="idx">'+String(i+1).padStart(2,'0')+'</span><span>'+rows.length+' topics &nbsp; <b class="go">→</b></span></div><h3>'+esc(g.name)+'</h3><div lang="nb" class="sm">'+esc(g.no)+'</div><p>'+esc(g.desc)+'</p>'+bar(rows)+'<div class="badges">'+order.filter(k=>count(rows,k)).map(k=>'<span class="badge">'+dot(k)+count(rows,k)+' '+states[k].toLowerCase()+'</span>').join('')+'</div></a>';
+ }).join('')+'</div><div class="rowhead"><div><h2>Review by batch</h2><p>All four batches have drafts. Conditional features still need checks with enabled accounts.</p></div></div><div class="notes">'+waves.slice(1).map((w,i)=>'<a class="card" href="#wave-'+(i+1)+'"><div class="line"><span class="idx">BATCH 0'+(i+1)+'</span><span>'+topics.filter(t=>t.wave===i+1).length+' topics →</span></div><h3>'+esc(w)+'</h3><p>'+[
+ 'Build a form, set case and notification defaults, submit a message and resolve a corrective action.',
+ 'Help people sign in, find work, answer questionnaires, work with documents and complete activities.',
+ 'Connect reports to the underlying cases, review risks and actions, and explain administrative tools.',
+ 'Prioritise enabled modules and integrations. Verify an end-to-end example with a suitable account.'][i]+'</p></a>').join('')+'</div>';
+}
+let selected='',target='';
+function topicsView(mode,id) {
+ const chosen=topics.find(t=>t.id===id);
+ target=mode==='topic'&&chosen?id:'';
+ selected=mode==='status'&&order.includes(id)?id:'';
+ const area=mode==='area'?id:target?chosen.g:'';
+ const batch=mode==='wave'?id:'';
+ get('view').innerHTML='<div class="rowhead"><div><h2>Topic index</h2><p>Use EN and NB to open each draft. The notes and status filters show the original plan. App links open QM+.</p></div><a href="#map">← Area map</a></div>'+
+ '<div class="controls"><input type="search" id="term" placeholder="Search English, Bokmål or route…" aria-label="Search topics"><select id="area" aria-label="Area"><option value="">All areas</option>'+groups.map(g=>'<option value="'+g.id+'">'+esc(g.name)+'</option>').join('')+'</select><select id="wave" aria-label="Writing batch"><option value="">All batches</option>'+[1,2,3,4,0].map(n=>'<option value="'+n+'">'+esc(titleForWave(n))+'</option>').join('')+'</select><select id="condition" aria-label="Availability"><option value="">All access conditions</option><option value="yes">Module or access check</option><option value="seen">Tab seen in demo</option></select><button class="clear" id="clear">Clear all</button></div>'+
+ '<div class="filters" id="filters"></div><div id="rows"></div>';
+ if(byGroup[area])get('area').value=area;
+ if(/^[0-4]$/.test(batch))get('wave').value=batch;
+ get('condition').onchange=()=>{target='';filterRows(true)};
+ get('term').oninput=()=>{target='';filterRows(true)};
+ for(const id of ['area','wave'])get(id).onchange=()=>{target='';filterRows(true)};
+ get('clear').onclick=()=>{get('term').value='';get('area').value='';get('wave').value='';get('condition').value='';target='';selected='';filterRows(true)};
+ get('filters').onclick=e=>{const b=e.target.closest('button');if(b){selected=b.dataset.key;target='';filterRows(true);get('filters').querySelector('[aria-pressed=true]').focus({preventScroll:true})}};
+ filterRows(false)
+}
+const drafts={
+ "form-types": "incident-forms",
+ "categories": "incident-forms",
+ "forms": "incident-forms",
+ "fields": "incident-forms",
+ "tasks": "incident-forms",
+ "themes": "incident-forms",
+ "tags": "incident-forms",
+ "external": "incident-forms",
+ "register": "case-handling",
+ "board": "case-handling",
+ "archive": "case-handling",
+ "handler": "case-handling",
+ "actions": "case-handling",
+ "caseprefs": "case-preferences",
+ "policy": "case-preferences",
+ "templates": "case-preferences",
+ "email": "case-preferences",
+ "escalations": "case-preferences",
+ "login": "daily-work",
+ "switch": "daily-work",
+ "personal": "daily-work",
+ "home": "daily-work",
+ "dashboard-use": "daily-work",
+ "search": "daily-work",
+ "saved": "daily-work",
+ "help": "daily-work",
+ "read": "document-lifecycle",
+ "folders": "document-lifecycle",
+ "author": "document-lifecycle",
+ "hearing": "document-lifecycle",
+ "publish": "document-lifecycle",
+ "audit": "document-lifecycle",
+ "worklists": "document-lifecycle",
+ "sharepointdocs": "document-lifecycle",
+ "survey": "survey-guide",
+ "respond": "survey-guide",
+ "responses": "survey-guide",
+ "survey-report": "survey-guide",
+ "plan": "activity-follow-up",
+ "status-activities": "activity-follow-up",
+ "feeds": "activity-follow-up",
+ "searchdefault": "organisation-settings",
+ "logos": "organisation-settings",
+ "mobile": "organisation-settings",
+ "secsettings": "organisation-settings",
+ "storage": "organisation-settings",
+ "billing": "organisation-settings",
+ "models": "risk-assessment",
+ "risk-entry": "risk-assessment",
+ "risk-analysis": "risk-assessment",
+ "risk-review": "risk-assessment",
+ "risk-report": "risk-assessment",
+ "operational": "reports-guide",
+ "case-report": "reports-guide",
+ "queries": "reports-guide",
+ "action-review": "reports-guide",
+ "overview": "admin-tools",
+ "qr": "admin-tools",
+ "move": "admin-tools",
+ "convert": "admin-tools",
+ "integrations": "connections",
+ "mcp": "connections",
+ "logs": "connections",
+ "sso": "connections",
+ "directory": "connections",
+ "provision": "connections",
+ "sync": "connections",
+ "ms": "connections",
+ "noark": "connections",
+ "mail": "email-inbox",
+ "inbound": "email-inbox",
+ "triage": "email-inbox",
+ "routines": "routine-guide",
+ "run": "routine-guide",
+ "competence": "quality-guide",
+ "renewals": "quality-guide",
+ "certify": "quality-guide",
+ "marketplace": "packages",
+ "publisher": "packages",
+ "inventory": "packages",
+ "semantic": "search-ai",
+ "assist": "search-ai",
+ "bots": "search-ai",
+ "aiprefs": "search-ai",
+ "corpus": "search-ai",
+ "corpusconfig": "search-ai",
+ "wiki": "collaboration",
+ "forum": "collaboration",
+ "chat": "collaboration",
+ "meetings": "collaboration",
+ "crm-work": "crm-guide",
+ "crm-people": "crm-guide",
+ "crm-pipeline": "crm-guide",
+ "crm-contracts": "crm-guide",
+ "crm-insights": "crm-guide",
+ "crm-setup": "crm-guide"
+};
+function draftLinks(t){
+ if (!drafts[t.id]) return '';
+ const path='docs/userguide/'+drafts[t.id]+'/'+t.id+'/';
+ const note=t.id==='certify'?'Overview only · no working subpages':t.id==='forum'?'Read only · posting unavailable':'';
+ return '<div class="source draft"><b>Draft chapter</b>'+link(docRoot+path,'EN ↗','doclink',t.title+' · English')+link(docRoot+'no/'+path,'NB ↗','doclink',t.no+' · Bokmål')+(note?'<div class="gate">'+note+'</div>':'')+'</div>';
+}
+function topicRow(t){
+ const route=t.path.startsWith('/auth/')?t.path:'/module'+t.path;
+ const where=esc(t.en)+' · <span lang="nb">'+esc(t.no)+'</span>';
+ const path=t.path.includes(':')||t.path.startsWith('/auth/')?'<code class="route">'+esc(route)+'</code>':link('https://qmplus.app'+route,route+' ↗','route',t.en+' · Open in QM+');
+ const evidence=live.has(t.id)?'<div class="observed"><b>✓</b> Tab seen in Demokommune</div>': t.id==='escalations'||t.id==='sharepointdocs'?'<div class="observed">Tab absent in this session</div>':t.id==='groups'?'<div class="observed">Direct menu entry seen</div>':'';
+ return '<article id="row-'+t.id+'" class="topic'+(target===t.id?' target':'')+'"><div><div class="flex meta"><span class="badge" title="'+esc(legend[t.status])+'">'+dot(t.status)+states[t.status]+'</span><span>'+(t.wave?'Batch '+t.wave:'Maintain')+'</span></div><h3><a style="color:inherit" href="#topic-'+t.id+'">'+esc(t.title)+'</a></h3><div class="sm">'+where+'</div>'+path+evidence+'</div><div><p>'+esc(t.scope)+'</p>'+(t.gate?'<div class="gate">Check &nbsp;<code>'+esc(t.gate)+'</code></div>':'')+'</div><div class="current">'+draftLinks(t)+(t.refs?(drafts[t.id]?'<small>Earlier material</small>':'')+t.refs.split(',').map(notebook).join(''):'')+'</div></article>'
+}
+function filterRows(sync){
+ const q=get('term').value.toLowerCase().trim(),g=get('area').value,w=get('wave').value,c=get('condition').value;
+ if(sync){
+  const search=new URLSearchParams();for(const [k,v] of Object.entries({q,g,w,c,s:selected})){if(v)search.set(k,v)}
+  history.replaceState(null,'','#topics'+(search.size?'?'+search.toString():''));
+ }
+ const rows=topics.filter(t=>(!c||(c==="yes"&&t.gate)||(c==="seen"&&live.has(t.id)))&&(!g||t.g===g)&&(!w||t.wave===+w)&&(!q||[...Object.values(t),...t.refs.split(',').flatMap(d=>data.docs[d]||[]),byGroup[t.g].name,byGroup[t.g].no,byGroup[t.g].nav].join(' ').toLowerCase().includes(q)));
+ const subset=rows.filter(t=>!selected||t.status===selected);
+ get('filters').innerHTML=['',...order].map(k=>'<button data-key="'+k+'" aria-pressed="'+(selected===k)+'">'+(k?dot(k)+states[k]+' '+count(rows,k):'All '+rows.length)+'</button>').join('')+'<span class="count" aria-live="polite">'+subset.length+' of '+topics.length+' topics</span>';
+ get('rows').innerHTML=groups.map(gr=>{
+  const items=subset.filter(t=>t.g===gr.id);if(!items.length)return '';
+  return '<section class="panel block"><div class="blockhead"><h3>'+esc(gr.name)+'</h3><small>'+items.length+'</small><small>'+esc(gr.nav)+'</small></div>'+items.map(topicRow).join('')+'</section>';
+ }).join('')||'<div class="panel empty">No topics match these filters. <button id="emptyClear" onclick="document.getElementById(\'clear\').click()">Clear all</button></div>';
+}
+function notesView(){
+ get('view').innerHTML=`<div class="rowhead"><div><h2>How to read the map</h2><p>Reviewed 29 December 2026 against the local repositories and a Norwegian Demokommune session.</p></div><a href="#map">← Area map</a></div>
+ <div class="notes">
+ <section class="panel note"><h3>What each row represents</h3>
+ <p>The 111 rows are editorial units. Several can become chapters of one handbook. A single task may cross routes, and several tasks can share a page. Each row has one primary status from the original assessment.</p>
+ ${order.map(k=>'<div class="badge">'+dot(k)+states[k]+'</div><p>'+esc(legend[k])+'</p>').join('')}
+ </section>
+ <section class="panel note"><h3>What changed in this pass</h3>
+ <p><b>34 paired handbooks</b> contain 222 pages per language. The original 15 handbooks have been joined by 19 more with 96 new chapters. These are local drafts based on source review and selected interface checks. The Forum and Certifications chapters explain incomplete screens.</p>
+ <p>Each language also has 25 standalone user guide articles. The earlier guides remain accessible from the directory. All 16 earlier task guides link to a current chapter or handbook.</p>
+ <p><b>Language gaps outside the guide directory</b> include the English-only <a href="${docRoot}docs/references/azure_oauth/">Azure OAuth reference</a>, <a href="${docRoot}docs/tutorials/hidden_fields/">hidden fields</a>, <a href="${docRoot}docs/tutorials/workflow/">workflow tutorial</a> and <a href="${docRoot}docs/tasks/documents/documents/">document dashboard video</a>. Fold useful examples into paired chapters. The last two overlap modern handbooks.</p>
+ </section>
+ <section class="panel note"><h3>What was visible in Vivaldi</h3>
+ <p>The check covered the Forms & Data, Documents, Tools, Workflows & Rules, Security and Users & Departments overviews, plus the General preferences column. A check mark records a tab label only. Access and feature availability vary.</p>
+ <ul><li><b>Forms & Data</b> showed eight work tabs. Tag Clouds and Themes now have their own drafts alongside the six other topics.</li>
+ <li><b>Preferences</b> showed 13 tabs including General. The source also offers Corpus, Sync & Provisioning, Billing and a superuser Jobs view under specific conditions.</li>
+ <li><b>Groups</b> appeared directly under Admin. The Users & Departments hub showed Users, User Types, Permissions and Departments.</li>
+ <li><b>Escalations and External Sources</b> were absent. Verify on enabled accounts before illustrating either page.</li></ul></section>
+ <section class="panel note"><h3>What stays outside the backlog</h3>
+ <p>Use the lifecycle metadata in <code>Feature.kt</code>. The plan omits experimental features, platform operations, obsolete redirects, print variants and private records.</p>
+ <p>Examples include projects, reading lists, collaborative editing pilots, modern process diagrams, Quick Chat, work hours, report workbooks and the agent framework. Document library is marked alpha in the menu.</p>
+ <p><b>Verify separately</b> before treating the advanced checklist editor, its entry and reporting surfaces, the extra case board worklists or Bowtie as standard guides. The editor uses an experimental flag, related routes have different checks, and Bowtie has a menu feature key without a matching tenant enum entry.</p>
+ <p>Backend Jobs is restricted to superusers. Treat it as operator documentation. In-app Q Help is a separate catalogue and can be reused as research.</p>
+ </section>
+ <section class="panel note full"><h3>How to turn a topic into a handbook</h3>
+ <ol><li>Pick one realistic example and name the reader. Include the menu path, department scope, existing permission, and any module that QM+ must enable for the organisation.</li>
+ <li>Compare the enabled UI with the owning service. Cover a start, a result the reader can verify and one failure or recovery path. Use fictional records for screenshots and save tests.</li>
+ <li>Pair English and Bokmål paths, captions and alternative text. Include creation, modification and review dates, search terms and tags. Link the earlier article to the current walkthrough and check both layouts.</li></ol></section>
+ <section class="panel note full"><h3>Source trail</h3>
+ <p>QM+ checkout <code>7337afe2e9</code> and qmplus-docs checkout <code>856ee72</code>, including local work. The snapshot describes the working trees. The ordering is an editorial recommendation based on task dependencies, with no usage analytics.</p>
+ <ul><li>Navigation inventory from <code>shared/typescript/qhelp/menu-inventory.cjs</code> and <code>frontend/main/js/src/Pages/RootApplication/</code>. The library-enabled, non-platform variant contains 350 distinct route patterns before excluding redirects, hidden views, feature-specific paths and print views. Tabs, header controls and authentication add more entry points.</li>
+ <li>Checked <code>Services/FormsHub</code>, <code>DocumentsManager/Hub</code>, <code>ToolsHub</code>, <code>WorkflowHub</code>, <code>Escalation/capabilities.ts</code>, <code>Preferences</code>, <code>Pages/Auth</code>, menu helpers and both app locale files. Some bilingual labels are descriptive when a task spans multiple controls.</li>
+ <li>Module names follow <code>shared/kotlin/core/src/main/kotlin/com/qmplus/web/model/odm/tenant/Feature.kt</code>. A Check note identifies a dependency to investigate. When several names appear they may apply to different parts of the example.</li>
+ <li>Compared <code>qmplus-docs/data/navigation.yaml</code> and <code>content/{en,no}/docs/</code> with the separate in-product catalogue in <code>docs/help/catalog.json</code>. Coverage refers to the public guide sources. Guide links use the local preview on port 1387. Record-specific paths are shown as patterns.</li></ul>
+ </section></div>`;
+}
+function navigate(){
+ const [raw,params]=location.hash.slice(1).split('?'),[mode,...rest]=(raw||'map').split('-'),id=rest.join('-');
+ for(const a of document.querySelectorAll('.nav a'))a.removeAttribute('aria-current');
+ const active=mode==='map'?'mapTab':mode==='review'?'notesTab':'listTab';
+ get(active).setAttribute('aria-current','page');
+ target='';
+ if(active==='mapTab')mapView();
+ else if(active==='notesTab')notesView();
+ else {
+  topicsView(mode,id);
+  if(params&&mode==='topics'){
+   const qs=new URLSearchParams(params);get('area').value=qs.get('g')||'';get('wave').value=qs.get('w')||'';get('condition').value=qs.get('c')||'';get('term').value=qs.get('q')||'';selected=order.includes(qs.get('s'))?qs.get('s'):'';filterRows(false);
+  }
+ }
+ if(location.hash&&raw!=='top')requestAnimationFrame(()=>{const row=target&&get('row-'+target);(row||get('views')).scrollIntoView({block:row?'center':'start'})});
+}
+window.addEventListener('hashchange',()=>{if(location.hash!=='#top')navigate()});
+if(location.hash==='#top')history.replaceState(null,'',location.pathname);
+navigate();
+</script>
+</body>
+</html>

@@ -1,0 +1,8 @@
+<nav class="crumbs" aria-label="{{ if eq .Lang "no" }}Brødsmulesti{{ else }}Breadcrumbs{{ end }}">
+  <a href="{{ .Site.Home.RelPermalink }}">QM+ Docs</a>
+  {{ $trail := slice }}{{ with .Parent }}{{ with .Parent }}{{ $trail = $trail | append . }}{{ end }}{{ $trail = $trail | append . }}{{ end }}
+  {{ range $trail }}{{ if and . (not .IsHome) (ne . .FirstSection) }}
+    {{ partial "ui/icon.html" "chevron" }}<a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a>
+  {{ end }}{{ end }}
+  {{ partial "ui/icon.html" "chevron" }}<span>{{ if and (eq .Type "handbook") .IsPage }}{{ if eq .Lang "no" }}Kapittel{{ else }}Chapter{{ end }} {{ .Weight }} / {{ len .CurrentSection.RegularPages }}{{ else }}{{ partial "ui/title.html" . }}{{ end }}</span>
+</nav>

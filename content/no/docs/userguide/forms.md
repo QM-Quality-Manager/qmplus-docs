@@ -3,7 +3,7 @@ title: "Administrator/Skjemaer"
 description: "En brukerveiledning for arbeid med skjemaer"
 lead: "En brukerveiledning for arbeid med skjemaer. Vi dekker hvordan du oppretter og endrer skjemaer."
 date: 2020-10-06T08:48:57+00:00
-lastmod: 2020-10-06T08:48:57+00:00
+lastmod: 2026-12-29
 draft: false
 images: []
 menu:
@@ -12,6 +12,9 @@ menu:
 weight: 13
 toc: true
 ---
+
+> Les den oppdaterte veiledningen [Bygg, forhåndsvis og lagre et avviksskjema](../incident-forms/forms/).
+
 Denne seksjonen handler om å håndtere skjemaer i systemet. Få tilgang til listen over skjemaer ved å klikke på `Administrator/Skjemaer`.
 
 ## Skjemaliste

@@ -1,0 +1,17 @@
+{{- $path := printf "images/%s/%s/%s" (path.Base .Page.CurrentSection.File.Dir) .Page.Lang .Destination -}}
+{{- with resources.Get $path -}}
+<figure class="shot" data-shot="{{ $.Destination }}" style="--shot-width: {{ if lt .Width 650 }}{{ .Width }}{{ else if lt .Width .Height }}540{{ else }}900{{ end }}px">
+  <a href="{{ .RelPermalink }}" title="{{ if eq $.Page.Lang "no" }}Vis bildet i full størrelse{{ else }}View full size{{ end }}">
+    <img src="{{ .RelPermalink }}" width="{{ .Width }}" height="{{ .Height }}" loading="lazy" alt="{{ $.PlainText }}">
+    {{ if and $.Title (ge .Width 650) }}
+      <b class="shot-expand">{{ partial "ui/icon.html" "enlarge" }}{{ if eq $.Page.Lang "no" }}Forstørr{{ else }}Enlarge{{ end }}</b>
+    {{ end }}
+    {{ if and (eq (path.Base $.Page.CurrentSection.File.Dir) "workflow-designer") (eq $.Destination "header.png") }}
+    <span class="wd-pin" aria-hidden="true">1</span><span class="wd-pin" aria-hidden="true">2</span><span class="wd-pin" aria-hidden="true">3</span>
+    {{ end }}
+  </a>
+  {{ with $.Title }}<figcaption>{{ . }}</figcaption>{{ end }}
+</figure>
+{{- else -}}
+  {{ errorf "Missing guide screenshot %s" $path }}
+{{- end -}}

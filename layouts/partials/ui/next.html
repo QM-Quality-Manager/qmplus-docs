@@ -1,0 +1,16 @@
+{{ $pages := .CurrentSection.RegularPages.ByWeight }}
+{{ if eq .CurrentSection (.Site.GetPage "docs/userguide") }}
+  {{ $ordered := slice }}
+  {{ range .Site.Data.navigation }}{{ range .pages }}{{ with $.CurrentSection.GetPage . }}{{ if .IsPage }}{{ $ordered = $ordered | append . }}{{ end }}{{ end }}{{ end }}{{ end }}
+  {{ $pages = $ordered }}
+{{ end }}
+{{ $prev := .CurrentSection }}{{ $next := .CurrentSection }}
+{{ range $i,$p := $pages }}{{ if eq $p $ }}
+  {{ if gt $i 0 }}{{ $prev = index $pages (sub $i 1) }}{{ end }}
+  {{ if lt (add $i 1) (len $pages) }}{{ $next = index $pages (add $i 1) }}{{ end }}
+{{ end }}{{ end }}
+{{ $no := eq .Lang "no" }}
+<nav class="next-prev" aria-label="{{ if $no }}Bla i veiledningen{{ else }}Browse documentation{{ end }}">
+  <a href="{{ $prev.RelPermalink }}">{{ partial "ui/icon.html" "back" }}<span><small>{{ if $no }}Forrige{{ else }}Previous{{ end }}</small>{{ partial "ui/title.html" $prev }}</span></a>
+  {{ if ne $prev $next }}<a href="{{ $next.RelPermalink }}"><span><small>{{ if $no }}Neste{{ else }}Next{{ end }}</small>{{ partial "ui/title.html" $next }}</span>{{ partial "ui/icon.html" "arrow" }}</a>{{ end }}
+</nav>

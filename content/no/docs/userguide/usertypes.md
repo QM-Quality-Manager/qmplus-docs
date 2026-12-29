@@ -3,7 +3,7 @@ title: "Administrator/Brukertyper"
 description: "En brukerveiledning for arbeid med brukertyper"
 lead: "En brukerveiledning for arbeid med brukertyper. Vi dekker hvordan du oppretter og endrer brukertyper."
 date: 2020-10-06T08:48:57+00:00
-lastmod: 2020-10-06T08:48:57+00:00
+lastmod: 2026-12-29
 draft: false
 images: []
 menu:
@@ -12,6 +12,9 @@ menu:
 weight: 7
 toc: true
 ---
+
+> Sett opp felles tillatelser og skjemafiltre i [den nye veiledningen for brukertyper](../user-types/).
+
 En brukertype er en samling av roller som representerer spesifikke grupperinger av tillatelser med et tilordnet navn. Eksempler på brukertyper kan være **Administrator**, **Ansatt** og **Inspektør**, der hver brukertype inneholder et sett med roller som gir brukeren tillatelser til å utføre forskjellige handlinger eller få tilgang til bestemte funksjoner på plattformen.
 
 ## Hovedadministrator-skjerm

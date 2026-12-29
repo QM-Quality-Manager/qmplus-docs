@@ -1,0 +1,61 @@
+# Group paths relative to /docs/userguide/. Both translations share the order.
+- id: workflows
+  en: Workflows & rules
+  "no": Arbeidsflyter og regler
+  icon: workflow
+  pages: [workflow-designer, rules-workspace]
+- id: security
+  en: Security & access
+  "no": Sikkerhet og tilgang
+  icon: shield
+  pages: [tokens-workspace, security]
+- id: people
+  en: Users & departments
+  "no": Brukere og avdelinger
+  icon: people
+  pages: [users, user-groups, user-types, permissions, departments]
+- id: dashboards
+  en: Dashboards
+  "no": Dashbord
+  icon: panels
+  pages: [user-type-dashboards, document-dashboards, private-dashboards]
+- id: everyday
+  en: Everyday tasks
+  "no": Daglige oppgaver
+  icon: panels
+  pages: [daily-work, case-handling, document-lifecycle, activities, activity-follow-up]
+- id: forms
+  en: Forms & data
+  "no": Skjema og data
+  icon: forms
+  pages: [incident-forms, survey-guide]
+- id: analysis
+  en: Reports & risk
+  "no": Rapporter og risiko
+  icon: shield
+  pages: [reports-guide, risk-assessment]
+- id: admin
+  en: Administration
+  "no": Administrasjon
+  icon: settings
+  pages: [admin-tools, calendars, general-preferences, case-preferences, organisation-settings]
+- id: connections
+  en: Integrations, email & AI
+  "no": Integrasjoner, e-post og KI
+  icon: settings
+  pages: [connections, email-inbox, search-ai]
+- id: specialist
+  en: More modules
+  "no": Flere moduler
+  icon: panels
+  pages: [packages]
+- id: earlier-tasks
+  en: Earlier task guides
+  "no": Tidligere oppgaveveiledninger
+  icon: history
+  pages: [cases, case_board, documents, document_manager, reports, activity_plan, questionnaires_entries, user_preferences, marketplace, forms, form_types, categories, questionnaires, tasks_templates, risk_models, preferences]
+- id: older
+  en: Earlier guides
+  "no": Tidligere veiledninger
+  icon: history
+  pages: [workflows, rules, tokens, user, usertypes, roles, department, dashboards, document_dashboard]

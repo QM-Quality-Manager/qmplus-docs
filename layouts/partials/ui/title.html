@@ -1,0 +1,12 @@
+{{- $title := replaceRE "^Administrator/\\s*" "" .LinkTitle -}}
+{{- if and .IsPage (eq .CurrentSection (.Site.GetPage "docs/userguide")) -}}
+  {{- with index site.Data.labels .File.ContentBaseName -}}
+    {{- $title = index . $.Lang -}}
+  {{- end -}}
+{{- end -}}
+{{- if and (eq .Kind "taxonomy") (eq .Data.Plural "tags") -}}
+  {{- $title = cond (eq .Lang "no") "Emner" "Topics" -}}
+{{- else if eq .Kind "404" -}}
+  {{- $title = cond (eq .Lang "no") "Siden finnes ikke" "Page not found" -}}
+{{- end -}}
+{{- return $title -}}

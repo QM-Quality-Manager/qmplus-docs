@@ -3,7 +3,7 @@ title: "Administrator/Brukertillatelser"
 description: "En brukerveiledning for arbeid med brukertillatelser"
 lead: "En brukerveiledning for arbeid med brukertillatelser. Vi dekker hvordan du oppretter og endrer brukertillatelser."
 date: 2020-10-06T08:48:57+00:00
-lastmod: 2020-10-06T08:48:57+00:00
+lastmod: 2026-12-29
 draft: false
 images: []
 menu:
@@ -12,6 +12,9 @@ menu:
 weight: 8
 toc: true
 ---
+
+> Finn en rolle og se hvor den brukes i [den nye veiledningen for tillatelser](../permissions/).
+
 Denne delen omhandler administrasjon av brukertilgang i systemet.
 
 Ved å klikke på `Administrator/Brukertillatelser`, får du tilgang til listen over alle tilgjengelige tillatelser.

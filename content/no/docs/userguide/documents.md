@@ -3,7 +3,7 @@ title: "Dokumenter"
 description: "En brukerveiledning for å bla gjennom publiserte dokumentdashboards"
 lead: "En brukerveiledning for å bla gjennom dokumentdashboards."
 date: 2020-10-06T08:48:57+00:00
-lastmod: 2020-10-06T08:48:57+00:00
+lastmod: 2026-12-29
 draft: false
 images: []
 menu:
@@ -12,6 +12,9 @@ menu:
 weight: 3
 toc: true
 ---
+
+> Les den oppdaterte veiledningen [Finn gjeldende prosedyre](../document-lifecycle/read/).
+
 Denne delen lar deg bla gjennom de publiserte dokumentdashbordene, få tilgang til enkeltstående dokumenter og merke favorittdokumentene dine for enkel tilgang senere.
 
 Når du klikker på `Dokumenter`-alternativet, får du tilgang til de publiserte dokumentdashbordene.

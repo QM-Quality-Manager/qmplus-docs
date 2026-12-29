@@ -3,7 +3,7 @@ title: "Questionnaires"
 description: "A user guide for working with questionnaires"
 lead: "A user guide for working with questionnaires."
 date: 2020-10-06T08:48:57+00:00
-lastmod: 2020-10-06T08:48:57+00:00
+lastmod: 2026-12-29
 draft: false
 images: []
 menu:
@@ -12,6 +12,9 @@ menu:
 weight: 32
 toc: true
 ---
+
+> Read the updated guide [Find a submitted response](../survey-guide/responses/).
+
 This section focuses on searching and accessing `questionnaires`.
 
 Clicking on the `questionnaires` provides access to the list of registered questionnaires within the system.

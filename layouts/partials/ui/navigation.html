@@ -1,0 +1,34 @@
+{{ $no := eq .Lang "no" }}{{ $guide := .Site.GetPage "docs/userguide" }}
+<nav class="docs-nav" aria-label="{{ if $no }}Dokumentasjon{{ else }}Documentation{{ end }}">
+{{ range slice "docs" "docs/prologue/introduction" "docs/userguide" }}
+  {{ with $.Site.GetPage . }}<a href="{{ .RelPermalink }}" {{ if eq $ . }}aria-current="page"{{ end }}>{{ partial "ui/icon.html" (cond .IsPage "start" (cond (eq . .FirstSection) "panels" "book")) }}{{ .LinkTitle }}</a>{{ end }}
+{{ end }}
+{{ range site.Data.navigation }}
+  {{ $open := or (in (slice "workflows" "security" "people" "dashboards") .id) (and (eq .id "everyday") (or $.IsHome (eq $ $guide) (eq $ ($.Site.GetPage "docs")))) }}
+  {{ if and $.File (or (and $.IsPage (in .pages $.File.ContentBaseName)) (and $.IsSection (in .pages (path.Base $.File.Dir)))) }}{{ $open = true }}{{ end }}
+  <details {{ if $open }}open{{ end }}>
+    <summary>{{ partial "ui/icon.html" .icon }}{{ index . $.Lang }}{{ partial "ui/icon.html" "chevron" }}</summary>
+    <div>
+    {{ range .pages }}
+      {{ with $guide.GetPage . }}
+        <a href="{{ .RelPermalink }}" {{ if or (eq . $) (.IsAncestor $) }}aria-current="true"{{ end }}>{{ partial "ui/title.html" . }} {{ partial "ui/guide-badge.html" . }}</a>
+      {{ end }}
+    {{ end }}
+    </div>
+  </details>
+{{ end }}
+{{ range slice "docs/tutorials" "docs/references" "docs/tasks" }}
+  {{ $key := . }}
+  {{ with $.Site.GetPage . }}
+    {{ $active := or (eq . $) (.IsAncestor $) }}
+    <a href="{{ .RelPermalink }}" {{ if eq . $ }}aria-current="page"{{ end }}>{{ partial "ui/icon.html" (cond (eq $key "docs/tutorials") "tutorials" (cond (eq $key "docs/tasks") "forms" "reference")) }}{{ .LinkTitle }}</a>
+    {{ if $active }}
+      <div class="section-links">
+        {{ range .RegularPagesRecursive.ByWeight }}
+          <a href="{{ .RelPermalink }}" {{ if eq . $ }}aria-current="page"{{ end }}>{{ partial "ui/title.html" . }} {{ partial "ui/guide-badge.html" . }}</a>
+        {{ end }}
+      </div>
+    {{ end }}
+  {{ end }}
+{{ end }}
+</nav>

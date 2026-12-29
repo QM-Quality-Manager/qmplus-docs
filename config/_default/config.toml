@@ -1,4 +1,5 @@
-baseurl = "https://doks.netlify.app/"
+baseurl = "https://docs.qmplus.app/"
+title = "QM+ Docs"
 canonifyURLs = false
 disableAliases = true
 disableHugoGeneratorInject = true
@@ -7,6 +8,10 @@ enableGitInfo = false
 enableRobotsTXT = true
 paginate = 7
 rssLimit = 10
+
+# Temporarily hide these handbooks in both languages. Restore their menu entries
+# in data/navigation.yaml and the home page summary in data/topics.yaml with them.
+ignoreFiles = ['[/\\]docs[/\\]userguide[/\\](crm-guide|collaboration|quality-guide|routine-guide)([/\\]|$)']
 
 # Multilingual
 defaultContentLanguage = "en"

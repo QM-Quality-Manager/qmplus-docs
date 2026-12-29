@@ -6,15 +6,18 @@ cta: Build your first workflow
 flow: [New, Start review, In review, Close case, Closed]
 groups: [Getting started, Building the workflow, Configuring case handling, Using and troubleshooting]
 date: 2026-12-28
-lastmod: 2026-12-28
+lastmod: "2026-12-29"
 last_reviewed: "2026-12-28"
 tags: ["Workflow designer", "Case handling", "Administration"]
 preview_image: graph.png
+icon: workflow
+summary_short: "Build a workflow from the first report to a closed case using statuses and transitions."
+first_chapter: first-workflow
 weight: 520
-type: workflow-designer
+type: handbook
 layout: handbook
 cascade:
-  type: workflow-designer
+  type: handbook
   layout: handbook
 ---
 

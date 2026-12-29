@@ -1,9 +1,9 @@
 ---
-title: "Administrator/Rules"
-description: "A user guide for working with rules"
-lead: "A user guide for working with rules. We cover how to create and modify rules."
+title: "Administrator/Regler"
+description: "Tidligere brukerveiledning for regler på engelsk."
+lead: "Den tidligere veiledningen er på engelsk. Den nye veiledningen finnes på norsk og engelsk."
 date: 2020-10-06T08:48:57+00:00
-lastmod: 2020-10-06T08:48:57+00:00
+lastmod: 2026-12-28
 draft: false
 images: []
 menu:
@@ -12,6 +12,9 @@ menu:
 weight: 23
 toc: true
 ---
+
+> [Åpne den nye veiledningen for regler](../rules-workspace/) for å lage arbeidsflytregler og varslingsregler og teste dem i simuleringen.
+
 This section deals with managing rules in the system.
 
 Clicking on the `Administrator/Rule` gives access to the list of rules.

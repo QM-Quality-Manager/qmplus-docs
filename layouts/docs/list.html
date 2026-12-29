@@ -1,22 +1,36 @@
 {{ define "main" }}
-<div class="row justify-content-center">
-  <div class="col-md-12 col-lg-10 col-xl-8">
-    <article>
-      <h1 class="text-center">{{ if eq .CurrentSection .FirstSection }}{{ .Section | humanize }}{{ else }}{{ .Title }}{{ end }}</h1>
-      <div class="text-center">{{ .Content }}</div>
-			<div class="card-list">
-				{{ $currentSection := .CurrentSection }}
-				{{ range where .Site.RegularPages.ByTitle "Section" .Section }}
-					{{ if in (.RelPermalink | string) $currentSection.RelPermalink }}
-						<div class="card my-3">
-							<div class="card-body">
-								<a class="stretched-link" href="{{ .RelPermalink }}">{{ .Params.title | title }} &rarr;</a>
-							</div>
-						</div>
-					{{ end }}
-				{{ end }}
-			</div>
-    </article>
+{{ $no := eq .Lang "no" }}
+<div class="frame grid-page">
+  <aside class="left">{{ partial "ui/navigation.html" . }}</aside>
+  <div class="directory">
+    {{ partial "ui/crumbs.html" . }}
+    <h1>{{ .Title }}</h1>
+    <p class="lead">{{ .Description }}</p>
+    {{ .Content }}
+    {{ if eq . .FirstSection }}
+      <div class="directory-grid">
+      {{ range .Sections.ByWeight }}
+        {{ $target := . }}{{ if eq . ($.Site.GetPage "docs/prologue") }}{{ $target = .GetPage "introduction" }}{{ end }}
+        <a href="{{ $target.RelPermalink }}"><h2>{{ .Title }}{{ partial "ui/icon.html" "arrow" }}</h2><p>{{ .Description }}</p></a>
+      {{ end }}
+      </div>
+    {{ else if eq . (.Site.GetPage "docs/userguide") }}
+      {{ $listed := slice }}
+      {{ range site.Data.navigation }}
+        <h2 id="{{ .id }}">{{ partial "ui/icon.html" .icon }}{{ index . $.Lang }}</h2>
+        <div class="guide-list">
+        {{ range .pages }}
+          {{ with $.GetPage . }}
+            {{ $listed = $listed | append .RelPermalink }}
+            {{ partial "ui/row.html" . }}
+          {{ end }}
+        {{ end }}
+        </div>
+      {{ end }}
+      {{ range .Pages.ByTitle }}{{ if not (in $listed .RelPermalink) }}{{ partial "ui/row.html" . }}{{ end }}{{ end }}
+    {{ else }}
+      <div class="guide-list">{{ range .Pages.ByWeight }}{{ partial "ui/row.html" . }}{{ end }}</div>
+    {{ end }}
   </div>
 </div>
 {{ end }}

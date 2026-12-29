@@ -3,7 +3,7 @@ title: "Administrator/Oppgavemaler"
 description: "En brukerveiledning for arbeid med oppgavemaler"
 lead: "En brukerveiledning for arbeid med oppgavemaler. Vi dekker hvordan man oppretter og endrer oppgavemaler."
 date: 2020-10-06T08:48:57+00:00
-lastmod: 2020-10-06T08:48:57+00:00
+lastmod: 2026-12-29
 draft: false
 images: []
 menu:
@@ -12,6 +12,9 @@ menu:
 weight: 15
 toc: true
 ---
+
+> Les den oppdaterte veiledningen [Legg til oppgaver når en melding registreres](../incident-forms/tasks/).
+
 Denne delen omhandler administrasjon av oppgavemaler i systemet.
 
 Ved å klikke på `Administrator/Oppgavemaler`, får du tilgang til listen over oppgavemaler.

@@ -1,57 +1,14 @@
 {{ $src := .Get "src" }}
-{{ $alt := .Get "alt" }}
-{{ $caption := .Get "caption" }}
-{{ $class := .Get "class" }}
-{{ $id := .Get "id" | default (printf "zoom-%s" (substr (md5 $src) 0 6)) }}
-{{ $height := .Get "height" }}
-{{ $width := .Get "width" | default "1280" }}
-{{ $zoom := .Get "zoom" | default 2 }}
-
-<style>
-  .zoom-container {
-    position: relative;
-    overflow: hidden;
-    z-index: 1000;
-    width: 100%;
-    height: {{ $height }};
-  }
-  .zoom-image {
-    position: absolute;
-    cursor: zoom-in;
-    transition: transform 0.3s ease;
-    width: 100%;
-    height: 100%;
-  }
-  .zoom-caption {
-    margin: 0.25rem 0 0.75rem;
-    font-size: 0.875em;
-    color: #6c757d;
-  }
-</style>
-
 {{ with resources.Get $src }}
-  {{ $resize := printf "%sx" $width }}
-  {{ $img := .Resize $resize }}
-  <div class="{{ $class }} zoom-container" id="{{ $id }}">
-    <img src="{{ $img.Permalink }}" alt="{{ $alt }}" class="zoom-image" id="{{ $id }}-img">
-  </div>
-  <label class="zoom-caption">{{ $caption }}</label>
-  
-  <script>
-    document.addEventListener("DOMContentLoaded", function() {
-      var container = document.getElementById('{{ $id }}');
-      var image = document.getElementById('{{ $id }}-img');
-      var zoomLevel = 1;
-      var maxZoom = parseInt('{{ $zoom }}', 10);
-  
-      container.addEventListener('click', function() {
-        zoomLevel = (zoomLevel === 1) ? maxZoom : 1;
-        container.style.transform = 'scale(' + zoomLevel + ')';
-        container.style.cursor = (zoomLevel === 1) ? 'zoom-in' : 'zoom-out';
-      });
-    });
-  </script>
-  
+  {{ $width := int ($.Get "width" | default 1280) }}
+  {{ $preview := . }}
+  {{ if gt .Width $width }}{{ $preview = .Resize (printf "%dx" $width) }}{{ end }}
+  <figure class="shot {{ $.Get "class" }}" {{ with $.Get "id" }}id="{{ . }}"{{ end }}>
+    <a href="{{ .RelPermalink }}" title="{{ if eq $.Page.Lang "no" }}Vis bildet i full størrelse{{ else }}View full size{{ end }}">
+      <img src="{{ $preview.RelPermalink }}" width="{{ $preview.Width }}" height="{{ $preview.Height }}" loading="lazy" alt="{{ $.Get "alt" | default ($.Get "caption") | default $.Page.Title }}">
+    </a>
+    {{ with $.Get "caption" }}<figcaption>{{ . }}</figcaption>{{ end }}
+  </figure>
 {{ else }}
-  <p>Error: Image not found in assets directory</p>
+  {{ warnf "Missing illustration %s on %s" $src $.Page.File.Path }}
 {{ end }}

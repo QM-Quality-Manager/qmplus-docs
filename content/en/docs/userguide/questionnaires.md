@@ -3,7 +3,7 @@ title: "Administrator/Questionnaires"
 description: "A user guide for working with questionnaires"
 lead: "A user guide for working with questionnaires. We cover how to create and modify questionnaires."
 date: 2020-10-06T08:48:57+00:00
-lastmod: 2020-10-06T08:48:57+00:00
+lastmod: 2026-12-29
 draft: false
 images: []
 menu:
@@ -12,6 +12,9 @@ menu:
 weight: 19
 toc: true
 ---
+
+> Read the updated guide [Design and publish a questionnaire](../survey-guide/survey/).
+
 This section focuses on managing questionnaires within the system.
 
 Clicking on `Administrator/Questionnaires` provides access to the list of questionnaires.

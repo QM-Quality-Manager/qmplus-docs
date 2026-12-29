@@ -1,0 +1,30 @@
+{{ $no := eq .Lang "no" }}
+{{ $chapters := .RegularPages.ByWeight }}
+<div class="frame grid-page">
+  <aside class="left">{{ partial "ui/navigation.html" . }}</aside>
+  <article class="directory handbook">
+    {{ partial "ui/crumbs.html" . }}
+    <div class="guide-heading">
+      <span class="icon-box">{{ partial "ui/icon.html" .Params.icon }}</span>
+      {{ if eq .Params.audience "user" }}{{ if $no }}Brukerveiledning{{ else }}User guide{{ end }}{{ else if $no }}Administratorveiledning{{ else }}Administrator guide{{ end }} <span>·</span> {{ len $chapters }} {{ if $no }}kapitler{{ else }}chapters{{ end }}
+    </div>
+    <h1>{{ .Title }}</h1>
+    <p class="lead">{{ .Description }}</p>
+    {{ partial "ui/dates.html" . }}
+    <div class="path">
+      {{ range $n,$label := .Params.flow }}{{ if $n }}{{ partial "ui/icon.html" "arrow" }}{{ end }}<span>{{ $label }}</span>{{ end }}
+    </div>
+    <a class="primary" href="{{ (.GetPage .Params.first_chapter).RelPermalink }}">{{ .Params.cta }}{{ partial "ui/icon.html" "arrow" }}</a>
+    <div class="prose">{{ .Content }}</div>
+    {{ range $i, $label := .Params.groups }}
+    <section>
+      <h2>{{ $label }}</h2>
+      <div class="guide-list">
+        {{ range where $chapters "Params.group" $i }}
+          <a class="guide-row chapter" href="{{ .RelPermalink }}"><b>{{ printf "%02d" .Weight }}</b><span><strong>{{ .Title }}</strong><small>{{ .Description }}</small></span>{{ partial "ui/icon.html" "chevron" }}</a>
+        {{ end }}
+      </div>
+    </section>
+    {{ end }}
+  </article>
+</div>

@@ -3,7 +3,7 @@ title: "Finn fram i designeren"
 linkTitle: "Finn fram i designeren"
 description: "Åpne riktig arbeidsflyt, finn redigeringsverktøyene og se hvilke endringer som lagres med en gang."
 date: 2026-12-28
-lastmod: 2026-12-28
+lastmod: "2026-12-29"
 last_reviewed: "2026-12-28"
 tags: ["Arbeidsflytdesigneren", "Administrasjon", "Språk", "Lagring"]
 preview_image: header.png
@@ -17,7 +17,7 @@ group: 0
 2. Søk etter navnet. Velg **Alle** hvis arbeidsflyten ikke vises under **Aktiv**.
 3. Velg raden for å åpne en eksisterende arbeidsflyt. Velg **Ny** for å starte med en tom arbeidsflyt.
 
-![Listen Arbeidsflyter med søk, filtrene og knappen Ny](list.png "Søk og Ny ligger til høyre. Filtrene under tittelen avgjør hvilke rader du ser.")
+![Arbeidsflyter og regler med arbeidsflytlisten, søk og Ny](list.png "Bruk fanene for å bytte mellom arbeidsflyter og regler. Ny ligger øverst til høyre i listen.")
 
 ## Kjenn igjen arbeidsområdet
 

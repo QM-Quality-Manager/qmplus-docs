@@ -3,7 +3,7 @@ title: "Marketplace"
 description: "A user guide for working with the marketplace"
 lead: "A user guide for working with the marketplace."
 date: 2020-10-06T08:48:57+00:00
-lastmod: 2020-10-06T08:48:57+00:00
+lastmod: 2026-12-29
 draft: false
 images: []
 menu:
@@ -12,6 +12,9 @@ menu:
 weight: 34
 toc: true
 ---
+
+> Read the updated guide [Import a package](../packages/marketplace/).
+
 This section deals with using and managing the `Marketplace`.
 
 Clicking on the `Marketplace` provides access to the marketplace, allowing us to use existing packages or create our own packages to publish.

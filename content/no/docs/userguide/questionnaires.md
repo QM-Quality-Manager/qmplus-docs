@@ -3,7 +3,7 @@ title: "Administrator/Spørreskjemaer"
 description: "En brukerveiledning for arbeid med spørreskjemaer"
 lead: "En brukerveiledning for arbeid med spørreskjemaer. Vi dekker hvordan du oppretter og endrer spørreskjemaer."
 date: 2020-10-06T08:48:57+00:00
-lastmod: 2020-10-06T08:48:57+00:00
+lastmod: 2026-12-29
 draft: false
 images: []
 menu:
@@ -12,6 +12,9 @@ menu:
 weight: 19
 toc: true
 ---
+
+> Les den oppdaterte veiledningen [Utform og publiser et spørreskjema](../survey-guide/survey/).
+
 Denne seksjonen fokuserer på å administrere spørreskjemaer i systemet.
 
 Klikke på `Administrator/Spørreskjemaer` gir tilgang til listen over spørreskjemaer.

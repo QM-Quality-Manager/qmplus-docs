@@ -1,9 +1,9 @@
 ---
 title: "New features released 03/05/2023"
-description: "An overview of the features released on the 5th of May 2023."
-excerpt: "An overview of the features released on the 5th of May 2023."
-date: 2020-11-04T09:19:42+01:00
-lastmod: 2020-11-04T09:19:42+01:00
+description: "Task templates, direct cases on the case board and live notifications."
+excerpt: "Task templates, direct cases on the case board and live notifications."
+date: 2023-05-03
+lastmod: 2026-12-28
 draft: false
 weight: 50
 images: []
@@ -13,7 +13,7 @@ contributors: ["Christian Kvalheim"]
 pinned: false
 homepage: false
 ---
-# New features
+## New features
 
 Today we release the following new features for the platform.
 

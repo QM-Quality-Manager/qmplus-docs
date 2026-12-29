@@ -10,12 +10,12 @@
   {{ end -}}
 {{ end -}}
 
-{{ if eq .Type "workflow-designer" -}}
+{{ if or .Params.permission_reference (eq .Type "handbook") -}}
   <title>{{ .Title }}{{ if .IsPage }} · {{ .CurrentSection.Title }}{{ end }} · QM+</title>
 {{ else if .IsHome -}}
-  <title>{{ .Site.Params.title }} {{ .Site.Params.titleSeparator }} {{ .Site.Params.titleAddition }}</title>
+  <title>{{ .Title }}</title>
 {{ else -}}
-  <title>{{ .Title }} {{ .Site.Params.titleSeparator }} {{ .Site.Params.title }}</title>
+  <title>{{ partial "ui/title.html" . }} · QM+ Docs</title>
 {{ end -}}
 
 {{ with .Description -}}
@@ -24,7 +24,7 @@
   {{ with .Summary | plainify -}}
     <meta name="description" content="{{ . }}">
   {{ else -}}
-    <meta name="description" content="{{ .Site.Params.description }}">
+    <meta name="description" content="{{ .Site.Home.Description }}">
   {{ end -}}
 {{ end -}}
 
@@ -40,8 +40,8 @@
   <link rel="canonical" href="{{ .Permalink }}">
 {{ end -}}
 
-{{ if eq .Type "workflow-designer" -}}
-  {{ partial "head/workflow-designer.html" . }}
+{{ if or .Params.permission_reference (eq .Type "handbook") -}}
+  {{ partial "head/handbook.html" . }}
 {{ else -}}
   {{ partial "head/opengraph.html" . }}
   {{ partial "head/twitter_cards.html" . }}
@@ -51,6 +51,6 @@
   <link rel="{{ .Rel }}" type="{{ .MediaType.Type }}" href="{{ .Permalink | safeURL }}">
 {{ end -}}
 
-{{ if ne .Type "workflow-designer" -}}
+{{ if not (or .Params.permission_reference (eq .Type "handbook")) -}}
   {{ partial "head/structured-data.html" . }}
 {{ end -}}

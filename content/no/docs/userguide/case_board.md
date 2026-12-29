@@ -3,7 +3,7 @@ title: "Sakstavle"
 description: "En brukerveiledning for å jobbe med sakstavler"
 lead: "En brukerveiledning for å jobbe med sakstavlene. Vi dekker hvordan man oppretter, oppdaterer og administrerer sakstavler."
 date: 2020-10-06T08:48:57+00:00
-lastmod: 2020-10-06T08:48:57+00:00
+lastmod: 2026-12-29
 draft: false
 images: []
 menu:
@@ -12,6 +12,9 @@ menu:
 weight: 2
 toc: true
 ---
+
+> Les den oppdaterte veiledningen [Finn arbeid på sakstavlen](../case-handling/board/).
+
 Denne delen omhandler bruk av Sakstavlen.
 
 Når du klikker på `Sakstavle`, får du tilgang til Sakstavle-grensesnittet.

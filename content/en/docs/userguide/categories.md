@@ -3,7 +3,7 @@ title: "Administrator/Categories"
 description: "A user guide for working with category groups"
 lead: "A user guide for working with category groups. We cover how to create and modify category groups."
 date: 2020-10-06T08:48:57+00:00
-lastmod: 2020-10-06T08:48:57+00:00
+lastmod: 2026-12-29
 draft: false
 images: []
 menu:
@@ -12,6 +12,9 @@ menu:
 weight: 11
 toc: true
 ---
+
+> Read the updated guide [Build a category tree](../incident-forms/categories/).
+
 This section covers managing category groups within the system.
 
 Clicking on `Administrator/Categories` provides access to the list of category groups.

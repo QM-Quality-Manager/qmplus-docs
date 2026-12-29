@@ -3,7 +3,7 @@ title: "Administrator/Document Administrator"
 description: "A user guide for working with the document administrator"
 lead: "A user guide for working with the document administrator. We cover how to create, update and manage documents."
 date: 2020-10-06T08:48:57+00:00
-lastmod: 2020-10-06T08:48:57+00:00
+lastmod: 2026-12-29
 draft: false
 images: []
 menu:
@@ -12,6 +12,11 @@ menu:
 weight: 9
 toc: true
 ---
+
+> Read the updated guide [Create a folder and move a document](../document-lifecycle/folders/).
+
+**User groups** · [Set folder access](../user-groups/folders/) · [Check inherited requirements](../user-groups/access/) · [Choose hearing and audit participants](../user-groups/reviews/)
+
 This section is dedicated to managing documents within the system.
 
 By clicking on `Administrator/Document Administrator`, you gain access to the document manager.

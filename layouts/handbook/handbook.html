@@ -1,0 +1,3 @@
+{{ define "main" }}
+{{ if .IsSection }}{{ partial "ui/guide.html" . }}{{ else }}{{ partial "ui/article.html" . }}{{ end }}
+{{ end }}

@@ -3,7 +3,7 @@ title: "Find your way around the designer"
 linkTitle: "The designer"
 description: "Open the right workflow, choose an editing view and understand which changes are saved immediately."
 date: 2026-12-28
-lastmod: 2026-12-28
+lastmod: "2026-12-29"
 last_reviewed: "2026-12-28"
 tags: ["Workflow designer", "Administration", "Languages", "Saving changes"]
 preview_image: header.png
@@ -17,7 +17,7 @@ group: 0
 2. Search by name. Select **All** if the workflow is missing from **Active**.
 3. Select a row to open an existing workflow. Choose **Create** to start with a blank workflow.
 
-![Workflow listing with search, filters and the Create button](list.png "Search and Create are on the right. The filters below the heading control which rows appear.")
+![Workflows and Rules with the workflow list, search and Create](list.png "Use the tabs to switch between workflows and rules. Create is at the top right of the list.")
 
 ## Read the workspace
 

@@ -1,0 +1,42 @@
+- path: docs/prologue/introduction
+  icon: start
+  en: [Getting started, Find your way around QM+]
+  "no": [Kom i gang, Bli kjent med QM+]
+- path: docs/userguide
+  anchor: everyday
+  icon: panels
+  en: [Everyday tasks, "Cases, documents and activities"]
+  "no": [Daglige oppgaver, "Saker, dokumenter og aktiviteter"]
+- path: docs/userguide
+  anchor: forms
+  icon: forms
+  en: [Forms & data, "Forms, categories and templates"]
+  "no": [Skjema og data, "Skjemaer, kategorier og maler"]
+- path: docs/userguide
+  anchor: admin
+  icon: settings
+  en: [Administration, "Calendars, tools and preferences"]
+  "no": [Administrasjon, "Kalendere, verktøy og innstillinger"]
+- path: docs/userguide
+  anchor: analysis
+  icon: shield
+  en: [Reports & risk, "Status, queries and risk assessments"]
+  "no": [Rapporter og risiko, "Status, spørringer og risikovurderinger"]
+- path: docs/userguide
+  anchor: connections
+  icon: settings
+  en: ["Integrations, email & AI", "Sign-in, sync, inboxes and search"]
+  "no": ["Integrasjoner, e-post og KI", "Pålogging, synkronisering, innbokser og søk"]
+- path: docs/userguide
+  anchor: specialist
+  icon: people
+  en: [More modules, "Marketplace and inventory"]
+  "no": [Flere moduler, "Markedsplass og lager"]
+- path: docs/tutorials
+  icon: tutorials
+  en: [Tutorials, Follow a task step by step]
+  "no": [Opplæring, Følg en oppgave trinn for trinn]
+- path: docs/references
+  icon: reference
+  en: [Reference, Look up permissions and settings]
+  "no": [Referanse, Slå opp tillatelser og innstillinger]

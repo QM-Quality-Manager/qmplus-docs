@@ -3,7 +3,7 @@ title: "Administrator/Avdeling"
 description: "En brukerveiledning for å jobbe med avdelinger."
 lead: "En brukerveiledning for å jobbe med avdelinger. Vi dekker hvordan du oppretter og endrer avdelinger."
 date: 2020-10-06T08:48:57+00:00
-lastmod: 2020-10-06T08:48:57+00:00
+lastmod: 2026-12-29
 draft: false
 images: []
 menu:
@@ -12,6 +12,9 @@ menu:
 weight: 5
 toc: true
 ---
+
+> Opprett eller flytt en avdeling i [den nye veiledningen for avdelinger](../departments/).
+
 Denne delen tar for seg styring av avdelinger i systemet, inkludert opprettelse og konfigurering av avdelinger og deres respektive tillatelser.
 
 For å få tilgang til listen over avdelinger, klikk på Administrator/Avdeling-fanen.

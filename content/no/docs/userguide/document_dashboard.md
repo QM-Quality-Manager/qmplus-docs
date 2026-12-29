@@ -12,6 +12,9 @@ menu:
 weight: 10
 toc: true
 ---
+
+Se den [oppdaterte veiledningen for dokumentdashbord](../document-dashboards/) for målgruppe, komponenter, forhåndsvisning og versjonshistorikk.
+
 Denne delen omhandler håndtering av dokumenter i systemet og organisering av publiseringen for sluttbrukere.
 
 Ved å klikke på `Administrator/Dokument Dashboard` får du tilgang til dokumentbehandleren. Dokumentdashbord lar deg organisere visningen av dokumenter for sluttbrukere ved å velge fra dokumentbiblioteket ditt (som representeres av dokumentbehandleren) og bygge strukturkomponenter eller søkekomponenter for å vise dokumentene.

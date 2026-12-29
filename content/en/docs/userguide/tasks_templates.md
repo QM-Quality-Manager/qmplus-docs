@@ -3,7 +3,7 @@ title: "Administrator/Task Templates"
 description: "A user guide for working with Task Templates"
 lead: "A user guide for working with Task Templates. We cover how to create and modify Task Templates."
 date: 2020-10-06T08:48:57+00:00
-lastmod: 2020-10-06T08:48:57+00:00
+lastmod: 2026-12-29
 draft: false
 images: []
 menu:
@@ -12,6 +12,9 @@ menu:
 weight: 15
 toc: true
 ---
+
+> Read the updated guide [Add tasks when a report is submitted](../incident-forms/tasks/).
+
 This section addresses the management of Task Templates within the system.
 
 By clicking on `Administrator/Task Templates`, you gain access to the list of Task Templates.

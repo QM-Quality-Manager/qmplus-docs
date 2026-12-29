@@ -3,7 +3,7 @@ title: "Administrator/Workflows"
 description: "A user guide for working with workflows"
 lead: "A user guide for working with workflows. We cover how to create and modify workflows."
 date: 2020-10-06T08:48:57+00:00
-lastmod: 2020-10-06T08:48:57+00:00
+lastmod: 2026-12-28
 draft: false
 images: []
 menu:
@@ -12,6 +12,9 @@ menu:
 weight: 27
 toc: true
 ---
+
+> [Open the new workflow designer guide](../workflow-designer/) for current steps and examples.
+
 This section is about managing workflows within the system.
 
 By clicking on `Administrator/Workflows`, you gain access to the list of workflows.

@@ -3,7 +3,7 @@ title: "Preferences"
 description: "A user guide for using the individual user's preferences"
 lead: "A user guide for using the individual user's preferences"
 date: 2020-10-06T08:48:57+00:00
-lastmod: 2020-10-06T08:48:57+00:00
+lastmod: 2026-12-29
 draft: false
 images: []
 menu:
@@ -12,9 +12,10 @@ menu:
 weight: 33
 toc: true
 ---
-This section explains the personal preference settings for logged in users.
 
-Clicking on the `Preferences` grants access to the specific preferences of the user.
+> Read the updated guide [Change your personal preferences](../daily-work/personal/).
+
+These preferences belong to your account. To change the sign-in heading or the default user search for the whole organisation, open [General preferences](../general-preferences/).
 
 ## Document Dashboards
 

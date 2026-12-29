@@ -3,7 +3,7 @@ title: "Administrator/User Permissions"
 description: "A user guide for working with user permissions"
 lead: "A user guide for working with user permissions. We cover how to create and modify user permissions."
 date: 2020-10-06T08:48:57+00:00
-lastmod: 2020-10-06T08:48:57+00:00
+lastmod: 2026-12-29
 draft: false
 images: []
 menu:
@@ -12,6 +12,9 @@ menu:
 weight: 8
 toc: true
 ---
+
+> Find a role and see where it is used in the [current Permissions guide](../permissions/).
+
 This section addresses the management of user permissions within the system.
 
 By clicking on `Administrator/User Permissions`, you can access the list of all available permissions.

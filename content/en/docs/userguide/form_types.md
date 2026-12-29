@@ -3,7 +3,7 @@ title: "Administrator/Form Types"
 description: "A user guide for working with form types"
 lead: "A user guide for working with form types. We cover how to create and modify form types."
 date: 2020-10-06T08:48:57+00:00
-lastmod: 2020-10-06T08:48:57+00:00
+lastmod: 2026-12-29
 draft: false
 images: []
 menu:
@@ -12,6 +12,9 @@ menu:
 weight: 17
 toc: true
 ---
+
+> Read the updated guide [Choose a workflow for a form type](../incident-forms/form-types/).
+
 This section focuses on managing form types within the system.
 
 Clicking on `Administrator/Form Types` provides access to the list of form types.

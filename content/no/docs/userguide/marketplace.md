@@ -3,7 +3,7 @@ title: "Markedsplass"
 description: "En brukerveiledning for å jobbe med markedsplassen"
 lead: "En brukerveiledning for å jobbe med markedsplassen."
 date: 2020-10-06T08:48:57+00:00
-lastmod: 2020-10-06T08:48:57+00:00
+lastmod: 2026-12-29
 draft: false
 images: []
 menu:
@@ -12,6 +12,9 @@ menu:
 weight: 34
 toc: true
 ---
+
+> Les den oppdaterte veiledningen [Importer en pakke](../packages/marketplace/).
+
 Denne delen handler om å bruke og administrere `Markedsplass`.
 
 Ved å klikke på `Markedsplass` får du tilgang til markedsplassen, som lar oss bruke eksisterende pakker eller lage egne pakker for publisering.

@@ -3,7 +3,7 @@ title: "Saker"
 description: "En brukerveiledning for å jobbe med saker."
 lead: "En brukerveiledning for å jobbe med alle sakstyper."
 date: 2020-10-06T08:48:57+00:00
-lastmod: 2020-10-06T08:48:57+00:00
+lastmod: 2026-12-29
 draft: false
 images: []
 menu:
@@ -12,6 +12,9 @@ menu:
 weight: 31
 toc: true
 ---
+
+> Les den oppdaterte veiledningen [Meld og behandle et avvik](../case-handling/).
+
 Dette avsnittet fokuserer på søk og tilgang til saker for meldinger, handlinger, dokumenter, høringer og revisjoner. Ved å klikke på `Saker` kan du få tilgang til lister over meldings-, handling-, dokument-, høring- og revisjonssaker, og enkelt filtrere og søke i oppføringene.
 
 ## Meldinger

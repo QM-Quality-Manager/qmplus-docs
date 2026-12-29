@@ -3,7 +3,7 @@ title: "Cases"
 description: "A user guide for working with cases"
 lead: "A user guide for working with all the case types."
 date: 2020-10-06T08:48:57+00:00
-lastmod: 2020-10-06T08:48:57+00:00
+lastmod: 2026-12-29
 draft: false
 images: []
 menu:
@@ -12,6 +12,9 @@ menu:
 weight: 31
 toc: true
 ---
+
+> Read the updated guide [Report and handle an incident](../case-handling/).
+
 This section focuses on searching and accessing cases for messages, actions, documents, hearings, and audits. By clicking on the `Cases`, you can access lists of message, action, document, hearing, and audit cases, and easily filter and search the entries.
 
 ## Messages

@@ -3,7 +3,7 @@ title: "Administrator/Preferences"
 description: "A user guide for working with preferences"
 lead: "A user guide for working with preferences. We cover how to create and modify preferences."
 date: 2020-10-06T08:48:57+00:00
-lastmod: 2020-10-06T08:48:57+00:00
+lastmod: 2026-12-29
 draft: false
 images: []
 menu:
@@ -12,20 +12,14 @@ menu:
 weight: 21
 toc: true
 ---
-This section deals with managing preferences in the system.
 
-Clicking on the `Administrator/Preferences` gives access to the list of preferences.
+> Read the updated guide [Organisation settings](../organisation-settings/). See also [Case settings](../case-preferences/) and [Integrations](../connections/).
+
+Open **Admin → Preferences**. This overview covers several tabs. Your [personal preferences](../user_preferences/) are separate.
 
 ## General Settings
 
-{{< zoomableImage src="/images/preferences/preferences_1.png" caption="General preference settings" width="1600" height="600px">}}
-
-The General settings allow you to control the following properties.
-
-| Property | Description |
-| --- | --- |
-| `Login title` | The title displayed when the user is prompted to enter their username and password. |
-| `Email sending for tenant` | Enable or disable email sending for all tenant users. | 
+[General preferences](../general-preferences/) explains company details, the login title, user search, time zone and outgoing email. If a change fails, [check which settings were saved](../general-preferences/save/#errors).
 
 ## Case related
 

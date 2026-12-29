@@ -12,6 +12,9 @@ menu:
 weight: 1
 toc: true
 ---
+
+**Current guides** · [Build a user type dashboard](../user-type-dashboards/) · [Choose a component](../user-type-dashboards/components/) · [Create a private dashboard](../private-dashboards/)
+
 This section focuses on managing user dashboards.
 
 Clicking on `Dashboards` grants access to the list of a user's dashboards.
