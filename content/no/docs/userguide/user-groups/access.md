@@ -3,7 +3,7 @@ title: "Sjekk hvem som kan åpne et dokument"
 linkTitle: "Arvet tilgang"
 description: "Gå gjennom overordnede mapper og dokumenter med flere plasseringer. Finn årsaken når et dokument mangler på et dashbord eller via en lenke."
 date: 2026-12-29
-lastmod: 2026-12-29
+lastmod: "2026-12-30"
 last_reviewed: "2026-12-29"
 tags: ["Brukergrupper","Dokumentmapper","Medlemskap"]
 preview_image: "existing.png"
@@ -35,6 +35,8 @@ En undermappe uten egne grupper følger fortsatt krav fra overordnede mapper. Vi
 En sjekkliste ligger både i *Planer for vernerunder* og i *Personalhåndbok*, som er uten gruppebegrensninger. Leseren må fortsatt oppfylle kravene fra *HMS-rutiner* og *Planer for vernerunder*. En ekstra lenke gir ikke alle tilgang.
 
 QM+ sjekker **alle mappeplasseringer for gjeldende og publisert versjon**. Kan leseren åpne håndboken, men ikke se sjekklisten, bør du sammenligne plasseringene for sist lagrede og sist publiserte versjon. Kravene følger dokumentet til [dokumentdashbord](../../document-dashboards/preview/), søkeresultater, snarveier og direkte lenker.
+
+Tenk deg at Sam går ut av gruppen. En lagret lenke til sjekklisten peker fortsatt på samme dokument. Hvis gruppen var den eneste som ga Sam tilgang til en av mappene, får Sam ikke lenger åpnet dokumentet via lenken. Sam kan fortsatt stå på en [høring som ble opprettet tidligere](../reviews/#send), fordi høringen har sin egen deltakerliste.
 
 ## Undersøk et dokument som mangler {#check}
 

@@ -3,12 +3,13 @@ title: "Tildel en brukertype eller en direkte tillatelse"
 linkTitle: "Typer og tillatelser"
 description: "Knytt en brukertype til riktig avdeling og vurder om personen trenger en egen tillatelse i tillegg."
 date: 2026-12-29
-lastmod: 2026-12-29
+lastmod: "2026-12-30"
 last_reviewed: "2026-12-29"
 tags: ["Brukere","Tillatelser","Administrasjon"]
 preview_image: "assign.png"
 weight: 3
 group: 0
+search_terms: ["Tildel en brukertype", "Endre brukertype"]
 ---
 
 [Slå opp systemtillatelser](../../../references/permissions/) før du [tildeler en rolle til brukeren](../../permissions/assign/). For enkelte roller må vi i QM+ [aktivere en modul for virksomheten](../../permissions/assign/#modules).
@@ -29,3 +30,5 @@ Hvis en rad er låst, kan tilknytningen komme fra en ekstern katalog eller ligge
 Tenk deg at *Alex Example* trenger *Månedsrapporter* uten de andre innstillingene i *Rapportleser*. Åpne profilen til Alex, velg **Typer & tillatelser** og bla ned til **Tillatelser**. Velg **Konfigurer tillatelser**, søk etter rollen og merk den. Lagre valget, sjekk eventuelle avdelingsinnstillinger for rollen og lagre profilen.
 
 Åpne [rolletilknytningene](../../permissions/associations/) og sammenlign kontoene. Sam skal vises via brukertypen og Alex med en direkte tildeling. Selv om du fjerner en direkte tildeling, kan brukeren fortsatt ha samme rolle via en brukertype.
+
+[Hvorfor kan samme person ha ulike menyer i to avdelinger?](../../../explanation/user-types/)

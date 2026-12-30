@@ -6,7 +6,7 @@ date: "2026-12-30"
 lastmod: "2026-12-30"
 last_reviewed: "2026-12-30"
 tags: ["Leselister", "Dokumenter", "Lesebekreftelse", "Dashbord for ansatte", "Lesestatus"]
-search_terms: ["Min lesing", "Leseliste", "Obligatorisk lesing", "Les og signer", "Lesebekreftelse", "Leseoppgaver", "Lesestatus"]
+search_terms: ["Min lesing", "Leseliste", "Obligatorisk lesing", "Les og signer", "Lesebekreftelse", "Leseoppgaver"]
 preview_image: "employee.png"
 audience: "user"
 weight: 625

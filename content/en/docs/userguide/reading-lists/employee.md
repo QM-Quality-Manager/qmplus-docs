@@ -14,7 +14,9 @@ group: 4
 tutorial: true
 ---
 
-The [spring list](../build-list/) has been published. Alex has already read the evacuation procedure. Put the remaining reading where Alex starts the day, then check what happens when Alex confirms the second document.
+**Practising with the screenshots?** Imagine the [spring list](../build-list/) has been published. Find the outstanding procedure in the employee view below. Predict which tab it will move to, then compare the last picture. You can finish without changing a shared dashboard or confirming anything.
+
+**Following along in QMPlus?** Start with a published list assigned to Alex and Sam, two required procedures and an optional handbook. Both readers have already confirmed the evacuation procedure. An administrator edits the shared layout in step 1. If it already exists, [start at step 2](#open). Alex uses their own employee account for steps 2 and 3. Sam’s progress stays separate.
 
 ## 1. Administrator — build the shared layout {#layout}
 

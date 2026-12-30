@@ -3,13 +3,15 @@ title: "Find your dashboards and create My day"
 linkTitle: "Create a private dashboard"
 description: "Recognize the User type badge, add your own dashboard and open it for editing."
 date: 2026-12-29
-lastmod: "2026-12-29"
+lastmod: "2026-12-30"
 last_reviewed: "2026-12-29"
 tags: ["Private dashboards","Personal settings","Dashboards"]
 preview_image: "switch.png"
 weight: 1
 group: 0
 ---
+
+A private layout changes your own view. To change the starting dashboard for everyone with the same user type, use a [shared dashboard](../../user-type-dashboards/employee/).
 
 ## Which dashboards are mine? {#select}
 

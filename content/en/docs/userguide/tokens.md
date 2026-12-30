@@ -1,9 +1,10 @@
 ---
 title: "Administrator/Tokens"
-description: "A user guide for working with tokens"
-lead: "A user guide for working with tokens. We cover how to create and modify tokens."
+description: "Find API tokens and mobile sessions in the earlier administrator view."
+lead: "Find API tokens and mobile sessions in the earlier administrator view."
 date: 2020-10-06T08:48:57+00:00
-lastmod: 2026-12-29
+lastmod: 2026-12-30
+tags: ["API tokens", "Mobile sessions"]
 draft: false
 images: []
 menu:
@@ -13,7 +14,7 @@ weight: 25
 toc: true
 ---
 
-> [Open the current Tokens guide](../tokens-workspace/) to create an API token or disconnect a mobile session. For failed sign-ins, see [Security and login history](../security/).
+> [Open the current Tokens guide](../tokens-workspace/) to create an API token or disconnect a mobile session. For failed sign-ins, see [Security and login history](../security/). See how to [connect an MCP client](../tokens-workspace/connect/#connect-an-mcp-client).
 
 This section is concerned with managing tokens within the system.
 
@@ -27,7 +28,7 @@ Clicking on the `Administrator/Tokens` grants access to the list of tokens.
 
 There are two primary types of tokens in the system.
 
-| Token Type | Description | 
+| Token Type | Description |
 | --- | --- |
 | `API Tokens` | Tokens utilized for integrating with the system using external applications or code. |
 | `Mobile Users Logged In` | Provides an overview of Mobile Application tokens, which allows you to view the users of the Mobile App and revoke access if necessary. |

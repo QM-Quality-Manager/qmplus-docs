@@ -1,9 +1,9 @@
 ---
-title: "Abonner på kalender"
-description: "I denne veiledningen viser vi deg hvordan du abonnerer på aktivitetskalenderen din i Exchange eller Apple Calendar."
-lead: "I denne veiledningen viser vi deg hvordan du abonnerer på aktivitetskalenderen din i Exchange eller Apple Calendar."
+title: "Kalenderabonnement i den tidligere visningen"
+earlier: true
+description: "Se eksempler på abonnement på en aktivitetskalender i Exchange eller Apple Kalender."
 date: 2020-10-06T08:48:57+00:00
-lastmod: 2020-10-06T08:48:57+00:00
+lastmod: 2026-12-30
 draft: false
 images: []
 menu:
@@ -13,12 +13,16 @@ weight: 100
 toc: true
 ---
 
+> [Abonner fra dagens aktivitetsplan](../../userguide/activity-follow-up/feeds/#steps). Bildene nedenfor viser det tidligere abonnementsvinduet og eksempler fra kalenderapper.
+
 #### Velg aktivitetskalenderen
+
 {{< zoomableImage src="/images/calendaricallinkcreator/calendaricallinkcreator_1_no.png" caption="Aktivitetskalender." width="1600" height="600px">}}
 
 For å starte prosessen klikker du på det lille kalenderikonet øverst til venstre. Dette åpner dialogen for å opprette abonnementslenke.
 
 #### Opprett abonnementslenke
+
 {{< zoomableImage src="/images/calendaricallinkcreator/calendaricallinkcreator_2_no.png" caption="Opprett abonnementslenke." width="1600" height="600px">}}
 
 Dialogen lar deg generere en lenke som du kan bruke for å abonnere på kalenderen med hvilken som helst kompatibel kalenderapp som støtter iCalendar-formatet. Dette inkluderer Microsoft Exchange, Apple Calendar, Google Calendar og mange flere.

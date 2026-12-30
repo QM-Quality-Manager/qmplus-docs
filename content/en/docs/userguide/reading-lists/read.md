@@ -36,3 +36,5 @@ Return to the list. Check the completed count and look under **Confirmed**. If t
 On the dashboard, open **Signature history**. Find the document and compare the recorded date and version. Expand earlier signatures where available. To check a new request for the same title, compare the [revision and reading cycle](../revisions/#reuse).
 
 ![Signature history showing dates and versions for the two procedures](history.png "Keep the title, version and confirmation date handy if you need help with a reminder.")
+
+[Why am I asked to confirm a document again?](../../../explanation/reading-revisions/)

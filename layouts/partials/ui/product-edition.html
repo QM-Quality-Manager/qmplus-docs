@@ -12,6 +12,18 @@
       {{- end -}}
     {{- end -}}
     {{- $body := string .Content -}}
+    {{- if and .IsSection (in (slice "docs/tutorials" "docs/explanation" "docs/references") $id) -}}
+      {{- $links := .RegularPages.ByWeight -}}
+      {{- if eq $id "docs/tutorials" }}{{ $links = partialCached "ui/lessons.html" . .Lang }}{{ end -}}
+      {{- $body = printf "%s<ul>" $body -}}
+      {{- range $links -}}
+        {{- $body = printf `%s<li><a href="%s">%s</a></li>` $body .RelPermalink (.Title | htmlEscape) -}}
+      {{- end -}}
+      {{- $body = printf "%s</ul>" $body -}}
+    {{- end -}}
+    {{- if and .IsSection (in (slice "docs/tasks" "docs/references") $id) -}}
+      {{- $body = printf "%s%s" $body (partial "ui/directory-links.html" .) -}}
+    {{- end -}}
     {{- if .Params.permission_reference -}}
       {{- $body = printf "%s%s" $body (partial "ui/permissions.html" .) -}}
     {{- end -}}

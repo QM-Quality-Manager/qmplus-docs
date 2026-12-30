@@ -11,9 +11,12 @@ audience: "admin"
 tutorial: true
 weight: 1
 group: 0
+search_terms: ["Hvordan oppretter jeg en brukertype", "Opprett brukertype", "Lag en brukertype"]
 ---
 
 Sam og to kolleger skal behandle avvik i én avdeling. De skal starte på **Hjem**, finne meldinger og følge dem opp. Opprett *Avviksteam* én gang, prøv brukertypen med Sam og gi deretter de to andre samme oppsett.
+
+[Hva er en brukertype?](../../../explanation/user-types/) Finnes typen allerede, kan du [tildele den i en avdeling](../../users/access/#assign).
 
 ## Sjekk hvem som trenger samme tilgang {#find}
 

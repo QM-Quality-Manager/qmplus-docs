@@ -1,5 +1,5 @@
 <nav class="crumbs" aria-label="{{ if eq .Lang "no" }}Brødsmulesti{{ else }}Breadcrumbs{{ end }}">
-  <a href="{{ .Site.Home.RelPermalink }}">QM+ Docs</a>
+  <a href="{{ .Site.Home.RelPermalink }}">{{ if eq .Lang "no" }}Dokumentasjon{{ else }}Documentation{{ end }}</a>
   {{ $trail := slice }}{{ with .Parent }}{{ with .Parent }}{{ $trail = $trail | append . }}{{ end }}{{ $trail = $trail | append . }}{{ end }}
   {{ range $trail }}{{ if and . (not .IsHome) (ne . .FirstSection) }}
     {{ partial "ui/icon.html" "chevron" }}<a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a>

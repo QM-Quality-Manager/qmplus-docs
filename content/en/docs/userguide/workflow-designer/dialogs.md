@@ -3,8 +3,9 @@ title: "Ask for a reason when rejecting a case"
 linkTitle: "Dialogs and fields"
 description: "Show a required text field on Reject while letting Start review continue without a prompt."
 date: 2026-12-28
-lastmod: 2026-12-28
+lastmod: "2026-12-30"
 last_reviewed: "2026-12-28"
+search_terms: ["Rejection", "Reject a case"]
 tags: ["Workflow designer", "Dialogs", "Required fields", "Rejection"]
 preview_image: dialog.png
 weight: 7

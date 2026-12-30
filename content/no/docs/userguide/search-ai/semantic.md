@@ -6,7 +6,7 @@ weight: 1
 group: 0
 tags: ["Søk og KI-hjelp", "Søk", "Sammenlign to søk"]
 date: "2026-12-29"
-lastmod: "2026-12-29"
+lastmod: "2026-12-30"
 last_reviewed: "2026-12-29"
 preview_image: "overview.png"
 audience: "user"
@@ -19,8 +19,8 @@ audience: "user"
 ![Meldingssøk med automatisk søk, vanlig søk og KI-søk](screen-semantic.png "Velg søketype over søkefeltet for å sammenligne samme formulering i to søkemåter.")
 
 1. Bruk [søket i toppmenyen](../../daily-work/search/) for raske oppslag. I **Søk** velger du meldinger eller [dokumenter](https://qmplus.app/module/ai/document/search) og sjekker avdelings- og datofiltrene.
-2. For en kjent tittel velger du **Vanlig søk** og skriver et særpreget uttrykk som rømningsvei. For et tema velger du **KI-søk** og beskriver situasjonen, for eksempel en dør som ikke kan åpnes under evakuering.
-3. Med **Automatisk** ser du hvilken søketype som ble brukt når resultatene vises. Velg søketype selv for å sammenligne samme søk. Vanlig søk passer godt til bestemte navn og referansenumre.
+2. Skriv *dør sitter fast under evakuering* i **Vanlig søk**. Behold filtrene og søketeksten. Gjenta søket med **KI-søk**.
+3. Sammenlign treffene. En melding med tittelen *Blokkert nødutgang* kan beskrive samme problem med andre ord. KI-søk kan finne sammenhengen. Vanlig søk egner seg når du kjenner et navn eller referansenummer. Med **Automatisk** kan du se hvilken søketype QM+ brukte.
 
 ## Kontroller resultatet {#check}
 

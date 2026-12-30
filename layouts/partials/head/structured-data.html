@@ -1,5 +1,5 @@
 {{ if ne .Kind "404" }}
-{{ $item := dict "@context" "https://schema.org" "@type" (cond .IsHome "WebSite" (cond .IsPage "Article" "CollectionPage")) "name" (partial "ui/title.html" .) "description" .Description "url" .Permalink "inLanguage" .Site.Params.languageTag "publisher" (dict "@type" "Organization" "name" "QM+" "url" "https://qmplus.app/") }}
-{{ if .IsPage }}{{ $item = merge $item (dict "headline" (partial "ui/title.html" .) "dateModified" (.Lastmod.Format "2006-01-02")) }}{{ end }}
+{{ $item := dict "@context" "https://schema.org" "@type" (cond .IsHome "WebSite" (cond .IsPage "Article" "CollectionPage")) "name" (partial "ui/title.html" .) "description" .Description "url" .Permalink "image" (partial "head/share-image.html" .) "inLanguage" .Site.Params.languageTag "publisher" (dict "@type" "Organization" "name" "QMPlus" "url" "https://qmplus.app/") }}
+{{ if .IsPage }}{{ $item = merge $item (dict "headline" (partial "ui/title.html" .) "dateCreated" (.Date.Format "2006-01-02") "dateModified" (.Lastmod.Format "2006-01-02")) }}{{ end }}
 <script type="application/ld+json">{{ $item | jsonify | safeJS }}</script>
 {{ end }}

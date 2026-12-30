@@ -6,10 +6,11 @@ weight: 3
 group: 0
 tags: ["Mine aktiviteter og fremdrift", "Kalenderabonnement", "Lag en abonnementslenke"]
 date: "2026-12-29"
-lastmod: "2026-12-29"
+lastmod: "2026-12-30"
 last_reviewed: "2026-12-29"
 preview_image: "overview.png"
 audience: "user"
+search_terms: ["Abonner på kalender", "Abonner på en kalender", "Kalenderabonnement", "iCalendar"]
 ---
 
 [Åpne Kalenderabonnement i QM+](https://qmplus.app/module/calendar/activity-overview/resourceTimelineWeek).

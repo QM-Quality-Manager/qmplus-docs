@@ -10,6 +10,7 @@ lastmod: "2026-12-30"
 last_reviewed: "2026-12-30"
 preview_image: "overview.png"
 audience: "admin"
+search_terms: ["Skjulte felt", "Skjult felt", "Skjul et felt"]
 ---
 
 [Åpne Skjemaer i QM+](https://qmplus.app/module/admin/forms-hub/forms).

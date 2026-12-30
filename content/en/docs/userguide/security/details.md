@@ -3,7 +3,7 @@ title: "Explain a failed sign-in"
 linkTitle: "Failure details"
 description: "Compare the provider’s identity with the field QM+ checked, then collect a useful support reference."
 date: 2026-12-29
-lastmod: 2026-12-29
+lastmod: "2026-12-30"
 last_reviewed: "2026-12-29"
 tags: ["Security", "Login history", "OAuth", "Troubleshooting"]
 preview_image: "details.png"
@@ -12,6 +12,8 @@ group: 1
 ---
 
 Find the failed attempt by time. A later successful sign-in does not explain what happened during the earlier attempt.
+
+[Already have the reason? Go to the next check](#choose-the-next-check). [Sign-in rules](../../organisation-settings/secsettings/) describe the organisation’s settings.
 
 ## Open the status details
 

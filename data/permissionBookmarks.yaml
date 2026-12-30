@@ -1,0 +1,61 @@
+# Earlier heading IDs indexed by the current group or role.
+admin-panels:
+  en: administrator-menu-access-permissions
+  "no": administrator-meny-tillatelser
+ai-features:
+  en: ai-feature-permissions
+  "no": ai-funksjons-tillatelser
+role-500:
+  en: archive-permissions
+  "no": arkiv-tillatelser
+messaging-routing:
+  en: case-handling-and-notification-permissions
+  "no": saksbehandlings--og-varselstillatelser
+role-200:
+  en: contact-and-system-permissions
+  "no": kontakt--og-systemtillatelser
+dashboard-permissions:
+  en: dashboard-permissions
+  "no": instrumentbrett-tillatelser
+role-1200:
+  en: entity-and-id-permissions
+  "no": enhet--og-id-tillatelser
+integrations:
+  en: integration-permissions
+  "no": integrasjons-tillatelser
+marketplace-publisher:
+  en: marketplace-permissions
+  "no": markedsplass-tillatelser
+role-1904:
+  en: mcp-permissions
+  "no": mcp-tillatelser
+menu-access:
+  en: menu-and-feature-access-permissions
+  "no": meny--og-funksjonstillatelser
+case-management:
+  en: message-and-case-permissions
+  "no": meldings--og-sakstillatelser
+provisioning:
+  en: provisioning-scim-permissions
+  "no": hensetting-scim-tillatelser
+role-131:
+  en: publisher-permissions
+  "no": utgiver-tillatelser
+questionnaires:
+  en: questionnaire-and-form-permissions
+  "no": spørreundersøkelses--og-skjematillatelser
+reports-status:
+  en: report-access-permissions
+  "no": rapporttilgangstillatelser
+revisions:
+  en: revision-dashboard-permissions
+  "no": revisjons-instrumentbrett-tillatelser
+role-1501:
+  en: status-page-permissions
+  "no": statusside-tillatelser
+reserved:
+  en: superuser-permissions
+  "no": superbruker-tillatelser
+role-9:
+  en: system-administrator-permissions
+  "no": systemadministrator-tillatelser

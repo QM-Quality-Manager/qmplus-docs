@@ -1,44 +1,87 @@
 {{ define "main" }}
 {{ if getenv "HUGO_QHELP_REVISION" }}{{ partial "ui/product-edition.html" . }}{{ end }}
 {{ $no := eq .Lang "no" }}
-<div class="home-width">
-  <section class="intro">
+<div class="intro-band">
+  <section class="intro home-width">
     <div>
-      <h1>{{ .Title }}</h1>
+      <h1>{{ if $no }}Dokumentasjon for <span>QMPlus</span>{{ else }}<span>QMPlus</span> Documentation{{ end }}</h1>
       <p>{{ .Description }}</p>
-      <button class="home-search" data-open="finder">{{ partial "ui/icon.html" "search" }}{{ if $no }}Søk i dokumentasjonen…{{ else }}Search documentation…{{ end }}<kbd>⌘ K</kbd></button>
+      <button class="home-search" data-open="finder">
+        {{ partial "ui/icon.html" "search" }}
+        {{ if $no }}Søk i veiledninger og opplæring{{ else }}Search guides and tutorials{{ end }}
+        <kbd data-platform>⌘ K</kbd>
+      </button>
     </div>
-    {{ partial "ui/illustration.html" . }}
+    {{ partial "ui/areas.html" . }}
   </section>
-  {{ $guides := (.Site.GetPage "docs/userguide").Sections.ByWeight }}
-  {{ range $group := slice "featured" "people" }}
+</div>
+<div class="home-width home-sections">
   <section class="featured">
-    <div class="section-title"><h2>{{ if eq $group "people" }}{{ if $no }}Brukere og avdelinger{{ else }}Users &amp; departments{{ end }}{{ else if $no }}Utvalgte veiledninger{{ else }}Featured guides{{ end }}</h2>
-      {{ with $.Site.GetPage "docs/userguide" }}<a href="{{ .RelPermalink }}{{ if eq $group "people" }}#people{{ end }}">{{ if eq $group "people" }}{{ if $no }}Vis i oversikten{{ else }}View in directory{{ end }}{{ else if $no }}Alle veiledninger{{ else }}All guides{{ end }} {{ partial "ui/icon.html" "arrow" }}</a>{{ end }}
+    <div class="section-title">
+      <h2>{{ if $no }}Utvalgte øvelser{{ else }}Featured tutorials{{ end }}</h2>
+      {{ with .Site.GetPage "docs/tutorials" }}<a href="{{ .RelPermalink }}">{{ if $no }}All opplæring{{ else }}All tutorials{{ end }} {{ partial "ui/icon.html" "arrow" }}</a>{{ end }}
     </div>
-    <div class="feature-grid">
-    {{ range where $guides "Type" "handbook" }}
-      {{ if eq $group (.Params.hub | default "featured") }}
-      <a href="{{ .RelPermalink }}">
-        <div class="feature-heading"><span class="icon-box">{{ partial "ui/icon.html" .Params.icon }}</span>{{ partial "ui/icon.html" "arrow" }}</div>
-        <h3>{{ .Title }}</h3>
-        <p>{{ .Params.summary_short }}</p>
-        <small>{{ partial "ui/icon.html" "book" }}{{ len .RegularPages }} {{ if $no }}kapitler{{ else }}chapters{{ end }}</small>
-      </a>
-      {{ end }}
-    {{ end }}
-    </div>
-  </section>
-  {{ end }}
-  <section class="browse">
-    <h2>{{ if $no }}Bla etter emne{{ else }}Browse by topic{{ end }}</h2>
-    <div class="topic-grid">
-      {{ range .Site.Data.topics }}
-        {{ $topic := . }}{{ with $.Site.GetPage .path }}
-          <a href="{{ .RelPermalink }}{{ with $topic.anchor }}#{{ . }}{{ end }}">{{ partial "ui/icon.html" $topic.icon }}<div><h3>{{ index $topic $.Lang 0 }}</h3><p>{{ index $topic $.Lang 1 }}</p></div>{{ partial "ui/icon.html" "chevron" }}</a>
+    <div class="task-grid">
+      {{ range slice (slice "user-types/create" "people") (slice "permissions/restrict-deviations" "shield") (slice "reading-lists/leader" "list") }}
+        {{ $icon := index . 1 }}
+        {{ with $.Site.GetPage (printf "docs/userguide/%s" (index . 0)) }}
+          <a href="{{ .RelPermalink }}">
+            <span class="icon-box">{{ partial "ui/icon.html" $icon }}</span>
+            <strong>{{ .LinkTitle }}</strong>
+            {{ partial "ui/icon.html" "arrow" }}
+          </a>
         {{ end }}
       {{ end }}
     </div>
   </section>
+  {{ $guides := where (.Site.GetPage "docs/userguide").Sections.ByWeight "Type" "handbook" }}
+  <section class="featured">
+    <div class="section-title">
+      <h2>{{ if $no }}Utvalgte veiledninger{{ else }}Featured guides{{ end }}</h2>
+      {{ with .Site.GetPage "docs/userguide" }}<a href="{{ .RelPermalink }}">{{ if $no }}Alle veiledninger{{ else }}All guides{{ end }} {{ partial "ui/icon.html" "arrow" }}</a>{{ end }}
+    </div>
+    <div class="feature-grid">
+      {{ range $guides }}
+        {{ if eq "featured" (.Params.hub | default "featured") }}
+          <a href="{{ .RelPermalink }}">
+            <div class="feature-heading">
+              <span class="icon-box">{{ partial "ui/icon.html" .Params.icon }}</span>
+              {{ partial "ui/guide-badge.html" . }}
+            </div>
+            <h3>{{ .Title }}</h3>
+            <p>{{ .Params.summary_short }}</p>
+            <small>{{ partial "ui/icon.html" "book" }}{{ len .RegularPages }} {{ if $no }}kapitler{{ else }}chapters{{ end }}{{ partial "ui/icon.html" "arrow" }}</small>
+          </a>
+        {{ end }}
+      {{ end }}
+    </div>
+  </section>
+  <div class="home-directories">
+    <section>
+      <div class="section-title">
+        <h2>{{ if $no }}Brukere og avdelinger{{ else }}Users &amp; departments{{ end }}</h2>
+        {{ with $.Site.GetPage "docs/userguide" }}<a href="{{ .RelPermalink }}#people">{{ if $no }}Vis alle{{ else }}View all{{ end }} {{ partial "ui/icon.html" "arrow" }}</a>{{ end }}
+      </div>
+      <div class="people-list">
+        {{ range where $guides "Params.hub" "people" }}
+          <a href="{{ .RelPermalink }}">
+            {{ partial "ui/icon.html" .Params.icon }}
+            <div><h3>{{ .LinkTitle }} {{ partial "ui/guide-badge.html" . }}</h3><p>{{ .Params.summary_short }}</p></div>
+            {{ partial "ui/icon.html" "chevron" }}
+          </a>
+        {{ end }}
+      </div>
+    </section>
+    <section>
+      <h2>{{ if $no }}Bla etter emne{{ else }}Browse by topic{{ end }}</h2>
+      <div class="topic-grid">
+        {{ range .Site.Data.topics }}
+          {{ $topic := . }}{{ with $.Site.GetPage .path }}
+            <a href="{{ .RelPermalink }}{{ with $topic.anchor }}#{{ . }}{{ end }}">{{ partial "ui/icon.html" $topic.icon }}<div><h3>{{ index $topic $.Lang 0 }}</h3><p>{{ index $topic $.Lang 1 }}</p></div>{{ partial "ui/icon.html" "chevron" }}</a>
+          {{ end }}
+        {{ end }}
+      </div>
+    </section>
+  </div>
 </div>
 {{ end }}

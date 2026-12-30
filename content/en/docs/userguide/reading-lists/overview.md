@@ -34,6 +34,8 @@ Two people with two required documents each have **four confirmations** to compl
 
 A [new publication](../revisions/) can require another confirmation. Changing a draft alone leaves the published list in place.
 
+[Why can three confirmations mean only one person has finished?](../../../explanation/reading-progress/) [Look up the report indicators](../status/#totals).
+
 ## Why your screen may differ {#access}
 
 The individual reading page can open from a link even when there is no separate **My reading** item in the main menu. If the component or administration area is missing, check [module activation and permissions](../permissions/).

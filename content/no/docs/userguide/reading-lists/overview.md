@@ -34,6 +34,8 @@ To personer med to påkrevde dokumenter hver skal levere **fire bekreftelser**. 
 
 En [ny publisering](../revisions/) kan kreve ny bekreftelse. Endringer i utkastet alene påvirker ikke den publiserte listen.
 
+[Hvorfor kan tre bekreftelser bety at bare én person er ferdig?](../../../explanation/reading-progress/) [Slå opp tallene i rapporten](../status/#totals).
+
 ## Hvorfor ser skjermen min annerledes ut? {#access}
 
 Du kan åpne lesesiden via en lenke selv om **Min lesing** mangler i hovedmenyen. Mangler du komponenten eller administrasjonssiden, sjekker du [modul og tillatelser](../permissions/).

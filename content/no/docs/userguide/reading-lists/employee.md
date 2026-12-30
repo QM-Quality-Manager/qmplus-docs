@@ -14,7 +14,9 @@ group: 4
 tutorial: true
 ---
 
-[Vårens liste](../build-list/) er publisert. Alex har allerede lest evakueringsrutinen. Plasser det som gjenstår der Alex starter arbeidsdagen, og sjekk hva som skjer når Alex bekrefter det andre dokumentet.
+**Øver du med skjermbildene?** Tenk deg at [vårens liste](../build-list/) er publisert. Finn prosedyren som gjenstår i visningen til den ansatte. Gjett hvilken fane den flyttes til og sammenlign med det siste bildet. Du kan fullføre uten å endre et felles dashbord eller bekrefte noe.
+
+**Følger du stegene i QMPlus?** Start med en publisert liste som er tildelt Alex og Sam, med to påkrevde prosedyrer og en valgfri håndbok. Begge har bekreftet evakueringsrutinen. En administrator endrer fellesoppsettet i trinn 1. Finnes det allerede, kan du [starte på trinn 2](#open). Alex bruker sin egen ansattkonto i trinn 2 og 3. Fremdriften til Sam er uavhengig av dette.
 
 ## 1. Administratoren bygger fellesoppsettet {#layout}
 

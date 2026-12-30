@@ -1,9 +1,10 @@
 ---
 title: "Administrator/Rules"
-description: "A user guide for working with rules"
-lead: "A user guide for working with rules. We cover how to create and modify rules."
+description: "Look up workflow and notification rules in the earlier administrator view."
+lead: "Look up workflow and notification rules in the earlier administrator view."
 date: 2020-10-06T08:48:57+00:00
-lastmod: 2026-12-28
+lastmod: 2026-12-30
+tags: ["Rules", "Workflows"]
 draft: false
 images: []
 menu:
@@ -39,6 +40,8 @@ Workflow rules impact the workflow of entities such as messages and actions. The
 
 {{< zoomableImage src="/images/rules/rules_img_1.png" caption="Fields for a new workflow rule" width="1600" height="800px">}}
 
+<span class="bookmark" id="when-creating-a-new-rule-that-return-case-handlers-we-have-the-following-fields" aria-hidden="true"></span>
+
 #### Fields for a case handler rule
 
 | Field | Description |
@@ -65,6 +68,8 @@ Workflow rules impact the workflow of entities such as messages and actions. The
 | `Category groups` | Set the category groups and categories that will trigger this rule. |
 | `Priorities` | Set the priorities that will trigger this rule. |
 
+<span class="bookmark" id="when-creating-a-new-rule-that-overrides-a-case-status" aria-hidden="true"></span>
+
 #### Fields for a starting status rule
 
 {{< zoomableImage src="/images/rules/rules_img_18.png" caption="A rule that changes the starting status" width="1600" height="600px">}}
@@ -80,9 +85,11 @@ Workflow rules impact the workflow of entities such as messages and actions. The
 | `Description` | A longer description about the rule and what it's used for. |
 
 ### Examples of rules
+
 Below are some examples of rules.
 
 #### Early case handler
+
 {{< zoomableImage src="/images/rules/rules_img_2.png" caption="Selecting early case handlers" width="1600" height="600px">}}
 
 An example of an `Early case handler` rule that will match on the following combined criteria.
@@ -99,6 +106,7 @@ If the rule matches the following users will be added.
 > `Qmplus Qmplus Qmplus`
 
 #### Extra case handler
+
 {{< zoomableImage src="/images/rules/rules_img_3.png" caption="Adding extra case handlers" width="1600" height="600px">}}
 
 An example of an `Extra case handler` rule that will match on the following combined criteria.
@@ -115,6 +123,7 @@ If the rule matches the following users will be added.
 > `Taras Yevchyk`, `Vlad Fedorenko`
 
 #### Approve Action
+
 {{< zoomableImage src="/images/rules/rules_img_5.png" caption="Choosing who can approve an action" width="1600" height="600px">}}
 
 An example of an `Approve Action` rule that will match on the following combined criteria.
@@ -131,6 +140,7 @@ If the rule matches the following users will be added.
 > `Qmplus Qmplus Qmplus`
 
 #### Override case status
+
 {{< zoomableImage src="/images/rules/rules_img_4.png" caption="Selecting a status by category" width="1600" height="600px">}}
 
 An example of an `Override case status when category selected` rule that will match on the following combined criteria.
@@ -146,6 +156,7 @@ If the rule matches the following case status is set.
 > `Open`
 
 #### Message escalation
+
 {{< zoomableImage src="/images/rules/rules_img_16.png" caption="Escalating a message" width="1600" height="600px">}}
 
 An example of an `Escalation case handlers` rule that will match on the following combined criteria.
@@ -172,6 +183,7 @@ Notification rules will trigger notifications to the users specified in the rule
 | `Notify about new case` | `All` | Notify the users of the rule when a new case is created. |
 
 ### Creating a new rule
+
 {{< zoomableImage src="/images/rules/rules_img_8.png" caption="Settings for a notification rule" width="1600" height="600px">}}
 
 When creating a new rule we have the following fields.
@@ -193,9 +205,11 @@ When creating a new rule we have the following fields.
 | `Priorities` | Set the priorities that will trigger this rule. |
 
 ### Examples of rules
+
 Below are some examples of rules.
 
 #### Notify about closing case
+
 {{< zoomableImage src="/images/rules/rules_img_9.png" caption="Notifying recipients when a case closes" width="1600" height="600px">}}
 
 An example of an `Notify about closing case` rule that will match on the following combined criteria.
@@ -212,6 +226,7 @@ If the rule matches the following users are notified.
 > `Ihor Samilo`
 
 #### Notify about new case
+
 {{< zoomableImage src="/images/rules/rules_img_10.png" caption="Notifying recipients about a new case" width="1600" height="600px">}}
 
 An example of an `Notify about new case` rule that will match on the following combined criteria.
@@ -234,6 +249,7 @@ If the rule matches the following users are notified.
 The `Test Rule` tab allows you to run test scenarios against the rules you have added to the system. This lets you make sure the intended actions happen when an event is triggered.
 
 ### Rules matching users
+
 {{< zoomableImage src="/images/rules/rules_img_14.png" caption="Testing which users match a rule" width="1600" height="600px">}}
 
 Lets look at how we can test casehandler rules to see what matches. Case handler rules are the following rule types.

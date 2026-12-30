@@ -3,7 +3,7 @@ title: "Velg hvilke avdelinger kalenderen skal gjelde for"
 linkTitle: "Synlighet i avdelinger"
 description: "Sammenlign de fem valgene for synlighet med et eksempel fra en kommune, en skole og en driftsavdeling."
 date: 2026-12-29
-lastmod: 2026-12-29
+lastmod: "2026-12-30"
 last_reviewed: "2026-12-29"
 tags: ["Kalendere","Avdelinger","Synlighet"]
 preview_image: "visibility.png"
@@ -16,6 +16,8 @@ group: 0
 Tenk deg at [avdelingsstrukturen](../../departments/create/#child) har tre nivåer. Under *Demokommune* ligger *Nord skole*, og under skolen ligger *Drift*. Nord skole er en direkte underavdeling av Demokommune. Drift ligger to nivåer under kommunen.
 
 Velg blyanten ved *Vernerunder* i [Administrator → Kalendere](https://qmplus.app/module/admin/calendar). Velg *Demokommune* som **Avdeling** og åpne **Synlighet**. Tabellen viser hvilke avdelinger hvert valg er ment å omfatte i eksemplet.
+
+Skal Drift se kalenderen sammen med Nord skole? Velger du bare direkte underavdelinger av Demokommune, stopper utvalget ved Nord skole. For å få med Drift må synligheten nå ett nivå til. Ta også stilling til om selve kommunen skal se kalenderen.
 
 ## Sammenlign de fem valgene {#options}
 

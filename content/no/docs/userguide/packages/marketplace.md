@@ -6,13 +6,15 @@ weight: 1
 group: 0
 tags: ["Markedsplass og lager", "Markedsplass", "Prøv ett skjema med tilhørende referanser"]
 date: "2026-12-29"
-lastmod: "2026-12-29"
+lastmod: "2026-12-30"
 last_reviewed: "2026-12-29"
 preview_image: "overview.png"
 audience: "user"
 ---
 
 [Åpne Markedsplass i QM+](https://qmplus.app/module/marketplace/published-packages). QM+ må ha aktivert den aktuelle modulen for virksomheten. [Sjekk modul og tillatelser](../../permissions/assign/#modules).
+
+Hvis du bare vil undersøke en pakke, avslutter du etter forhåndsvisningen i trinn 1. Kjøp og import er separate handlinger. Når du bekrefter importen, legges de valgte ressursene inn i virksomheten.
 
 ## Prøv ett skjema med tilhørende referanser {#steps}
 

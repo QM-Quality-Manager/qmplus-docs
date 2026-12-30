@@ -3,8 +3,9 @@ title: "Be om en begrunnelse ved avvisning"
 linkTitle: "Dialoger og felt"
 description: "Vis et obligatorisk tekstfelt når saksbehandleren velger Avvis, og la Start behandling gå direkte videre."
 date: 2026-12-28
-lastmod: 2026-12-28
+lastmod: "2026-12-30"
 last_reviewed: "2026-12-28"
+search_terms: ["Avvisning", "Avvis en sak"]
 tags: ["Arbeidsflytdesigneren", "Dialoger", "Påkrevde felt", "Avvisning"]
 preview_image: dialog.png
 weight: 7

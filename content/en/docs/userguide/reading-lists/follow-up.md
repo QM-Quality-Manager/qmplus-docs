@@ -6,11 +6,11 @@ date: "2026-12-30"
 lastmod: "2026-12-30"
 last_reviewed: "2026-12-30"
 tags: ["Reading lists", "Reminders", "CSV", "Evidence"]
-search_terms: ["Reminder deliveries", "Follow-up email", "Export reading evidence"]
 preview_image: "reminders.png"
 audience: "admin"
 weight: 12
 group: 3
+search_terms: ["Reminder deliveries", "Follow-up email", "Export reading evidence", "Reminder", "Send a reading reminder"]
 ---
 
 Use scheduled follow-up for recurring reminders and manual follow-up when you want to check the recipients first. Both are separate from recording a reading confirmation.

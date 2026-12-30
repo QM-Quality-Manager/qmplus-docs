@@ -3,12 +3,13 @@ title: "Create an activity"
 linkTitle: "Create an activity"
 description: "Give the activity a name, choose a shared calendar and set a start and end time."
 date: 2026-12-29
-lastmod: "2026-12-29"
+lastmod: "2026-12-30"
 last_reviewed: "2026-12-29"
 tags: ["Activities","Activity plan","Calendars"]
 preview_image: "create.png"
 weight: 1
 group: 0
+search_terms: ["Create activity", "New activity"]
 ---
 
 ## Start in the right department {#start}

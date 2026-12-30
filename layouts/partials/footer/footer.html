@@ -1,7 +1,21 @@
 {{ $no := eq .Lang "no" }}
-<footer class="site-footer"><div class="frame">
-  <span>QM+ Docs</span>
-  {{ with .Site.GetPage "blog" }}<a href="{{ .RelPermalink }}">{{ .Title }}</a>{{ end }}
-  {{ with .Site.GetPage "tags" }}<a href="{{ .RelPermalink }}">{{ if $no }}Emner{{ else }}Topics{{ end }}</a>{{ end }}
-  <a href="#top">{{ if $no }}Til toppen{{ else }}Back to top{{ end }} {{ partial "ui/icon.html" "up" }}</a>
-</div></footer>
+<footer class="site-footer">
+  <div class="frame">
+    <div>{{ partial "ui/brand.html" . }}
+      <address>{{ if $no }}Postboks 118, 3071 Sande i Vestfold, Norge{{ else }}P.O. Box 118, 3071 Sande in Vestfold, Norway{{ end }}</address>
+    </div>
+    <div>
+      <strong>{{ if $no }}Utforsk{{ else }}Explore{{ end }}</strong>
+      {{ with .Site.GetPage "blog" }}<a href="{{ .RelPermalink }}">{{ .Title }}</a>{{ end }}
+      {{ with .Site.GetPage "tags" }}<a href="{{ .RelPermalink }}">{{ if $no }}Emner{{ else }}Topics{{ end }}</a>{{ end }}
+      <a href="https://www.qmplus.no/">{{ if $no }}Om QMPlus{{ else }}About QMPlus{{ end }} {{ partial "ui/icon.html" "external" }}</a>
+    </div>
+    <div>
+      <strong>{{ if $no }}Kontakt oss{{ else }}Contact us{{ end }}</strong>
+      <a href="mailto:post@qmplus.com">post@qmplus.com</a>
+      <a href="tel:+4722958363">+47 22 95 83 63</a>
+      <a href="https://qmplus.app/">{{ if $no }}Logg inn på QMPlus{{ else }}Log in to QMPlus{{ end }} {{ partial "ui/icon.html" "external" }}</a>
+    </div>
+    <a href="#top">{{ if $no }}Til toppen{{ else }}Back to top{{ end }} {{ partial "ui/icon.html" "up" }}</a>
+  </div>
+</footer>

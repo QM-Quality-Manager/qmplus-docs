@@ -1,14 +1,15 @@
 ---
-title: "Opprett håndboken og velg målgruppe"
-linkTitle: "Navn og målgruppe"
+title: "Opprett et dokumentdashbord og velg målgruppe"
+linkTitle: "Opprett et dokumentdashbord"
 description: "Angi tittel, avdeling og brukertyper. Lagre én gang for å få tilgang til de andre fanene."
 date: 2026-12-29
-lastmod: "2026-12-29"
+lastmod: "2026-12-30"
 last_reviewed: "2026-12-29"
 tags: ["Dokumentdashbord","Brukertyper","Dashbord"]
 preview_image: "doc-general.png"
 weight: 1
 group: 0
+search_terms: ["Opprett et dokumentdashbord", "Lag et dokumentdashbord", "Opprett dokumentdashbord"]
 ---
 
 ## Finn listen over dashbord {#list}
@@ -31,3 +32,5 @@ Mangler du tilgang til redigering, sjekker du [Administrator (14)](../../../refe
 Etter første lagring får du tilgang til **Komponenter**, **Layout**, **Forhåndsvisning** og **Historie**. Åpne [Layout for å legge til innhold](../components/). På en eksisterende håndbok kan du endre målgruppen i **Oversikt** og lagre på nytt.
 
 **Eksempel** — Alex har både *Ansatt* og *HMS-koordinator*. Hvis bare *HMS-koordinator* er valgt her, må Alex bruke den brukertypen i en avdeling som inngår i utvalget for å se håndboken.
+
+[Velg komponenter til dashbordet](../components/#choose) eller [kombiner en mappe med et søk etter emneknagg](../../../tasks/documents/documents/).

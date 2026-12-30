@@ -3,7 +3,7 @@ title: "Administrator/Arbeidsflyter"
 description: "En brukerveiledning for arbeid med arbeidsflyter"
 lead: "En brukerveiledning for arbeid med arbeidsflyter. Vi dekker hvordan du oppretter og endrer arbeidsflyter."
 date: 2020-10-06T08:48:57+00:00
-lastmod: 2026-12-28
+lastmod: 2026-12-30
 draft: false
 images: []
 menu:

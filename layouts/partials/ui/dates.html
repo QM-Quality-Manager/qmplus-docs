@@ -2,5 +2,9 @@
 <div class="dates">
   {{ partial "ui/icon.html" "calendar" }}
   <span>{{ if $no }}Opprettet{{ else }}Created{{ end }} <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format $fmt }}</time></span>
+  {{ if .Params.last_reviewed }}
   <span>{{ if $no }}Sist gjennomgått{{ else }}Last reviewed{{ end }} <time datetime="{{ .Params.last_reviewed }}">{{ time.Format $fmt .Params.last_reviewed }}</time></span>
+  {{ else if ne .Date .Lastmod }}
+  <span>{{ if $no }}Oppdatert{{ else }}Updated{{ end }} <time datetime="{{ .Lastmod.Format "2006-01-02" }}">{{ .Lastmod.Format $fmt }}</time></span>
+  {{ end }}
 </div>

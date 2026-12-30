@@ -1,4 +1,29 @@
-# QM+ documentation
+# QMPlus documentation
+
+## Bilingual documentation site
+
+Use [the authoring and review workflow](README.md) for this Hugo site.
+The matching files in `content/en/` and `content/no/` are the editable
+sources. The earlier Astro comparison is in
+[the local inventory](planning/site-consolidation.html). Its migration
+script copies in the opposite direction and clears generated content.
+
+- The Q logo in `static/q-logo.svg` comes from the QMPlus repository at
+  `applications/homepage/public/assets/logos/q-logo.svg`. Keep the header,
+  drawer, footer, icons and default share images aligned with that source.
+- Use `layouts/partials/ui/areas.html` for visible handbook and chapter counts.
+  The four sections currently excluded in Hugo config stay out of navigation,
+  search and sitemaps in both languages.
+- Preserve underscores in Help URLs, the explicit feature-log paths and
+  the two language roots. Update `data/permissionBookmarks.yaml` alongside
+  group changes. Test the previous anchor and the current group or role ID.
+- Verify the local output against the 92 Astro URLs, 56 distinct app Help
+  targets and 454 additional guide paths in the original comparison.
+  Test the app’s separate English entry at `/en/` and Norwegian at `/no/`.
+  The compatibility sitemap and domain file live under `static/`.
+- Use the leader chapters for the localized Reading Lists videos. Update
+  the transcript, poster, captions and downloadable subtitles together.
+  Check playback and seeking without changing the user’s system volume.
 
 ## Workflow designer guide
 
@@ -492,6 +517,20 @@ of its primary button. Its groups are ordered from zero. The image hook, CSS,
 metadata and table of contents are shared, so check every guide after a
 template change. Each language should show the matching chapter when switched.
 
+### Match the article to the reader’s question
+
+Use [Diátaxis](https://diataxis.fr/) when choosing the main purpose of a page.
+Keep existing handbook addresses and link between the four kinds of help.
+
+- **Tutorials** teach through practice. State the starting records and role, an observable result and where practice ends. Where publishing or sending messages would affect others, show how to continue with the supplied examples. The site and Q Help use the same `tutorial: true` flag. The older examples carry `earlier: true`.
+- **How-to guides** start with a task. Link to the relevant action or heading from `data/directories.yaml`. Paths there are relative to `docs/`. Both languages use the same anchor.
+- **Reference** gives definitions, settings and their effects. Include handbook tables in the reference directory from the same data file. Keep definitions next to the relevant settings and link to worked examples.
+- **Explanations** answer a “why” question in `content/{en,no}/docs/explanation/`. Use one situation to explain cause and effect. Link to the task, lookup or lesson where readers can apply it.
+
+For a directory change compare both home page counts with the visible links
+and the exported articles. Check natural questions as well as exact labels,
+for example “How do I create a workflow?” and “Hvordan oppretter jeg en arbeidsflyt?”.
+
 ### Keep the site consistent
 
 The home page, directories, earlier articles and handbooks use one site layout.
@@ -502,10 +541,10 @@ The handbook landing page sets `icon` and `summary_short` for the home page.
 Use the color variables in `assets/css/docs.css` for both themes.
 
 - Edit `data/navigation.yaml` for the order and grouping of user guides. Paths are relative to the user guide directory.
-- The sidebar, mobile menu and directory use `layouts/partials/ui/guide-badge.html` to mark handbook sections and the rebuilt system permissions reference as Updated or Oppdatert. New handbooks inherit this automatically. Small edits to earlier articles leave them unmarked.
+- The sidebar, mobile menu and directory use `layouts/partials/ui/guide-badge.html` to mark handbooks, lessons, explanations, articles with `updated: true` and the system permissions reference as Updated or Oppdatert. New handbooks inherit this automatically. Small edits to earlier articles leave them unmarked.
 - Use `data/labels.yaml` for shorter titles of earlier guides and `data/topics.yaml` for home page topics. Quote the key `"no"` so it stays a language code in YAML.
 - Use the line icons in `data/icons.yaml`. The image viewer, page contents highlighting and navigation drawer are handled in `assets/js/app.js`.
-- Search uses the current language's documentation pages. Handbook titles, tutorial titles and tutorial menu labels take priority for exact matches, along with their localized `search_terms`. Rebuild the site or restart your local preview after editing the search template or index data.
+- Search uses the current language's documentation pages and release notes. Handbook titles, tutorial titles and tutorial menu labels take priority for exact matches, along with their localized `search_terms`. Rebuild the site or restart your local preview after editing the search template or index data.
 
 ### Maintain the page metadata
 

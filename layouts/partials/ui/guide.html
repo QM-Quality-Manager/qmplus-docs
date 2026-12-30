@@ -11,10 +11,14 @@
     <h1>{{ .Title }}</h1>
     <p class="lead">{{ .Description }}</p>
     {{ partial "ui/dates.html" . }}
-    <div class="path">
-      {{ range $n,$label := .Params.flow }}{{ if $n }}{{ partial "ui/icon.html" "arrow" }}{{ end }}<span>{{ $label }}</span>{{ end }}
+    <div class="guide-start">
+      <a class="primary" href="{{ (.GetPage .Params.first_chapter).RelPermalink }}">{{ .Params.cta }}{{ partial "ui/icon.html" "arrow" }}</a>
+      <ol class="path">
+        {{ range $n,$label := .Params.flow }}
+          <li>{{ if $n }}{{ partial "ui/icon.html" "chevron" }}{{ end }}{{ $label }}</li>
+        {{ end }}
+      </ol>
     </div>
-    <a class="primary" href="{{ (.GetPage .Params.first_chapter).RelPermalink }}">{{ .Params.cta }}{{ partial "ui/icon.html" "arrow" }}</a>
     <div class="prose">{{ .Content }}</div>
     {{ range $i, $label := .Params.groups }}
     <section>

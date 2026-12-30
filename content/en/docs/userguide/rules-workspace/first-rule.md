@@ -3,12 +3,15 @@ title: "Include an extra case handler"
 linkTitle: "Your first rule"
 description: "Set up a workflow rule for high-priority messages and compare it with a lower-priority example."
 date: 2026-12-28
-lastmod: 2026-12-28
+lastmod: "2026-12-30"
 last_reviewed: "2026-12-28"
 tags: ["Rules", "Workflow rules", "Case handlers", "Priorities"]
 preview_image: types.png
 weight: 2
 group: 0
+search_terms: ["Add a case handler", "Extra case handler", "Create a workflow rule"]
+tutorial: true
+audience: "admin"
 ---
 
 A school reports a loose handrail that could cause an injury. When a reporter selects **High**, you want the safety coordinator to be available as an extra case handler. A routine message should follow the usual process.
@@ -36,8 +39,12 @@ Under **Case properties**, choose **Add filter → Priorities → High**. Check 
 
 ![High selected as the only priority under Case properties](priority.png "This example applies across forms and departments. Add another filter if only one form or school should qualify.")
 
-**Save creates an active rule.** If you are practising, leave with **Back** and use the [saved order-form example](../simulate/#orders) instead. When you want the rule to operate, choose **Save**, look for the confirmation and find it in **Active**.
+**Practice complete.** With only *High* selected, predict whether a *Low* message will match. It should fall outside this rule. Choose **Back** to leave without saving. You can [practise testing with an existing order rule](../simulate/#orders).
+
+**Save creates an active rule.** If you want it to operate, choose **Save**, check the confirmation and find it in **Active**.
 
 ## Check the result
 
-In **Test rules**, try **Extra case handlers**, **Message** and **High**. Look for your rule and the coordinator. Change only the priority to **Low** and run the test again. This rule should disappear. Other rules may still include the same person.
+Once you save the rule, open **Test rules**. Select **Extra case handlers**, **Message** and **High**. Look for your rule and the coordinator. Change only the priority to **Low** and run the test again. This rule should disappear. Other rules may still include the same person.
+
+[How do workflows and rules work together?](../../../explanation/workflow-and-rules/)

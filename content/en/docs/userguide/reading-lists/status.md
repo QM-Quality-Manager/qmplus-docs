@@ -6,11 +6,11 @@ date: "2026-12-30"
 lastmod: "2026-12-30"
 last_reviewed: "2026-12-30"
 tags: ["Reading lists", "Completion", "Reports"]
-search_terms: ["Overdue reading", "Reading progress", "Who has read"]
 preview_image: "status.png"
 audience: "admin"
 weight: 11
 group: 3
+search_terms: ["Overdue reading", "Reading progress", "Who has read", "Reading status", "What counts as overdue", "Overdue", "Find overdue reading", "What does overdue mean"]
 ---
 
 Open **Admin → [Reading lists](https://qmplus.app/module/admin/reading-lists) → Reading status** for a department overview. To focus on one list, choose **Reading status** on its row in **Reading lists**. Check the filter labels at the top.
@@ -28,6 +28,8 @@ Open **Admin → [Reading lists](https://qmplus.app/module/admin/reading-lists) 
 | Blocked | Work affected by access problems. Investigate access before sending a reminder. |
 
 Select a figure to filter the results. Select it again to remove that filter. Check the report time and the last assignment scan, especially just after publication.
+
+[Why is reading progress 75% when half the team has finished?](../../../explanation/reading-progress/) Alex confirmed both procedures and Sam confirmed one. That gives three confirmations out of four. Only Alex has finished the whole list. [See the calculation in the report](../leader/#numbers).
 
 ## Find a specific person {#filters}
 

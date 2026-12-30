@@ -3,7 +3,7 @@ title: "Administrator/Preferanser"
 description: "En brukerveiledning for arbeid med preferanser"
 lead: "En brukerveiledning for arbeid med preferanser. Vi dekker hvordan du oppretter og endrer preferanser."
 date: 2020-10-06T08:48:57+00:00
-lastmod: 2026-12-29
+lastmod: 2026-12-30
 draft: false
 images: []
 menu:
@@ -18,6 +18,8 @@ toc: true
 Åpne **Administrator → Preferanser**. Denne oversikten dekker flere faner. Du finner [personlige innstillinger](../user_preferences/) på en egen side.
 
 ## Generelle innstillinger
+
+[Se dagens skjermbilde av generelle innstillinger](../general-preferences/open/#where). For å motta meldinger og svar på kommentarer kan du [sette opp innkommende e-post](../inbound_email/).
 
 [Generelle innstillinger](../general-preferences/) forklarer virksomhetsopplysninger, innloggingstittel, brukersøk, tidssone og utgående e-post. Hvis du får en advarsel, [sjekk hvilke verdier som ble lagret](../general-preferences/save/#errors).
 
@@ -55,7 +57,7 @@ For å konfigurere en e-postserver må du fylle ut følgende felt.
 
 På høyre side er det et enkelt send e-post skjema som lar deg teste utsending av e-post via din nylig konfigurerte tilpassede SMTP-server.
 
-> Denne e-posten er kun for utsending og kan ikke brukes til å svare til Q.
+> Testen kontrollerer bare utgående e-post. Svar på kommentarvarsler bruker [verifiserte svaradresser](../inbound_email/#aktiver-verifiserte-kommentarsvar).
 
 ## Varsler
 

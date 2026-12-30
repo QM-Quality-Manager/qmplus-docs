@@ -3,12 +3,13 @@ title: "Koble en melding til et tiltak"
 linkTitle: "Tilknyttede arbeidsflyter"
 description: "Opprett et eget tiltak for reparasjonen og bestem om meldingen skal lukkes automatisk eller etter en kontroll."
 date: 2026-12-28
-lastmod: 2026-12-28
+lastmod: "2026-12-30"
 last_reviewed: "2026-12-28"
 tags: ["Arbeidsflytdesigneren", "Tiltak", "Meldinger", "Tilknyttede arbeidsflyter"]
 preview_image: linked.png
 weight: 12
 group: 2
+search_terms: ["Tilknyttet arbeidsflyt", "Koble arbeidsflyter sammen"]
 ---
 
 ## Finn en tiltaksarbeidsflyt

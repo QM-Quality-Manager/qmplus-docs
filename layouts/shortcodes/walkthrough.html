@@ -1,0 +1,16 @@
+{{- $no := eq .Page.Lang "no" -}}
+{{- $path := printf "videos/reading-lists/%s" .Page.Lang | relURL -}}
+<div class="walkthrough">
+  <video controls playsinline preload="none" width="1920" height="1080" poster="{{ $path }}/poster.png" aria-label="{{ .Page.Title }}">
+    <source src="{{ $path }}/leader.mp4" type="video/mp4">
+    <track kind="captions" src="{{ $path }}/leader.vtt" srclang="{{ if $no }}nb{{ else }}en{{ end }}" label="{{ .Page.Language.LanguageName }}">
+  </video>
+  <div class="downloads">
+    <a download href="{{ $path }}/leader.mp4">{{ if $no }}Last ned video (MP4, 2:02){{ else }}Download video (MP4, 1:55){{ end }}</a>
+    <a download href="{{ $path }}/leader.srt">{{ if $no }}Undertekster (SRT){{ else }}Captions (SRT){{ end }}</a>
+  </div>
+  <details>
+    <summary>{{ if $no }}Les teksten til videoen{{ else }}Read the transcript{{ end }}</summary>
+    {{ .Inner | markdownify }}
+  </details>
+</div>

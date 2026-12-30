@@ -22,7 +22,7 @@
 - id: everyday
   en: Everyday tasks
   "no": Daglige oppgaver
-  icon: panels
+  icon: calendar
   pages: [daily-work, case-handling, document-lifecycle, reading-lists, activities, activity-follow-up]
 - id: forms
   en: Forms & data
@@ -42,12 +42,12 @@
 - id: connections
   en: Integrations, email & AI
   "no": Integrasjoner, e-post og KI
-  icon: settings
-  pages: [connections, email-inbox, search-ai]
+  icon: globe
+  pages: [connections, inbound_email, email-inbox, search-ai]
 - id: specialist
   en: More modules
   "no": Flere moduler
-  icon: panels
+  icon: people
   pages: [packages]
 - id: earlier-tasks
   en: Earlier task guides

@@ -10,6 +10,7 @@ lastmod: "2026-12-30"
 last_reviewed: "2026-12-30"
 preview_image: "overview.png"
 audience: "admin"
+search_terms: ["Hidden fields", "Hidden field", "Hide a field"]
 ---
 
 [Open Forms in QM+](https://qmplus.app/module/admin/forms-hub/forms).

@@ -6,7 +6,7 @@ weight: 1
 group: 0
 tags: ["Search and AI assistance", "Search", "Compare two searches"]
 date: "2026-12-29"
-lastmod: "2026-12-29"
+lastmod: "2026-12-30"
 last_reviewed: "2026-12-29"
 preview_image: "overview.png"
 audience: "user"
@@ -19,8 +19,8 @@ audience: "user"
 ![Message search with automatic, ordinary and AI search modes](screen-semantic.png "Select the search type above the query to compare the same wording in two modes.")
 
 1. Use the [header search](../../daily-work/search/) for a quick lookup. In **Search**, choose messages or [documents](https://qmplus.app/module/ai/document/search) and check department and date filters.
-2. For a known title, choose **Ordinary search** and enter a distinctive phrase such as emergency exit. For a concept, choose **AI search** and describe it, for example a door that cannot be opened during evacuation.
-3. With **Automatic**, check the search type used after the results appear. Override it to compare the same query. Ordinary search remains useful for specific names and reference numbers.
+2. In **Ordinary search**, enter *door stuck during evacuation*. Keep the filters and query unchanged. Run the same search with **AI search**.
+3. Compare the results. A report titled *Blocked emergency exit* may describe the same problem using other words. AI search can recognise the connection. Ordinary search is useful when you know a name or reference number. With **Automatic**, check which search type QM+ used.
 
 ## Check the result {#check}
 

@@ -11,9 +11,12 @@ audience: "admin"
 tutorial: true
 weight: 1
 group: 0
+search_terms: ["How to create a user type", "Create user type"]
 ---
 
 Sam and two colleagues will handle deviations in one department. They need to start on **Home**, find messages and follow them up. Create *Deviation team* once, try it with Sam, then give the same settings to the other two people.
+
+[What is a user type?](../../../explanation/user-types/) If the team type already exists, [assign it in a department](../../users/access/#assign).
 
 ## Check who needs the same access {#find}
 

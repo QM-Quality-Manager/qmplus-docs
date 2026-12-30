@@ -11,6 +11,7 @@ audience: "admin"
 tutorial: true
 weight: 5
 group: 1
+search_terms: ["Restrict new deviations", "Restricted deviations"]
 ---
 
 Sam and Alex normally handle the same department’s deviations. A new form, *Report a deviation*, is for a smaller team. Sam belongs to that team. Alex should still handle ordinary deviations but should be unable to open the new team’s cases.
@@ -48,12 +49,6 @@ Open [Forms](https://qmplus.app/module/admin/forms-hub/forms) and select *Report
 
 **What if the switch is off?** By default, new reports inherit the form’s access roles. Turning the switch on replaces that default with the lower list. If the switch is on and the list is empty, the form supplies no default role for the new report. Changing this setting does not rewrite the roles on earlier reports. Check an older case separately, since current form permissions can also affect who can open it.
 
-## Let other staff report if needed {#staff}
-
-If a teacher should report a deviation for Sam to handle, keep the teacher’s usual access in **Form access roles**. Leave *Restricted deviations* out of that section. Keep the switch on and the role selected in **Entry Permissions**. Save the form. Try it with a reporter outside the team and check separately what that person can see of their own report.
-
-![Form with no extra role in the upper section and Restricted deviations selected for new entries](entry-only.png "Here the form has no additional role requirement. Ordinary form and department permissions still apply. The team role appears only below the switch.")
-
 ## Give the role to the team {#type}
 
 1. Open [User Types](https://qmplus.app/module/admin/user-management/usertypes) and select *Deviation team*. Check that everyone using this type should have the role. If only a subset should have it, [create a separate user type](../../user-types/create/).
@@ -81,9 +76,19 @@ Use two ordinary handlers who can both open *Test B*. Keep their department, sys
 
 If either person cannot open *Test B*, fix the [archive filters and department](../../case-handling/archive/) first. An empty search alone cannot prove that a case is protected.
 
+## Let other staff report if needed {#staff}
+
+If a teacher should report a deviation for Sam to handle, keep the teacher’s usual access in **Form access roles**. Leave *Restricted deviations* out of that section. Keep the switch on and the role selected in **Entry Permissions**. Save the form. Try it with a reporter outside the team and check separately what that person can see of their own report.
+
+![Form with no extra role in the upper section and Restricted deviations selected for new entries](entry-only.png "Here the form has no additional role requirement. Ordinary form and department permissions still apply. The team role appears only below the switch.")
+
+[Give the role to the team](#type) and [run the two-handler check](#verify) with a new report from the teacher.
+
 ## When access differs from the table {#troubleshoot}
 
 - **Sam cannot open the case.** Check the active type, department, form access roles, [case filters](../../user-types/filters/#cases) and every role on the case. Ordinary handlers need all the roles required by the case.
 - **The result changes after routing.** [Check which rule matched](../../rules-workspace/simulate/), inspect its roles and repeat the test with a fresh report.
 - **Alex sees a message or attachment.** Check whether Alex submitted the report, someone submitted it on Alex’s behalf, or Alex follows the case. Internal sharing can also give access within the relevant departments. Review [See all messages · 57](../../../references/permissions/#role-57) and [See other users cases · 88](../../../references/permissions/#role-88). The archive, original message and full case have separate access checks. Test the case link as well. A QM+ superadministrator can bypass the case role check.
 - **Someone leaves the team.** Check [all sources of the role](../associations/#users) on their profile, including direct assignments. Removing it from the shared user type affects the whole team. [Deactivating the role](../custom/#status) leaves existing content restrictions in place.
+
+[Why can a teacher report a deviation while a smaller team handles it?](../../../explanation/form-and-case-access/) [Compare the switch settings](../../../references/custom_permissions/#overview).

@@ -36,3 +36,5 @@ Gå tilbake til listen. Kontroller antallet som er fullført og se under **Bekre
 Åpne **Signaturhistorikk** på dashbordet. Finn dokumentet og sammenlign registrert dato og versjon. Utvid tidligere signaturer der de finnes. Ved et nytt krav for samme tittel kan du sammenligne [revisjon og leserunde](../revisions/#reuse).
 
 ![Signaturhistorikk med dato og versjon for de to prosedyrene](history.png "Ha tittel, versjon og bekreftelsesdato klare hvis du trenger hjelp med en påminnelse.")
+
+[Hvorfor må jeg bekrefte et dokument på nytt?](../../../explanation/reading-revisions/)

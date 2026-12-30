@@ -1,0 +1,36 @@
+{{ $no := eq .Lang "no" }}
+{{ $guides := .Site.GetPage "docs/userguide" }}
+{{ $books := where $guides.Sections "Type" "handbook" }}
+{{ $chapters := where $guides.RegularPagesRecursive "Type" "handbook" }}
+{{ $examples := partialCached "ui/lessons.html" . .Lang }}
+<nav class="areas" aria-labelledby="browse">
+  <div class="section-title">
+    <h2 id="browse">{{ if $no }}Bla etter område{{ else }}Browse by area{{ end }}</h2>
+    {{ with .Site.GetPage "docs" }}<a href="{{ .RelPermalink }}">{{ if $no }}Oversikt{{ else }}Overview{{ end }} {{ partial "ui/icon.html" "arrow" }}</a>{{ end }}
+  </div>
+  {{ $docs := .Site.GetPage "docs" }}
+  {{ range $docs.Sections.ByWeight | append (.Site.GetPage "blog") }}
+    {{ $key := path.Base .File.Dir }}
+    {{ $count := len .RegularPagesRecursive }}
+    {{ if eq $key "tutorials" }}{{ $count = len $examples }}{{ end }}
+    {{ if eq $key "tasks" }}{{ $count = 0 }}{{ end }}
+    {{ range index site.Data.directories $key }}
+      {{ range .links }}{{ with $.Site.GetPage (printf "docs/%s" .path) }}{{ $count = add $count 1 }}{{ end }}{{ end }}
+    {{ end }}
+    <a class="area-row" href="{{ .RelPermalink }}">
+      {{ partial "ui/icon.html" (index site.Data.areas $key | default "book") }}{{ .LinkTitle }}
+      <small>
+        {{ if eq . $guides }}
+          <span>{{ len $books }} {{ if $no }}håndbøker{{ else }}handbooks{{ end }}</span> <span>{{ len $chapters }} {{ if $no }}kapitler{{ else }}chapters{{ end }}</span>
+        {{ else if eq $key "tasks" }}
+          {{ $count }} {{ if $no }}oppgaver{{ else }}tasks{{ end }}
+        {{ else if eq $key "tutorials" }}
+          {{ $count }} {{ if $no }}øvelser{{ else }}lessons{{ end }}
+        {{ else }}
+          {{ $count }} {{ if $no }}{{ cond (eq $count 1) "side" "sider" }}{{ else }}{{ cond (eq $count 1) "page" "pages" }}{{ end }}
+        {{ end }}
+      </small>
+      {{ partial "ui/icon.html" "chevron" }}
+    </a>
+  {{ end }}
+</nav>

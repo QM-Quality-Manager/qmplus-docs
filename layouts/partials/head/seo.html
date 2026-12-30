@@ -11,11 +11,11 @@
 {{ end -}}
 
 {{ if or .Params.permission_reference (eq .Type "handbook") -}}
-  <title>{{ .Title }}{{ if .IsPage }} · {{ .CurrentSection.Title }}{{ end }} · QM+</title>
+  <title>{{ .Title }}{{ if .IsPage }} · {{ .CurrentSection.Title }}{{ end }} · QMPlus</title>
 {{ else if .IsHome -}}
   <title>{{ .Title }}</title>
 {{ else -}}
-  <title>{{ partial "ui/title.html" . }} · QM+ Docs</title>
+  <title>{{ partial "ui/title.html" . }} · QMPlus {{ if eq .Lang "no" }}Dokumentasjon{{ else }}Documentation{{ end }}</title>
 {{ end -}}
 
 {{ with .Description -}}
@@ -43,6 +43,11 @@
 {{ if or .Params.permission_reference (eq .Type "handbook") -}}
   {{ partial "head/handbook.html" . }}
 {{ else -}}
+  {{ with .Params.tags }}<meta name="keywords" content="{{ delimit . ", " }}">{{ end }}
+  {{ if and .IsPage (not .Date.IsZero) }}
+    <meta name="dcterms.created" content="{{ .Date.Format "2006-01-02" }}">
+    <meta name="dcterms.modified" content="{{ .Lastmod.Format "2006-01-02" }}">
+  {{ end }}
   {{ partial "head/opengraph.html" . }}
   {{ partial "head/twitter_cards.html" . }}
 {{ end -}}

@@ -1,9 +1,10 @@
 ---
 title: "Setting up Azure OAuth Application"
-description: "In this section we will provide a guide and references on how to set up an Azure OAuth application for Q."
-lead: "In this section we will provide a guide and references on how to set up an Azure OAuth application for Q."
+description: "Register an app in Microsoft Entra ID and match the directory, client and sign-in settings in QMPlus."
+lead: "Register an app in Microsoft Entra ID and match the directory, client and sign-in settings in QMPlus."
 date: 2020-10-06T08:48:57+00:00
-lastmod: 2020-10-06T08:48:57+00:00
+lastmod: 2026-12-30
+tags: ["Microsoft Entra ID", "OAuth", "Integrations"]
 draft: false
 images: []
 menu:
@@ -12,25 +13,28 @@ menu:
 weight: 100
 toc: true
 ---
+
+> [Check single sign-on settings](../../userguide/connections/sso/) for the current QMPlus interface. For calendars, meetings or documents, see [Microsoft 365 integrations](../../userguide/connections/ms/).
+
 ## Azure Setup
 
-Before we begin, you will need to have an Azure account. If you do not have one, you can create one for free at the Azure website.
+Use an account that can register an application in the intended directory. The screenshots use the earlier name Azure Active Directory.
 
 ### Sign into the Azure portal
 
-Navigate to the Azure portal at https://portal.azure.com and sign in with your Azure account credentials.
+Navigate to the Azure portal at [portal.azure.com](https://portal.azure.com/) and sign in with your Azure account credentials.
 
-### Navigate to Azure Active Directory
+### Open Microsoft Entra ID {#navigate-to-azure-active-directory}
 
 {{< zoomableImage src="/images/oauth_azure/oauth_azure_1.png" caption="Selecting the App Registrations" width="1600" height="600px" zoom="3">}}
 
-Once you've signed in, look for the Azure Active Directory service in the left-hand menu. Click on it to open the Azure Active Directory dashboard.
+Open **Microsoft Entra ID** (previously Azure Active Directory). See [Microsoft’s app registration guide](https://learn.microsoft.com/en-us/entra/identity-platform/quickstart-register-app).
 
 ### Register a new application
 
 {{< zoomableImage src="/images/oauth_azure/oauth_azure_2.png" caption="Creating a new Registration Application" width="1600" height="600px" zoom="3">}}
 
-In the Azure Active Directory dashboard, look for the "App registrations" link in the Manage section and click on it. Then, click on the "New registration" button at the top of the page.
+In Microsoft Entra ID, look for the "App registrations" link in the Manage section and click on it. Then, click on the "New registration" button at the top of the page.
 
 {{< zoomableImage src="/images/oauth_azure/oauth_azure_3.png" caption="Filling in new Registration Form" width="1600" height="600px" zoom="3">}}
 
@@ -38,7 +42,7 @@ In the Azure Active Directory dashboard, look for the "App registrations" link i
 - For the "Supported account types" option, choose who can use the application. This can be accounts in this organizational directory only (single tenant), accounts in any organizational directory (multi-tenant), or accounts in any organizational directory and personal Microsoft accounts (multi-tenant).
 - For the "Redirect URI" option, enter the URL where users will be redirected after they have authenticated with Microsoft. Use the following url.
 
-```
+```text
 https://qmplus.app/api/authentication/oauth/reply
 ```
 
@@ -125,11 +129,7 @@ The following fields can be configured for an OAuth integration.
 | `Scopes`|| Oauth Scopes used when authorizing the Oauth flow. |
 | `Principal Resolver` | MICROSOFT_GRAPH | What resolver to use to retrieve the user information from after an authentication flow. |
 | `Claim Field` || Optional field. Set the name of the claim field you wish to use to identify the user when matching against the users in Q. |
-| `Principle Field` || What field from the principle resolver to use to match Qm users against. Ex: userPrincipalName, https://learn.microsoft.com/en-us/graph/api/user-get?view=graph-rest-1.0&tabs=http |
+| `Principle Field` || What field from the principle resolver to use to match Qm users against. Ex: userPrincipalName, [Microsoft Graph](https://learn.microsoft.com/en-us/graph/api/user-get?view=graph-rest-1.0&tabs=http) |
 | `Application Principle Field` | USERNAME, EMAIL | What user field to use in Qm to match the Oauth user. We can use the username itself or the email address. |
 
 > For `Scopes` make sure to enter the scope `User.Read` unless you have custom scopes defined which is out of scope for this tutorial.
-
-
-
-

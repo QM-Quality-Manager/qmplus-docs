@@ -6,13 +6,15 @@ weight: 1
 group: 0
 tags: ["Marketplace and inventory", "Marketplace", "Try one form and its references"]
 date: "2026-12-29"
-lastmod: "2026-12-29"
+lastmod: "2026-12-30"
 last_reviewed: "2026-12-29"
 preview_image: "overview.png"
 audience: "user"
 ---
 
 [Open Marketplace in QM+](https://qmplus.app/module/marketplace/published-packages). The QM+ team must enable the relevant module for your organisation. [Check module access and permissions](../../permissions/assign/#modules).
+
+If you only want to inspect a package, finish after the preview in step 1. Purchase and import are separate actions. Confirming an import adds the selected resources to your organisation.
 
 ## Try one form and its references {#steps}
 

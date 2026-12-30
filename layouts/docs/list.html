@@ -4,19 +4,47 @@
   <aside class="left">{{ partial "ui/navigation.html" . }}</aside>
   <div class="directory">
     {{ partial "ui/crumbs.html" . }}
-    <h1>{{ .Title }}</h1>
-    <p class="lead">{{ .Description }}</p>
+    {{ $references := eq . (.Site.GetPage "docs/references") }}
+    {{ $tasks := or (eq . (.Site.GetPage "docs/tasks")) (eq . (.Site.GetPage "docs/tasks/documents")) }}
+    {{ $taskIndex := eq . (.Site.GetPage "docs/tasks") }}
+    {{ $tutorials := eq . (.Site.GetPage "docs/tutorials") }}
+    {{ $start := eq . (.Site.GetPage "docs/prologue") }}
+    {{ $guides := eq . (.Site.GetPage "docs/userguide") }}
+    {{ $intro := "" }}
+    {{ if $references }}{{ $intro = cond $no "hva-du-finner-her" "what-belongs-here" }}
+    {{ else if $tasks }}{{ $intro = cond $no "hva-du-kan-forvente" "what-to-expect" }}
+      {{ if ne .Parent .FirstSection }}{{ $intro = cond $no "hva-denne-delen-dekker" "what-this-task-area-covers" }}{{ end }}
+    {{ else if $start }}{{ $intro = cond $no "slik-bruker-du-dokumentasjonen" "how-to-use-the-documentation" }}
+    {{ else if $tutorials }}{{ $intro = cond $no "når-du-bør-bruke-veiledninger" "when-to-use-tutorials" }}
+    {{ else if $guides }}{{ $intro = cond $no "anbefalt-leserekkefølge" "suggested-reading" }}{{ end }}
+    <div class="directory-heading">
+      <h1>{{ .Title }}</h1>
+      <p class="lead"{{ with $intro }} id="{{ . }}"{{ end }}>{{ .Description }}</p>
+      {{ if or $guides $taskIndex }}
+        <details class="area-picker">
+          <summary>{{ partial "ui/icon.html" "list" }}{{ if $no }}Gå til område{{ else }}Jump to area{{ end }}{{ partial "ui/icon.html" "down" }}</summary>
+          <div class="area-links">
+            {{ range cond $taskIndex site.Data.directories.tasks site.Data.navigation }}<a href="#{{ .id }}">{{ partial "ui/icon.html" .icon }}{{ index . $.Lang }}</a>{{ end }}
+          </div>
+        </details>
+      {{ end }}
+    </div>
     {{ .Content }}
     {{ if eq . .FirstSection }}
       <div class="directory-grid">
-      {{ range .Sections.ByWeight }}
+      {{ range .Sections.ByWeight | append (.Site.GetPage "blog") }}
         {{ $target := . }}{{ if eq . ($.Site.GetPage "docs/prologue") }}{{ $target = .GetPage "introduction" }}{{ end }}
-        <a href="{{ $target.RelPermalink }}"><h2>{{ .Title }}{{ partial "ui/icon.html" "arrow" }}</h2><p>{{ .Description }}</p></a>
+        <a href="{{ $target.RelPermalink }}">
+          <h2>{{ partial "ui/icon.html" (index site.Data.areas (path.Base .File.Dir) | default "book") }}{{ .Title }}{{ partial "ui/icon.html" "arrow" }}</h2>
+          <p>{{ .Description }}</p>
+        </a>
       {{ end }}
       </div>
-    {{ else if eq . (.Site.GetPage "docs/userguide") }}
+    {{ else if $guides }}
       {{ $listed := slice }}
       {{ range site.Data.navigation }}
+        {{ if eq .id "everyday" }}<span class="bookmark" id="{{ cond $no "produktområder" "product-areas" }}"></span>{{ end }}
+        {{ if eq .id "admin" }}<span class="bookmark" id="{{ cond $no "administrasjon" "administration-areas" }}"></span>{{ end }}
         <h2 id="{{ .id }}">{{ partial "ui/icon.html" .icon }}{{ index . $.Lang }}</h2>
         <div class="guide-list">
         {{ range .pages }}
@@ -29,14 +57,27 @@
       {{ end }}
       {{ range .Pages.ByTitle }}{{ if not (in $listed .RelPermalink) }}{{ partial "ui/row.html" . }}{{ end }}{{ end }}
     {{ else }}
-      {{ if eq . (.Site.GetPage "docs/tutorials") }}
-        {{ with where (.Site.GetPage "docs/userguide").RegularPagesRecursive.ByTitle "Params.tutorial" true }}
-          <h2>{{ if $no }}Praktiske eksempler{{ else }}Worked examples{{ end }}</h2>
+      {{ if $start }}<h2 id="{{ cond $no "anbefalt-vei-videre" "recommended-path" }}">{{ if $no }}Start her{{ else }}Start here{{ end }}</h2>{{ end }}
+      {{ if $tutorials }}
+        <p class="directory-note" id="{{ cond $no "før-du-starter" "before-you-start" }}">{{ if $no }}Bruk eksempeldata når du øver. Sjekk at du har tilgang til de aktuelle menyene før du begynner.{{ else }}Use sample data for practice and check that you have access to the menus in the example.{{ end }}</p>
+        {{ with partialCached "ui/lessons.html" . .Lang }}
+          <h2 id="{{ cond $no "tilgjengelige-gjennomganger" "available-walkthroughs" }}">{{ if $no }}Praktiske eksempler{{ else }}Worked examples{{ end }}</h2>
           <div class="guide-list">{{ range . }}{{ partial "ui/row.html" . }}{{ end }}</div>
-          <h2>{{ if $no }}Flere oppgaver{{ else }}More tutorials{{ end }}</h2>
+          <h2 id="earlier">{{ if $no }}Tidligere eksempler{{ else }}Earlier examples{{ end }}</h2>
+          <p class="directory-note">{{ if $no }}Disse bildene viser eldre utgaver. Hver side lenker til dagens fremgangsmåte.{{ else }}These screenshots show earlier versions. Each page links to the current steps.{{ end }}</p>
         {{ end }}
       {{ end }}
-      <div class="guide-list">{{ range .Pages.ByWeight }}{{ partial "ui/row.html" . }}{{ end }}</div>
+      {{ if not $taskIndex }}
+        <div class="guide-list">{{ range .Pages.ByWeight }}{{ partial "ui/row.html" . }}{{ end }}</div>
+      {{ end }}
+      {{ if or $references $taskIndex }}{{ partial "ui/directory-links.html" . }}{{ end }}
+    {{ end }}
+    {{ if or $references $tasks }}
+      <h2 id="{{ if $references }}{{ cond $no "relaterte-veiledninger" "related-guides" }}{{ else }}{{ cond $no "relatert-dokumentasjon" "related-documentation" }}{{ end }}">{{ if $no }}Relaterte veiledninger{{ else }}Related guides{{ end }}</h2>
+      <div class="guide-list">
+        {{ $related := cond $references (slice "permissions" "user-types" "departments" "connections") (slice "document-dashboards" "document-lifecycle" "reading-lists") }}
+        {{ range $related }}{{ with $.Site.GetPage (printf "docs/userguide/%s" .) }}{{ partial "ui/row.html" . }}{{ end }}{{ end }}
+      </div>
     {{ end }}
   </div>
 </div>

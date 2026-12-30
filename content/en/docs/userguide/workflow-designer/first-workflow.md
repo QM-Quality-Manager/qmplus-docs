@@ -3,13 +3,18 @@ title: "Build your first workflow"
 linkTitle: "Your first workflow"
 description: "Create Deviation handling with three statuses and two transitions. Check that a new report can reach Closed."
 date: 2026-12-28
-lastmod: 2026-12-28
+lastmod: "2026-12-30"
 last_reviewed: "2026-12-28"
 tags: ["Workflow designer", "Getting started", "Messages", "Statuses", "Transitions"]
 preview_image: transition.png
 weight: 3
 group: 0
+search_terms: ["Create a workflow", "How to create a workflow", "Build a workflow"]
+tutorial: true
+audience: "admin"
 ---
+
+Start with a new workflow for practice. Use the example name below or add your initials if it already exists. You will check the route in the diagram. You can finish without connecting a form or registering a case.
 
 ## 1. Name the workflow and choose its type
 
@@ -50,5 +55,7 @@ Go to **Structure → Transitions → Create transition**. Create each row below
 4. Select **Save changes** at the top. Reopen the workflow and check that **Structure** shows three statuses and two transitions.
 
 **Result.** A new report has one path forward. It must reach *In review* before the handler can use *Close case*.
+
+**Try it again.** Start at *Closed* and follow the arrows backwards. Which transition is the only way in? You should find *Close case* from *In review*. See the [glossary](../glossary/) or [how rules affect who handles the report](../../../explanation/workflow-and-rules/).
 
 [Use the workflow on a form type](../use/) or [add rejection with a reason](../dialogs/). Later screenshots show the extended workflow.

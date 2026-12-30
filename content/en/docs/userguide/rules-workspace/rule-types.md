@@ -5,6 +5,7 @@ description: "Decide whether a person should handle a new message, help with a c
 date: 2026-12-28
 lastmod: "2026-12-30"
 last_reviewed: "2026-12-30"
+search_terms: ["Approver", "Approve action"]
 tags: ["Rules", "Workflow rules", "Case handlers", "Escalation"]
 preview_image: people.png
 weight: 3
@@ -36,3 +37,5 @@ When a handler rule supplies roles, they can replace the defaults on a new devia
 ## Check the form too
 
 A form can limit the handlers offered during registration. If the simulator finds the right person but the form omits them, review the form's case-handler field, including its options for early and extra handlers. Check the department and the person's access as well.
+
+[How do workflows and rules work together?](../../../explanation/workflow-and-rules/)

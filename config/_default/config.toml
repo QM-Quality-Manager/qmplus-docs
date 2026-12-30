@@ -1,5 +1,5 @@
 baseurl = "https://docs.qmplus.app/"
-title = "QM+ Docs"
+title = "QMPlus Documentation"
 canonifyURLs = false
 disableAliases = true
 disableHugoGeneratorInject = true

@@ -6,11 +6,11 @@ date: "2026-12-30"
 lastmod: "2026-12-30"
 last_reviewed: "2026-12-30"
 tags: ["Leselister", "Påminnelser", "CSV", "Dokumentasjon"]
-search_terms: ["Sending av påminnelser", "E-postoppfølging", "Eksporter lesebekreftelser"]
 preview_image: "reminders.png"
 audience: "admin"
 weight: 12
 group: 3
+search_terms: ["Sending av påminnelser", "E-postoppfølging", "Eksporter lesebekreftelser", "Påminnelse", "Send lesepåminnelse"]
 ---
 
 Bruk planlagt oppfølging for gjentatte påminnelser og manuell oppfølging når du vil kontrollere mottakerne først. En påminnelse registrerer ingen lesebekreftelse.

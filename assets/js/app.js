@@ -1,5 +1,6 @@
 (() => {
   const language = document.querySelector('.lang-menu');
+  const picker = document.querySelector('.area-picker');
   const viewer = document.getElementById('viewer');
   const picture = viewer.querySelector('img');
   const zoom = viewer.querySelector('.viewer-zoom');
@@ -7,6 +8,9 @@
 
   document.addEventListener('click', event => {
     if (!language.contains(event.target)) language.open = false;
+    if (picker?.open && (!picker.contains(event.target) || event.target.closest('a'))) {
+      picker.open = false;
+    }
     const trigger = event.target.closest('[data-open]');
     if (trigger) document.getElementById(trigger.dataset.open).showModal();
     const modal = event.target.closest('dialog');
@@ -18,6 +22,10 @@
     }
   });
   document.addEventListener('keydown', event => {
+    if (event.key === 'Escape' && picker?.open) {
+      picker.open = false;
+      picker.querySelector('summary').focus();
+    }
     if (event.key === 'Escape' && language.open) {
       language.open = false;
       language.querySelector('summary').focus();
@@ -131,7 +139,8 @@
       query.focus();
     });
     const showTarget = () => {
-      const target = document.getElementById(location.hash.slice(1));
+      const anchor = document.querySelector(':target');
+      const target = anchor?.closest('.permission-row, .permission-group') || anchor;
       if (!target || !catalog.contains(target)) return;
       if (target.closest('[hidden]')) clear();
       target.scrollIntoView();
@@ -139,7 +148,7 @@
     window.addEventListener('hashchange', showTarget);
     window.addEventListener('pageshow', () => { apply(); showTarget(); });
     language.addEventListener('click', () => {
-      language.querySelectorAll('a[hreflang]').forEach(link => { link.hash = location.hash; });
+      language.querySelectorAll('a[hreflang]').forEach(link => { link.hash = document.querySelector('.bookmark:target')?.parentElement.id || location.hash; });
     });
   }
 

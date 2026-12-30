@@ -8,7 +8,7 @@ cta: "Find a permission"
 first_chapter: "find"
 groups: ["Find and define roles","Assign and review roles"]
 flow: ["Find role","Check scope","Assign","Trace use"]
-search_terms: ["Manage Permissions","Roles","User permissions","Custom permissions"]
+search_terms: ["Manage Permissions","Roles","User permissions"]
 hub: "people"
 date: 2026-12-29
 lastmod: "2026-12-30"

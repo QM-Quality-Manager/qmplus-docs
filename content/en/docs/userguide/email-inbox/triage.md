@@ -6,13 +6,15 @@ weight: 3
 group: 0
 tags: ["Incoming mail and triage", "Mail triage", "Decide what should happen"]
 date: "2026-12-29"
-lastmod: "2026-12-29"
+lastmod: "2026-12-30"
 last_reviewed: "2026-12-29"
 preview_image: "overview.png"
 audience: "admin"
 ---
 
 [Open Mail triage in QM+](https://qmplus.app/module/triage/mail). The QM+ team must enable the relevant module for your organisation. [Check module access and permissions](../../permissions/assign/#modules).
+
+Start with the intended outcome. A reply about a repair may belong on an existing case. A report of a different hazard may need its own entry. Compare the original message with the proposed destination before approving.
 
 ## Decide what should happen {#steps}
 

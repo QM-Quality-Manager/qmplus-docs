@@ -6,7 +6,7 @@ date: "2026-12-30"
 lastmod: "2026-12-30"
 last_reviewed: "2026-12-30"
 tags: ["Forms", "Health and safety", "Deviations", "Near miss", "Unsafe condition", "Incident reporting", "Dependencies"]
-search_terms: ["HSE", "workplace safety", "safety incident", "near accident", "report a hazard"]
+search_terms: ["HMS", "HSE", "workplace safety", "safety incident", "near accident", "report a hazard"]
 preview_image: "hse-near-miss.png"
 audience: "admin"
 tutorial: true

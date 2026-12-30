@@ -25,6 +25,8 @@ Bestem om alle skal være ferdige samme dag eller få like lang tid. Åpne liste
 
 Datoen beregnes ut fra tildelingsdagen i den valgte tidssonen. Fristen løper til slutten av forfallsdagen. Helger teller med. Sjekk tidssonen under **Flere innstillinger**.
 
+Hvis en leser ser en annen dato, sjekker du først tidssonen på selve listen. [Virksomhetens standardtidssone](../../general-preferences/time-zone/) har også betydning for enkelte eksporter og varsler.
+
 ## Bestem hva som skjer etter en fast dato {#late}
 
 Velg **Fast dato** under **Flere innstillinger**. Sjekk **Nye mottakere etter fristen**. Velg **Gi en tilleggsfrist** og angi antall dager for dem som kommer til senere. Med sju dager gir tildeling 14. januar frist 21. januar. Velg **Steng tildeling etter denne datoen** for å stoppe nye tildelinger med denne fristen etter datoen.

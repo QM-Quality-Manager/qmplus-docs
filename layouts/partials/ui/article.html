@@ -7,7 +7,7 @@
     {{ partial "ui/crumbs.html" . }}
     <h1>{{ if $book }}{{ .Title }}{{ else }}{{ partial "ui/title.html" . }}{{ end }}</h1>
     {{ with .Params.lead | default .Description }}<p class="lead">{{ . | markdownify }}</p>{{ end }}
-    {{ if or $book .Params.permission_reference }}{{ partial "ui/dates.html" . }}{{ end }}
+    {{ if or $book .Params.permission_reference (eq .CurrentSection (.Site.GetPage "docs/explanation")) .Params.updated }}{{ partial "ui/dates.html" . }}{{ end }}
     {{ if $toc }}<details class="toc mobile-toc"><summary>{{ partial "ui/icon.html" "list" }}{{ if $no }}På denne siden{{ else }}On this page{{ end }}{{ partial "ui/icon.html" "down" }}</summary>{{ replace .TableOfContents "id=\"TableOfContents\"" "class=\"toc-links\"" | safeHTML }}</details>{{ end }}
     <div class="prose">{{ .Content }}</div>
     {{ if .Params.permission_reference }}{{ partial "ui/permissions.html" . }}{{ end }}

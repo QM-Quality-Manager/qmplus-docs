@@ -5,6 +5,7 @@ description: "Velg hvem som skal ta imot meldinger, bistå i en sak, godkjenne e
 date: 2026-12-28
 lastmod: "2026-12-30"
 last_reviewed: "2026-12-30"
+search_terms: ["Godkjenner", "Godkjenn tiltak"]
 tags: ["Regler", "Arbeidsflytregler", "Saksbehandlere", "Eskalering"]
 preview_image: people.png
 weight: 3
@@ -36,3 +37,5 @@ Egne roller på en saksbehandlerregel kan erstatte standardrollene på et nytt a
 ## Sjekk også skjemaet
 
 Skjemaet kan avgrense hvilke saksbehandlere som vises ved registrering. Finner simuleringen riktig person, men personen mangler i skjemaet? Se på innstillingene for tidlige og ekstra saksbehandlere i saksbehandlerfeltet. Sjekk også avdelingen og tilgangen til personen.
+
+[Hvordan virker arbeidsflyt og regler sammen?](../../../explanation/workflow-and-rules/)

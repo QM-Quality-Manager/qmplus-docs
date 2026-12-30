@@ -6,7 +6,7 @@ date: "2026-12-30"
 lastmod: "2026-12-30"
 last_reviewed: "2026-12-30"
 tags: ["Skjemaer", "HMS", "Helse, miljø og sikkerhet", "Avvik", "Nestenulykke", "Farlig forhold", "Avviksmelding", "Avhengigheter"]
-search_terms: ["HMS-avvik", "arbeidsmiljø", "personskade", "meld fra om fare", "uønsket hendelse"]
+search_terms: ["HMS", "HMS-avvik", "arbeidsmiljø", "personskade", "meld fra om fare", "uønsket hendelse"]
 preview_image: "hse-near-miss.png"
 audience: "admin"
 tutorial: true

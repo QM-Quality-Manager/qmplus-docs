@@ -16,6 +16,30 @@ tutorial: true
 
 Det er 14. januar. To ansatte fikk [vårens liste](../build-list/) 5. januar med frist 12. januar. Alex er ferdig med begge prosedyrene. Sam sier at den andre ble åpnet. Finn ut hvem som trenger en påminnelse og hva som mangler.
 
+**Øv med videoen eller skjermbildene.** Prøv å forutsi hvem som vises før du ser forhåndsvisningen av påminnelsen. Du kan bruke eksemplene selv om du lot listen stå som utkast i første øvelse.
+
+**Vil du prøve som Kim?** Bruk en lederkonto med tilgang til skolens rapport og en publisert liste. Begynn med to lesere og to påkrevde prosedyrer hver. Alex har bekreftet begge. Sam har bekreftet den første og åpnet den andre uten å bekrefte. Fristen har gått ut. Bruk tilsvarende datoer og navn i din egen rapport.
+
+## Video om oppfølging av leselisten {#video}
+
+{{< walkthrough >}}
+
+Tre av fire lesekrav er bekreftet. Hvem skal vi sende en påminnelse til? La oss se på vårens leseliste ved Nord skole. Gå til Administrator og velg Leselister. Finn listen som heter Obligatorisk lesing, våren to tusen og tjuesju.
+
+Velg Lesestatus på samme rad. Du finner rapportfiltrene øverst til høyre. Her velger du Nord skole, uten underavdelinger. Sjekk at du har valgt riktig leseliste.
+
+Fjern eventuelle filtre for person, lesestatus og dato. Klikk på Vis resultater. Velg deretter Personer. Alex har bekreftet begge prosedyrene. Sam har bare bekreftet én.
+
+Tre av fire lesekrav er bekreftet. Det blir syttifem prosent. Bare Alex er ferdig med hele listen. Det betyr at halvparten er ferdige. Klikk på Sam for å se hva som mangler. Finn raden for Melding av ulykker og nestenulykker.
+
+Sam har åpnet dokumentet, men har ennå ikke bekreftet lesingen. Fristen var den tolvte januar. Det er to dager siden. Sjekk at du fortsatt har valgt Sam og vårens leseliste. Velg Oppfølging og utvid raden til Sam.
+
+Se over meldingen. Det skal bare være én mottaker, nemlig Sam. Ser du også Alex? Lukk forhåndsvisningen og sjekk filtrene. Vil du sende meldingen? Velg Legg oppfølgingsmelding i kø én gang. Vi velger Lukk, så det blir ikke sendt noen melding.
+
+Etter at Sam har bekreftet, går du tilbake til Personer. Fjern personfilteret og oppdater rapporten. Nå er alle fire lesekravene bekreftet. Ingen gjenstår.
+
+{{< /walkthrough >}}
+
 ## 1. Avgrens rapporten til skolens liste {#scope}
 
 1. Åpne **Administrator → [Leselister](https://qmplus.app/module/admin/reading-lists)**. Finn *Obligatorisk lesing – våren 2027* og velg **Lesestatus** på raden.
@@ -46,6 +70,10 @@ Velg **Detaljer** for å undersøke den tildelte revisjonen. Sammenlign med evak
 Behold Sam og vårens liste i filtrene. Velg **Oppfølging**. Utvid raden til Sam. Du skal se én aktuell mottaker. Hvis Alex også står der, lukker du forhåndsvisningen og sjekker filtrene og tildelingsdatoene.
 
 ![Forhåndsvisning av oppfølging bare til Sam med melding og knapp for utsending](reminders.png "Velg Lukk når du øver. Legg oppfølgingsmelding i kø bestiller utsending.")
+
+**Øvelsen er ferdig.** Når bare Sam vises, velger du **Lukk**. Ingen melding legges i kø. Fjern personfilteret og sjekk at teamet fortsatt har tre av fire bekreftelser. Gjenta gjerne fra [visningen for skolen](#scope).
+
+## Etter øvelsen {#later}
 
 For en reell påminnelse velger du **Legg oppfølgingsmelding i kø** én gang. Sjekk [Sending av påminnelser](../follow-up/#preview) før du prøver igjen. Sam kan gå tilbake til [dashbordet](../employee/#confirm) for å fullføre.
 

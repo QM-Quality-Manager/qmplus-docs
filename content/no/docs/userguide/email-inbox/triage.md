@@ -6,13 +6,15 @@ weight: 3
 group: 0
 tags: ["Innkommende e-post og sortering", "E-posttriage", "Bestem hva som skal skje"]
 date: "2026-12-29"
-lastmod: "2026-12-29"
+lastmod: "2026-12-30"
 last_reviewed: "2026-12-29"
 preview_image: "overview.png"
 audience: "admin"
 ---
 
 [Åpne E-posttriage i QM+](https://qmplus.app/module/triage/mail). QM+ må ha aktivert den aktuelle modulen for virksomheten. [Sjekk modul og tillatelser](../../permissions/assign/#modules).
+
+Ta utgangspunkt i hva e-posten gjelder. Et svar om en reparasjon kan høre til en eksisterende sak. En melding om en annen fare kan trenge en egen registrering. Sammenlign originalen med det foreslåtte målet før du godkjenner.
 
 ## Bestem hva som skal skje {#steps}
 

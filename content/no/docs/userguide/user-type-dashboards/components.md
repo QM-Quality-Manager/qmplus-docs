@@ -9,6 +9,7 @@ tags: ["Dashbord for brukertyper","Komponenter","Dashbord"]
 preview_image: "picker.png"
 weight: 3
 group: 1
+search_terms: ["Dashbordkomponenter", "Komponenter på dashbord", "Komponentoversikt"]
 ---
 
 Bruk denne oversikten for både **brukertypedashbord** og [private dashbord](../../private-dashboards/). Når du lager et [dokumentdashbord](../../document-dashboards/components/), er utvalget mindre.

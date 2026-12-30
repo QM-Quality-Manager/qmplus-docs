@@ -3,37 +3,66 @@
 {{ range slice "docs" "docs/prologue/introduction" "docs/userguide" }}
   {{ with $.Site.GetPage . }}<a href="{{ .RelPermalink }}" {{ if eq $ . }}aria-current="page"{{ end }}>{{ partial "ui/icon.html" (cond .IsPage "start" (cond (eq . .FirstSection) "panels" "book")) }}{{ .LinkTitle }}</a>{{ end }}
 {{ end }}
-{{ range site.Data.navigation }}
-  {{ $open := or (in (slice "workflows" "security" "people" "dashboards") .id) (and (eq .id "everyday") (or $.IsHome (eq $ $guide) (eq $ ($.Site.GetPage "docs")))) }}
-  {{ if and $.File (or (and $.IsPage (in .pages $.File.ContentBaseName)) (and $.IsSection (in .pages (path.Base $.File.Dir)))) }}{{ $open = true }}{{ end }}
-  <details {{ if $open }}open{{ end }}>
+{{ $slug := "" }}
+{{ if and .File ($guide.IsAncestor .) }}
+  {{ $slug = cond (eq .CurrentSection $guide) .File.ContentBaseName (path.Base .CurrentSection.File.Dir) }}
+{{ end }}
+{{/* Nest the two earlier sections only in the sidebar. Keep their directory anchors and reading order. */}}
+{{ $earlierIDs := slice "earlier-tasks" "older" }}
+{{ $earlier := where site.Data.navigation "id" "in" $earlierIDs }}
+{{ $sections := where site.Data.navigation "id" "not in" $earlierIDs }}
+{{ $labels := dict "earlier-tasks" (cond $no "Oppgaveveiledninger" "Task guides") "older" (cond $no "Brukerveiledninger" "User guides") }}
+{{ $parent := dict "id" "earlier" "icon" "history" "en" "Earlier guides" "no" "Tidligere veiledninger" "children" $earlier }}
+{{ range $sections | append $parent }}
+  {{ $nested := isset . "children" }}
+  {{ $groups := .children | default (slice .) }}
+  {{ $open := and (eq $ $guide) (eq .id "workflows") }}
+  {{ range $groups }}{{ if in .pages $slug }}{{ $open = true }}{{ end }}{{ end }}
+  <details{{ if $open }} open{{ end }}>
     <summary>{{ partial "ui/icon.html" .icon }}{{ index . $.Lang }}{{ partial "ui/icon.html" "chevron" }}</summary>
     <div>
-    {{ range .pages }}
-      {{ with $guide.GetPage . }}
-        <a href="{{ .RelPermalink }}" {{ if or (eq . $) (.IsAncestor $) }}aria-current="true"{{ end }}>{{ partial "ui/title.html" . }} {{ partial "ui/guide-badge.html" . }}</a>
+      {{ range $groups }}
+        {{ if $nested }}
+          <details{{ if in .pages $slug }} open{{ end }}>
+            <summary>{{ index $labels .id }}{{ partial "ui/icon.html" "chevron" }}</summary>
+            <div>
+        {{ end }}
+        {{ range .pages }}
+          {{ with $guide.GetPage . }}
+            <a href="{{ .RelPermalink }}" {{ if or (eq . $) (.IsAncestor $) }}aria-current="true"{{ end }}>{{ partial "ui/title.html" . }} {{ partial "ui/guide-badge.html" . }}</a>
+          {{ end }}
+        {{ end }}
+        {{ if $nested }}</div></details>{{ end }}
       {{ end }}
-    {{ end }}
     </div>
   </details>
 {{ end }}
-{{ range slice "docs/tutorials" "docs/references" "docs/tasks" }}
+{{ range slice "docs/tutorials" "docs/tasks" "docs/references" "docs/explanation" }}
   {{ $key := . }}
   {{ with $.Site.GetPage . }}
     {{ $active := or (eq . $) (.IsAncestor $) }}
-    <a href="{{ .RelPermalink }}" {{ if eq . $ }}aria-current="page"{{ end }}>{{ partial "ui/icon.html" (cond (eq $key "docs/tutorials") "tutorials" (cond (eq $key "docs/tasks") "forms" "reference")) }}{{ .LinkTitle }}</a>
+    <a href="{{ .RelPermalink }}" {{ if eq . $ }}aria-current="page"{{ end }}>{{ partial "ui/icon.html" (index site.Data.areas (path.Base $key)) }}{{ .LinkTitle }}</a>
     {{ if $active }}
       <div class="section-links">
         {{ if eq $key "docs/tutorials" }}
-          {{ range where $guide.RegularPagesRecursive.ByTitle "Params.tutorial" true }}
+          {{ range partialCached "ui/lessons.html" . .Lang }}
             <a href="{{ .RelPermalink }}">{{ .LinkTitle }} {{ partial "ui/guide-badge.html" . }}</a>
           {{ end }}
         {{ end }}
-        {{ range .RegularPagesRecursive.ByWeight }}
-          <a href="{{ .RelPermalink }}" {{ if eq . $ }}aria-current="page"{{ end }}>{{ partial "ui/title.html" . }} {{ partial "ui/guide-badge.html" . }}</a>
+        {{ range index site.Data.directories (path.Base $key) }}
+          <a href="{{ ($.Site.GetPage $key).RelPermalink }}#{{ .id }}">{{ partial "ui/icon.html" .icon }}{{ index . $.Lang }}</a>
+        {{ end }}
+        {{ if eq $key "docs/tutorials" }}
+          <a href="{{ .RelPermalink }}#earlier">{{ if $no }}Tidligere eksempler{{ else }}Earlier examples{{ end }}</a>
+        {{ end }}
+        {{ if or (ne $key "docs/tutorials") (ne . $) }}
+          {{ range .RegularPagesRecursive.ByWeight }}
+            <a href="{{ .RelPermalink }}" {{ if eq . $ }}aria-current="page"{{ end }}>{{ partial "ui/title.html" . }} {{ partial "ui/guide-badge.html" . }}</a>
+          {{ end }}
         {{ end }}
       </div>
     {{ end }}
   {{ end }}
 {{ end }}
+  {{ with .Site.GetPage "blog" }}<a href="{{ .RelPermalink }}">{{ partial "ui/icon.html" "history" }}{{ .Title }}</a>{{ end }}
 </nav>

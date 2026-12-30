@@ -25,6 +25,8 @@ Decide whether everyone should finish on the same day or have the same amount of
 
 The date is calculated from the day of assignment in the configured time zone. The deadline runs to the end of the due day. Weekends count. Check the time zone under **More settings**.
 
+If a reader sees a different date, check the list’s own time zone first. The [organisation default](../../general-preferences/time-zone/) also matters for some exports and notifications.
+
 ## Decide what happens after a fixed date {#late}
 
 In **More settings**, choose **Fixed date** and check **New recipients after the deadline**. Choose **Allow a grace period** and enter a number of days for late arrivals. With seven days, a new assignment on 14 January is due on 21 January. Choose **Close enrollment after this date** to stop new assignments under that deadline after the date.

@@ -3,12 +3,13 @@ title: "Connect a message to an action"
 linkTitle: "Linked workflows"
 description: "Create a separate repair action and decide whether the report closes automatically or after a final check."
 date: 2026-12-28
-lastmod: 2026-12-28
+lastmod: "2026-12-30"
 last_reviewed: "2026-12-28"
 tags: ["Workflow designer", "Actions", "Messages", "Linked workflows"]
 preview_image: linked.png
 weight: 12
 group: 2
+search_terms: ["Link two workflows", "Linked workflow"]
 ---
 
 ## Find an action workflow

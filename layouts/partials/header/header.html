@@ -5,7 +5,7 @@
     <button class="icon-button mobile" data-open="navigation" aria-label="{{ if $no }}Åpne meny{{ else }}Open menu{{ end }}">{{ partial "ui/icon.html" "menu" }}</button>
     {{ partial "ui/brand.html" . }}
     <nav class="tabs" aria-label="{{ if $no }}Hovedmeny{{ else }}Main navigation{{ end }}">
-      {{ range slice "docs" "docs/userguide" "docs/tutorials" "docs/references" }}
+      {{ range slice "docs/userguide" "docs/tutorials" "docs/tasks" "docs/references" "docs/explanation" }}
         {{ with $.Site.GetPage . }}
           {{ $current := or (eq . $) (and (ne . .FirstSection) (.IsAncestor $)) }}
           <a href="{{ .RelPermalink }}" {{ if $current }}aria-current="true"{{ end }}>{{ .LinkTitle }}</a>
@@ -13,9 +13,9 @@
       {{ end }}
     </nav>
     <div class="actions">
-      {{ if not .IsHome }}<button data-open="finder" class="search-trigger" aria-label="{{ $search }}">{{ partial "ui/icon.html" "search" }}<span>{{ if $no }}Søk …{{ else }}Search docs…{{ end }}</span><kbd>⌘ K</kbd></button>{{ end }}
+      <button data-open="finder" class="search-trigger" aria-label="{{ $search }}">{{ partial "ui/icon.html" "search" }}<span>{{ if $no }}Søk i dokumentasjonen{{ else }}Search documentation{{ end }}</span><kbd>/</kbd></button>
       <details class="lang-menu">
-        <summary aria-label="{{ if $no }}Språk{{ else }}Language{{ end }}">{{ partial "ui/icon.html" "globe" }}<span>{{ .Language.LanguageName }}</span>{{ partial "ui/icon.html" "down" }}</summary>
+        <summary aria-label="{{ if $no }}Språk{{ else }}Language{{ end }}">{{ partial "ui/icon.html" "globe" }}<span>{{ .Site.Params.languageISO }}</span>{{ partial "ui/icon.html" "down" }}</summary>
         <div>
         {{ range .Site.Sites }}
           {{ $site := . }}{{ $target := .Home }}{{ $fallback := true }}
@@ -26,20 +26,20 @@
         </div>
       </details>
       <button class="icon-button" id="mode" aria-label="{{ if $no }}Bytt fargetema{{ else }}Toggle theme{{ end }}">{{ partial "ui/icon.html" "moon" }}{{ partial "ui/icon.html" "sun" }}</button>
-      <a class="app-link" href="https://qmplus.app/">{{ if $no }}Åpne QM+{{ else }}Open QM+{{ end }} {{ partial "ui/icon.html" "external" }}</a>
+      <a class="app-link" href="https://qmplus.app/">{{ if $no }}Logg inn{{ else }}Log in{{ end }} {{ partial "ui/icon.html" "external" }}</a>
     </div>
   </div>
 </header>
 <dialog id="navigation" aria-label="{{ if $no }}Meny{{ else }}Navigation{{ end }}">
   <div class="drawer-header">{{ partial "ui/brand.html" . }}<button class="icon-button" data-close aria-label="{{ if $no }}Lukk meny{{ else }}Close menu{{ end }}">{{ partial "ui/icon.html" "close" }}</button></div>
+  <a class="app-link" href="https://qmplus.app/">{{ if $no }}Logg inn på QMPlus{{ else }}Log in to QMPlus{{ end }} {{ partial "ui/icon.html" "external" }}</a>
   {{ if and (eq .Type "handbook") .IsPage }}{{ partial "ui/chapters.html" . }}{{ end }}
   {{ partial "ui/navigation.html" . }}
-  <a class="app-link" href="https://qmplus.app/">{{ if $no }}Åpne QM+{{ else }}Open QM+{{ end }} {{ partial "ui/icon.html" "external" }}</a>
 </dialog>
 <dialog id="finder" aria-label="{{ $search }}">
   <div class="finder-input">
     {{ partial "ui/icon.html" "search" }}
-    <input autofocus id="search" type="search" autocomplete="off" placeholder="{{ $search }}…" aria-label="{{ $search }}" aria-controls="suggestions">
+    <input autofocus id="docs-search" type="search" autocomplete="off" placeholder="{{ $search }}…" aria-label="{{ $search }}" aria-controls="suggestions">
     <button data-close aria-label="{{ if $no }}Lukk{{ else }}Close{{ end }}"><kbd>Esc</kbd></button>
   </div>
   <div id="suggestions" aria-live="polite"></div>

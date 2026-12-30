@@ -1,14 +1,20 @@
 /* global FlexSearch */
 (() => {
   const modal = document.getElementById('finder');
-  const input = document.getElementById('search');
+  const input = document.getElementById('docs-search');
   const results = document.getElementById('suggestions');
   const no = document.documentElement.lang.toLowerCase().startsWith('nb');
+  // The earlier guides share a section with the current handbooks.
+  {{- $older := slice -}}
+  {{- range where site.Data.navigation "id" "in" (slice "earlier-tasks" "older") -}}
+    {{- $older = $older | append .pages -}}
+  {{- end }}
   const data = [
-    {{- range where .Site.Pages "Section" "docs" }}
-    { title: {{ partial "ui/title.html" . | jsonify }}, href: {{ .RelPermalink | jsonify }},
+    {{- range where .Site.Pages "Section" "in" (slice "docs" "blog") }}
+    { title: {{ if and .IsPage (eq .Type "handbook") }}{{ .Title | jsonify }}{{ else }}{{ partial "ui/title.html" . | jsonify }}{{ end }}, href: {{ .RelPermalink | jsonify }},
+      {{ if or .Params.earlier (and .IsPage (eq .CurrentSection (.Site.GetPage "docs/userguide")) (in $older .File.ContentBaseName)) }}earlier: true,{{ end }}
       section: {{ .Parent.Title | jsonify }}, description: {{ .Description | jsonify }},
-      {{ if or .Params.permission_reference .Params.tutorial (and .IsSection (eq .Type "handbook")) }}
+      {{ if or .Params.permission_reference .Params.tutorial .Params.search_terms (eq .Section "blog") (and .IsSection (eq .Type "handbook")) }}
       guideNames: [{{ .Title | jsonify }}{{ if .Params.tutorial }}, {{ .LinkTitle | jsonify }}{{ end }}{{ range .Params.search_terms }}, {{ . | jsonify }}{{ end }}],
       {{ end }}
       content: {{ printf "%s %s" .Title .Plain | jsonify }} },
@@ -40,18 +46,24 @@
     tokenize: 'forward',
     document: { id: 'id', index: ['title', 'description', 'content'] },
   });
+  const normalize = value => value.toLowerCase().trim().replace(/[?!.]+$/, '')
+    .replace(/[’‘]/g, "'").replace(/\s+/g, ' ').replace(/\s+%/g, '%');
+  // A direct question and its short task name should reach the same steps.
+  const taskName = key => no
+    ? key.replace(/^hvordan (?:kan|skal) (?:jeg|vi) /, '').replace(/^hvordan (opprett|lag|tildel|bekreft|velg|finn|bytt)er (?:jeg|vi) /, '$1 ')
+    : key.replace(/^how (?:to|(?:do|can|should) (?:i|we)) /, '');
   const guides = new Map();
   const roleKeys = new Map();
   data.forEach((doc, id) => {
     index.add({ id, title: doc.title, description: doc.description, content: doc.content });
     (doc.roleKeys || []).forEach(key => roleKeys.set(key.toLowerCase(), id));
     (doc.guideNames || []).forEach(name => {
-      const key = name.toLowerCase();
+      const key = normalize(name);
       if (!guides.has(key)) guides.set(key, new Set());
       guides.get(key).add(id);
     });
   });
-  const defaults = ['prologue/introduction', 'userguide/workflow-designer', 'userguide/rules-workspace', 'userguide/tokens-workspace', 'userguide/security', 'userguide/case-handling', 'userguide/document-lifecycle'];
+  const defaults = ['prologue/introduction', 'userguide/workflow-designer', 'userguide/rules-workspace', 'userguide/tokens-workspace', 'userguide/security', 'userguide/reading-lists', 'userguide/case-handling', 'userguide/document-lifecycle'];
   let selected = 0;
   const navigate = position => {
     const links = Array.from(results.querySelectorAll('a'));
@@ -65,11 +77,16 @@
     const ids = new Set();
     if (query) {
       // Keep direct matches ahead of earlier articles that share the same name.
-      const key = query.toLowerCase();
+      const key = normalize(query);
       const role = roleKeys.get(key.replace(/^id\s+(?=\d+$)/, ''));
       if (role !== undefined) ids.add(role);
       guides.get(key)?.forEach(id => ids.add(id));
-      index.search(query, { limit: 12 }).forEach(group => group.result.forEach(id => ids.add(id)));
+      const task = taskName(key);
+      if (task !== key) guides.get(task)?.forEach(id => ids.add(id));
+      index.search(key, { limit: 24 }).forEach(group => group.result.forEach(id => ids.add(id)));
+      if (task && task !== key) {
+        index.search(task, { limit: 12 }).forEach(group => group.result.forEach(id => ids.add(id)));
+      }
     } else {
       defaults.forEach(path => {
         const id = data.findIndex(doc => doc.href.endsWith('/docs/' + path + '/'));
@@ -80,7 +97,9 @@
     label.textContent = query ? (no ? 'Søkeresultater' : 'Search results') : (no ? 'Snarveier' : 'Quick links');
     results.replaceChildren(label);
     if (query && !ids.size) label.textContent = (no ? 'Ingen treff for ' : 'No results for ') + '“' + query + '”';
-    Array.from(ids).slice(0, 12).forEach(id => {
+    // Keep the search order within each edition, including direct permission IDs.
+    const ranked = Array.from(ids).sort((a, b) => Number(!!data[a].earlier) - Number(!!data[b].earlier));
+    ranked.slice(0, 12).forEach(id => {
       const item = data[id];
       const row = document.createElement('a');
       const section = document.createElement('small');
@@ -99,7 +118,10 @@
   input.addEventListener('focus', render);
   modal.addEventListener('close', () => { input.value = ''; });
   document.addEventListener('keydown', event => {
-    if ((event.metaKey || event.ctrlKey) && ['k', '/'].includes(event.key.toLowerCase())) {
+    const slash = event.key === '/' && !event.altKey && !event.ctrlKey && !event.metaKey &&
+      !event.target.isContentEditable && !event.target.closest('input,textarea,select,video,[role="textbox"]') &&
+      !document.querySelector('dialog[open]');
+    if (slash || ((event.metaKey || event.ctrlKey) && ['k', '/'].includes(event.key.toLowerCase()))) {
       event.preventDefault();
       if (!modal.open) modal.showModal();
       input.focus();
@@ -119,6 +141,6 @@
     }
   });
   if (!/Mac|iPhone|iPad/.test(navigator.platform)) {
-    document.querySelectorAll('[data-open="finder"] kbd').forEach(key => { key.textContent = 'Ctrl K'; });
+    document.querySelectorAll('[data-open="finder"] kbd[data-platform]').forEach(key => { key.textContent = 'Ctrl K'; });
   }
 })();

@@ -6,13 +6,15 @@ weight: 2
 group: 0
 tags: ["Innkommende e-post og sortering", "Innkommende e-post", "Finn én levering"]
 date: "2026-12-29"
-lastmod: "2026-12-29"
+lastmod: "2026-12-30"
 last_reviewed: "2026-12-29"
 preview_image: "overview.png"
 audience: "admin"
 ---
 
 [Åpne Innkommende e-post i QM+](https://qmplus.app/module/inbound-email). QM+ må ha aktivert den aktuelle modulen for virksomheten. [Sjekk modul og tillatelser](../../permissions/assign/#modules).
+
+Se hvordan du [kontrollerer innboksadressen og konfigurerer verifiserte svar](../../inbound_email/).
 
 ## Finn én levering {#steps}
 

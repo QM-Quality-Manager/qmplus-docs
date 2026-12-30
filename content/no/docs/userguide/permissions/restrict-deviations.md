@@ -11,6 +11,7 @@ audience: "admin"
 tutorial: true
 weight: 5
 group: 1
+search_terms: ["Skjermede avvik", "Skjerm nye avvik"]
 ---
 
 Sam og Alex behandler vanligvis de samme avvikene i avdelingen. Nå skal et mindre team bruke skjemaet *Meld avvik*. Sam er med i teamet. Alex skal fortsatt behandle vanlige avvik, men skal ikke kunne åpne sakene til det nye teamet.
@@ -48,12 +49,6 @@ I begge oppsettene skal teamet behandle avvikene. Vi viser først hvordan du gir
 
 **Hva skjer når bryteren er av?** Nye meldinger arver som standard skjematilgangsrollene. Slår du på bryteren, bruker QM+ i stedet den nederste listen. Er bryteren på og listen tom, får nye meldinger ingen standardrolle fra skjemaet. Endringen påvirker ikke hvilke roller som er lagret på tidligere meldinger. Sjekk en eldre sak separat. Dagens skjematillatelser kan også påvirke hvem som får åpne den.
 
-## La andre ansatte melde avvik ved behov {#staff}
-
-Skal en lærer kunne melde et avvik som Sam skal behandle, beholder du lærerens vanlige tilgang under **Skjematilgangsroller**. Utelat *Skjermede avvik* der. Behold bryteren på og rollen valgt under **Tillatelser for nye meldinger**. Lagre skjemaet. Prøv med en melder utenfor teamet og sjekk separat hva melderen kan se av sin egen melding.
-
-![Skjema uten ekstra rolle øverst og med Skjermede avvik valgt for nye meldinger](entry-only.png "Her har skjemaet ingen ekstra rollekrav. Vanlige skjema- og avdelingstillatelser gjelder fortsatt. Teamets rolle vises bare under bryteren.")
-
 ## Gi teamet rollen {#type}
 
 1. Åpne [Brukertyper](https://qmplus.app/module/admin/user-management/usertypes) og velg *Avviksteam*. Sjekk at alle med denne brukertypen skal ha rollen. Skal bare noen av dem ha den, kan du [opprette en egen brukertype](../../user-types/create/).
@@ -81,9 +76,19 @@ Velg to vanlige saksbehandlere som begge kan åpne *Test B*. Bruk samme avdeling
 
 Hvis én av dem ikke kan åpne *Test B*, sjekker du [arkivfiltrene og avdelingen](../../case-handling/archive/) først. Et tomt søkeresultat alene viser ikke om saken er skjermet.
 
+## La andre ansatte melde avvik ved behov {#staff}
+
+Skal en lærer kunne melde et avvik som Sam skal behandle, beholder du lærerens vanlige tilgang under **Skjematilgangsroller**. Utelat *Skjermede avvik* der. Behold bryteren på og rollen valgt under **Tillatelser for nye meldinger**. Lagre skjemaet. Prøv med en melder utenfor teamet og sjekk separat hva melderen kan se av sin egen melding.
+
+![Skjema uten ekstra rolle øverst og med Skjermede avvik valgt for nye meldinger](entry-only.png "Her har skjemaet ingen ekstra rollekrav. Vanlige skjema- og avdelingstillatelser gjelder fortsatt. Teamets rolle vises bare under bryteren.")
+
+[Gi teamet rollen](#type) og [kjør testen med to saksbehandlere](#verify) på en ny melding fra læreren.
+
 ## Hvis tilgangen avviker fra tabellen {#troubleshoot}
 
 - **Sam får ikke åpnet saken.** Sjekk aktiv brukertype, avdeling, skjematilgangsroller, [saksfiltre](../../user-types/filters/#cases) og alle rollene på saken. Vanlige saksbehandlere må ha alle rollene saken krever.
 - **Resultatet endrer seg etter fordeling.** [Finn regelen som ga treff](../../rules-workspace/simulate/), sjekk rollene og prøv på nytt med en ny melding.
 - **Alex ser en melding eller et vedlegg.** Sjekk om Alex meldte avviket, om noen meldte på vegne av Alex, eller om Alex følger saken. Intern deling kan også gi tilgang i de aktuelle avdelingene. Sjekk [Se alle meldinger · 57](../../../references/permissions/#role-57) og [Se andre brukeres saker · 88](../../../references/permissions/#role-88). Arkivet, den opprinnelige meldingen og hele saken har egne tilgangskontroller. Prøv også lenken til saken. En superadministrator i QM+ kan åpne saken uten å ha alle rollene.
 - **En person slutter i teamet.** Sjekk [alle kilder til rollen](../associations/#users) på profilen, også direkte tildelinger. Fjerner du rollen fra den felles brukertypen, påvirker det hele teamet. [Deaktivering av rollen](../custom/#status) lar begrensningene på eksisterende innhold stå.
+
+[Hvorfor kan en lærer melde et avvik som et mindre team behandler?](../../../explanation/form-and-case-access/) [Sammenlign valgene for nye meldinger](../../../references/custom_permissions/#oversikt).

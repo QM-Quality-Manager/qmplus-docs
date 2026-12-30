@@ -7,8 +7,8 @@ first_chapter: "integrations"
 flow: ["Tilgang", "Konfigurer", "Test", "Følg opp"]
 groups: ["Velg tilkobling", "Identitet og kontoer", "Dokumenter og tjenester"]
 cta: "Les kortet for integrasjonen"
-search_terms: ["Integrasjoner", "MCP-server", "Feillogger", "OAuth / SSO", "Katalogsynkronisering", "SCIM / provisjonering", "Systemprovisjonering", "Microsoft 365", "NOARK5", "MCP", "OAuth", "SSO", "SCIM", "LDAP", "SharePoint", "Microsoft Graph", "Teams", "Entra ID", "NOARK"]
-tags: ["Integrasjoner og synkronisering", "Integrasjoner", "MCP-server", "Feillogger"]
+search_terms: ["Integrasjoner", "Feillogger", "OAuth / SSO", "Katalogsynkronisering", "SCIM / provisjonering", "Systemprovisjonering", "Microsoft 365", "NOARK5", "OAuth", "SSO", "SCIM", "LDAP", "SharePoint", "Microsoft Graph", "Teams", "Entra ID", "NOARK"]
+tags: ["Integrasjoner og synkronisering", "Integrasjoner", "Feillogger"]
 type: "handbook"
 layout: "handbook"
 cascade: {"type": "handbook", "layout": "handbook"}
@@ -16,7 +16,7 @@ weight: 631
 hub: "connections"
 icon: "settings"
 date: "2026-12-29"
-lastmod: "2026-12-29"
+lastmod: "2026-12-30"
 last_reviewed: "2026-12-29"
 preview_image: "overview.png"
 audience: "admin"

@@ -1,8 +1,8 @@
-{{ range .AllTranslations }}<link rel="alternate" hreflang="{{ .Lang }}" href="{{ .Permalink }}">{{ end }}
+{{ range .AllTranslations }}<link rel="alternate" hreflang="{{ .Lang }}" href="{{ .Permalink }}">{{ if eq .Lang "en" }}<link rel="alternate" hreflang="x-default" href="{{ .Permalink }}">{{ end }}{{ end }}
 <meta property="og:locale" content="{{ replace .Site.Params.languageTag "-" "_" }}">
 <meta property="og:type" content="{{ if .IsPage }}article{{ else }}website{{ end }}">
-<meta property="og:site_name" content="QM+ Docs">
+<meta property="og:site_name" content="QMPlus">
 <meta property="og:title" content="{{ partial "ui/title.html" . }}">
 <meta property="og:description" content="{{ .Description | default .Site.Home.Description }}">
 <meta property="og:url" content="{{ .Permalink }}">
-{{ with .Params.images }}<meta property="og:image" content="{{ index . 0 | absURL }}">{{ end }}
+<meta property="og:image" content="{{ partial "head/share-image.html" . }}">

@@ -32,12 +32,14 @@
   <p data-empty hidden>{{ if $no }}Ingen treff. Prøv en kortere tekst eller nullstill filtrene.{{ else }}No matches. Try a shorter search or reset the filters.{{ end }}</p>
   {{ range $data.groups }}
     <section class="permission-group" id="group-{{ .key }}" data-category="{{ .key }}">
+      {{ with index site.Data.permissionBookmarks .key }}<span class="bookmark" id="{{ index . $lang }}" aria-hidden="true"></span>{{ end }}
       <h2>{{ index .label $lang }}</h2>
       {{ if eq .key "provisioning" }}
         <p>{{ if $no }}Rollelisten på serveren sjekker SCIM. I rollevalget sjekker QM+ også at Provisjonering er aktivert både for virksomheten og i integrasjonsinnstillingene.{{ else }}The server’s role list checks SCIM. The role picker also checks that Provisioning is enabled for the tenant and in its integration settings.{{ end }}</p>
       {{ end }}
       {{ range .roles }}
         <div class="permission-row" id="role-{{ .id }}" data-id="{{ .id }}" data-features="{{ if .features }}{{ delimit .features " " }}{{ else if .anyFeature }}any{{ end }}"{{ if .restriction }} data-restricts{{ end }}{{ if .reserved }} data-reserved{{ end }}>
+          {{ with index site.Data.permissionBookmarks (printf "role-%s" .id) }}<span class="bookmark" id="{{ index . $lang }}" aria-hidden="true"></span>{{ end }}
           <div class="permission-title">
             <h3><a href="#role-{{ .id }}">{{ index .label $lang }}</a></h3>
             <a class="permission-id" href="#role-{{ .id }}" aria-label="{{ if $no }}Lenke til tillatelse{{ else }}Link to permission{{ end }} {{ .id }}">ID {{ .id }}</a>

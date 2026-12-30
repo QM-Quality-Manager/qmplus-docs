@@ -3,7 +3,7 @@ title: "Check who can open a document"
 linkTitle: "Inherited access"
 description: "Work through parent folders and documents in several locations. Trace a missing document from a dashboard or link."
 date: 2026-12-29
-lastmod: 2026-12-29
+lastmod: "2026-12-30"
 last_reviewed: "2026-12-29"
 tags: ["User groups","Document folders","Membership"]
 preview_image: "existing.png"
@@ -35,6 +35,8 @@ A subfolder with no groups of its own still follows its parents. To change an in
 An inspection checklist appears in *Inspection plans* and in an unrestricted *Staff handbook* folder. The checklist still requires access through *Safety procedures* and *Inspection plans*. Adding the second link does not open it to everyone.
 
 QM+ checks **every current and published folder placement**. If a reader can open the handbook but the checklist is missing, compare the placements of the latest saved and published versions. The same check follows the document into [document dashboards](../../document-dashboards/preview/), search results, shortcuts and direct links.
+
+Suppose Sam leaves the group. A saved link to the checklist still points to the same document. If this group was Sam’s only way to meet a folder requirement, opening the link now fails. Sam may still appear on a [hearing created earlier](../reviews/#send), because the hearing keeps its own participants.
 
 ## Check a missing document {#check}
 

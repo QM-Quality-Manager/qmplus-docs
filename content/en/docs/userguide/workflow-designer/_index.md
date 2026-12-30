@@ -6,7 +6,7 @@ cta: Build your first workflow
 flow: [New, Start review, In review, Close case, Closed]
 groups: [Getting started, Building the workflow, Configuring case handling, Using and troubleshooting]
 date: 2026-12-28
-lastmod: "2026-12-29"
+lastmod: "2026-12-30"
 last_reviewed: "2026-12-28"
 tags: ["Workflow designer", "Case handling", "Administration"]
 preview_image: graph.png
@@ -19,6 +19,7 @@ layout: handbook
 cascade:
   type: handbook
   layout: handbook
+search_terms: ["Workflow", "Workflows"]
 ---
 
 Already have a workflow? [Trace a case in the diagram](diagram/), [check a missing notification](notifications/) or [look up a problem](troubleshooting/).

@@ -3,13 +3,15 @@ title: "Finn dashbordene dine og opprett Min dag"
 linkTitle: "Opprett et privat dashbord"
 description: "Kjenn igjen merket Brukertype, legg til ditt eget dashbord og åpne det for redigering."
 date: 2026-12-29
-lastmod: "2026-12-29"
+lastmod: "2026-12-30"
 last_reviewed: "2026-12-29"
 tags: ["Private dashbord","Personlige innstillinger","Dashbord"]
 preview_image: "switch.png"
 weight: 1
 group: 0
 ---
+
+Et privat oppsett endrer din egen visning. Skal alle med samme brukertype få en felles startside, bruker du et [delt dashbord](../../user-type-dashboards/employee/).
 
 ## Hvilke dashbord er mine? {#select}
 

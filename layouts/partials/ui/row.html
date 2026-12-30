@@ -1,5 +1,5 @@
 <a class="guide-row" href="{{ .RelPermalink }}">
-  <span><strong>{{ partial "ui/title.html" . }}</strong> {{ partial "ui/guide-badge.html" . }}{{ with cond (eq .Params.tutorial true) .Description .Params.summary_short }}<small>{{ . }}</small>{{ end }}</span>
+  <span><strong>{{ if .Params.tutorial }}{{ .Title }}{{ else }}{{ partial "ui/title.html" . }}{{ end }}</strong> {{ partial "ui/guide-badge.html" . }}{{ with cond (eq .Params.tutorial true) .Description (.Params.summary_short | default .Description) }}<small>{{ . }}</small>{{ end }}</span>
   {{ if eq .Type "handbook" }}{{ if .IsSection }}<small>{{ len .RegularPages }} {{ if eq .Lang "no" }}kapitler{{ else }}chapters{{ end }}</small>{{ end }}{{ end }}
   {{ partial "ui/icon.html" "chevron" }}
 </a>

@@ -2,8 +2,9 @@
 <article class="narrow">
   {{ partial "ui/crumbs.html" . }}
   <h1>{{ .Title }}</h1>
-  <div class="dates">{{ .Date.Format "2 January 2006" }}{{ with .Params.contributors }} · {{ delimit . ", " }}{{ end }}</div>
+  {{ if not .Params.feature_log }}<div class="dates">{{ .Date.Format "2 January 2006" }}{{ with .Params.contributors }} · {{ delimit . ", " }}{{ end }}</div>{{ end }}
   <div class="prose">{{ .Content }}</div>
+  {{ if .Params.feature_log }}<iframe class="feature-log" loading="lazy" src="https://community.inkdrop.app/873af62b556d6200d9429d4daa32ccbc/OlqoE_bKF" title="{{ .Title }}"></iframe>{{ end }}
   <div class="terms">{{ range .GetTerms "tags" }}<a href="{{ .RelPermalink }}">{{ .Title }}</a>{{ end }}</div>
 </article>
 {{ end }}

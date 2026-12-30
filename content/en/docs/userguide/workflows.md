@@ -3,7 +3,7 @@ title: "Administrator/Workflows"
 description: "A user guide for working with workflows"
 lead: "A user guide for working with workflows. We cover how to create and modify workflows."
 date: 2020-10-06T08:48:57+00:00
-lastmod: 2026-12-28
+lastmod: 2026-12-30
 draft: false
 images: []
 menu:
@@ -54,8 +54,8 @@ The general page allows us to fill out the following fields.
 | `Start case status` | Set the default case start status. This is the case status that will be assigned to a new case for this workflow if no other rules override it. |
 | `Close case status` | Set the default close case status used for default close operations. |
 | `Early case process` | Specify that this workflow supports the use of `Early case process` rules set up to assign new cases to case handlers based on specified rules. |
-| `Associated hearing workflow` | `Document` only. Allows you to specify an associated hearings workflow for this document workflow that will handle any hearings initiated for a document attached to this workflow. | 
-| `Associated audit workflow` | `Document only`. Allows you to specify an associated audit workflow for this document workflow to handle all hearings. | 
+| `Associated hearing workflow` | `Document` only. Allows you to specify an associated hearings workflow for this document workflow that will handle any hearings initiated for a document attached to this workflow. |
+| `Associated audit workflow` | `Document only`. Allows you to specify an associated audit workflow for this document workflow to handle all hearings. |
 
 ### Table Tab
 
@@ -67,11 +67,9 @@ The Table Tab allows us to build and modify the workflow entities. There are thr
 | --- | --- |
 | `Case Status` | Case statuses are defined states a case can be in. For example, you might have a case status called `New` for a newly registered form entry and `Closed` for the final possible state for a case. |
 | `Transitions` | Transitions control the flow of cases between case statuses. It makes it possible to enforce a workflow by specifying the legal transitions between statuses. For example, you might make it possible to only move a case from `New` to `Under work` by adding a single transition between those statuses. |
-
-DONE
--------------------------------------------------------------------------------------------------
-
 | `Dialogs` | Dialogs are collections of fields that can be attached to a transition. For example, you might decide that you want the user to add a comment when moving a case from the case status `New` to `Under work`, and a dialog attached to this transition between those fields will prompt the dialog to pop up for the user to fill out when moving between the statuses. |
+
+<span class="bookmark" id="done"></span>
 
 ### Create Status
 
@@ -89,7 +87,7 @@ The possible `Status Groups` are detailed below.
 
 | Status Group | Description |
 | --- | --- |
-| `Open`<img width=200 height=1/> | A case is in a newly opened state (the first time it was opened). This is primarily used to signal a new case starting. |
+| `Open` | A case is in a newly opened state (the first time it was opened). This is primarily used to signal a new case starting. |
 | `Unprocessed` | A case has been created but not yet opened by any case handler. |
 | `In progress` | A case is being worked on. |
 | `In action process` | A case triggered an action process and is waiting for it to be resolved. |
@@ -133,14 +131,13 @@ The fields you can specify are as follows:
 | `Description` | An optional description for the dialog. |
 | `Fields` | The list of fields used in the dialog. |
 
-DONE
--------------------------------------------------------------------------------------------------
+<span class="bookmark" id="done-1"></span>
 
-As you can see, there is a sizable selection of field types. Let's examine each and understand their significance before constructing our custom dialog.
+The dialog can use the following fields.
 
 | Field Type | Triggers | Description |
 | --- | --- | --- |
-| `Textfield`<img width=200 height=1/> | No | A single-row free text entry field. |
+| `Textfield` | No | A single-row free text entry field. |
 | `Textarea` | No | A text area with more columns for free text entry. |
 | `Text Editor` | | A text area with basic formatting for free text entry. |
 | `Number` | No | Allows entering any numeric value. |

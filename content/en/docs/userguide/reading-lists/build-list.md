@@ -66,6 +66,6 @@ Return to the content and select **Review & publish → Check reader impact**.
 
 ![Publication impact with Alex and Sam added and two required documents each](impact.png "For a new list each person goes from zero to two required documents. Four confirmations are expected in total.")
 
-If the names or counts differ, go back and correct the draft. Once the list is ready for real recipients, select **Publish**. Find the published row, open **Reading status** and check the assignments after the next scan.
+**Practice complete.** The preview should show Alex and Sam with two required documents each. If it differs, correct the draft and open the preview again. Leave the list unpublished. You can now [follow Alex in the screenshots](../employee/) or [read Kim’s report](../leader/). The draft creates no reading queue for them.
 
-Continue with [the employee dashboard and Alex’s first reading session](../employee/).
+**For a real list**, choose **Publish** when the recipients and counts are correct. Open **Reading status** on the published row and [check the assignments after the next scan](../status/).

@@ -4,9 +4,14 @@
   "no": [Kom i gang, Bli kjent med QM+]
 - path: docs/userguide
   anchor: everyday
-  icon: panels
+  icon: calendar
   en: [Everyday tasks, "Cases, documents and activities"]
   "no": [Daglige oppgaver, "Saker, dokumenter og aktiviteter"]
+- path: docs/userguide
+  anchor: dashboards
+  icon: panels
+  en: [Dashboards, User types and documents]
+  "no": [Dashbord, Brukertyper og dokumenter]
 - path: docs/userguide
   anchor: forms
   icon: forms
@@ -24,7 +29,7 @@
   "no": [Rapporter og risiko, "Status, spørringer og risikovurderinger"]
 - path: docs/userguide
   anchor: connections
-  icon: settings
+  icon: globe
   en: ["Integrations, email & AI", "Sign-in, sync, inboxes and search"]
   "no": ["Integrasjoner, e-post og KI", "Pålogging, synkronisering, innbokser og søk"]
 - path: docs/userguide

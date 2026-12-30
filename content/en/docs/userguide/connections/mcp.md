@@ -4,15 +4,18 @@ linkTitle: "Connect an MCP client"
 description: "Choose browser sign-in or an existing API token for a client that supports the Model Context Protocol."
 weight: 2
 group: 0
+search_terms: ["MCP", "MCP server", "Connect MCP"]
 tags: ["Integrations and synchronisation", "MCP server", "Set up the client for this organisation"]
 date: "2026-12-29"
-lastmod: "2026-12-29"
+lastmod: "2026-12-30"
 last_reviewed: "2026-12-29"
 preview_image: "overview.png"
 audience: "admin"
 ---
 
 [Open MCP server in QM+](https://qmplus.app/module/admin/preferences/integrations). The QM+ team must enable the relevant module for your organisation. [Check module access and permissions](../../permissions/assign/#modules).
+
+Does your client ask you to sign in through a browser? Follow the steps below. If it asks for an API token you already have, go directly to [the client credentials](../../tokens-workspace/connect/).
 
 ## Set up the client for this organisation {#steps}
 

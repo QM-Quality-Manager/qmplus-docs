@@ -3,12 +3,13 @@ title: "Opprett en aktivitet"
 linkTitle: "Opprett en aktivitet"
 description: "Gi aktiviteten et navn, velg en felles kalender og angi når aktiviteten starter og slutter."
 date: 2026-12-29
-lastmod: "2026-12-29"
+lastmod: "2026-12-30"
 last_reviewed: "2026-12-29"
 tags: ["Aktiviteter","Aktivitetsplan","Kalendere"]
 preview_image: "create.png"
 weight: 1
 group: 0
+search_terms: ["Opprett aktivitet", "Lag en aktivitet"]
 ---
 
 ## Start i riktig avdeling {#start}

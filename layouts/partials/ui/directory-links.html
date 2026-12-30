@@ -1,0 +1,13 @@
+{{- /* Use the same destinations in the site and in the in-app edition. */ -}}
+{{- $directory := path.Base .File.Dir -}}
+{{- range index .Site.Data.directories $directory }}
+  <h2 id="{{ .id }}">{{ index . $.Lang }}</h2>
+  <ul class="task-links">
+    {{- range .links }}
+      {{- $entry := . -}}
+      {{- with $.Site.GetPage (printf "docs/%s" .path) }}
+        <li><a href="{{ .RelPermalink }}{{ with $entry.anchor }}#{{ . }}{{ end }}">{{ index $entry $.Lang | default .Title }}</a></li>
+      {{- end }}
+    {{- end }}
+  </ul>
+{{- end }}

@@ -6,10 +6,11 @@ weight: 3
 group: 0
 tags: ["My activities and progress", "Calendar subscription", "Create a subscription link"]
 date: "2026-12-29"
-lastmod: "2026-12-29"
+lastmod: "2026-12-30"
 last_reviewed: "2026-12-29"
 preview_image: "overview.png"
 audience: "user"
+search_terms: ["Subscribe to calendar", "Calendar subscription", "Subscribe to a calendar", "iCalendar"]
 ---
 
 [Open Calendar subscription in QM+](https://qmplus.app/module/calendar/activity-overview/resourceTimelineWeek).

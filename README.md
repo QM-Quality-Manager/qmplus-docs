@@ -1,10 +1,31 @@
-# IMPORTANT
+# QMPlus documentation
 
-This is published to docs.qmplus.app via the repository
+Write and review the English and Norwegian Bokmål documentation in this
+repository. Hugo Extended 0.107.0 renders the handbooks, tutorials, release
+notes and reference articles. English starts at `/` and Bokmål at `/no/`.
+The QMPlus reader uses the same public guides and section links.
 
-https://github.com/christkv/qmplus-docs-publish
+## Preview locally
 
-Until we have a team setup that can publish to pages
+Use the repository dependencies in `node_modules`. On a fresh checkout,
+`npm ci` installs the locked dependencies and the pinned Hugo Extended binary.
+The local server listens on the loopback interface.
+
+```sh
+./node_modules/.bin/hugo/hugo server --bind 127.0.0.1 --port 1387 --baseURL http://127.0.0.1:1387/ --disableFastRender --noHTTPCache
+```
+
+Open [English](http://127.0.0.1:1387/) or
+[Norsk bokmål](http://127.0.0.1:1387/no/). Press **/**, **Ctrl K** or **⌘ K**
+to search. Restart the preview if search still uses an earlier index.
+
+For a separate local build with production metadata, use an empty temporary
+directory. This leaves an existing preview and its output in place.
+
+```sh
+output="$(mktemp -d)"
+./node_modules/.bin/hugo/hugo --environment production --minify --baseURL https://docs.qmplus.app/ --destination "$output"
+```
 
 ## Export for Q Help
 
@@ -38,162 +59,92 @@ Changing only a file changes the edition digest even when the HTML is identical.
 The QMPlus control session can compare these hashes and stage only missing
 files. Building the export does not upload content or select an edition.
 
-<p align="center">
-  <a href="https://getdoks.org/">
-    <img alt="Doks" src="https://doks.netlify.app/doks.svg" width="60">
-  </a>
-</p>
+## Help readers find the right kind of help
 
-<h1 align="center">
-  Doks
-</h1>
+The [Diátaxis framework](https://diataxis.fr/) separates learning, doing,
+looking up facts and understanding a concept. Keep each article at one
+address. A handbook can link to several of these collections.
 
-<h3 align="center">
-  Modern Documentation Theme
-</h3>
+| Reader’s question | Where to start | How entries are selected |
+| --- | --- | --- |
+| Can I practise? | `/docs/tutorials/` | Handbook lessons with `tutorial: true`, in chapter order |
+| How do I finish this task? | `/docs/tasks/` | Direct links to existing procedures in `data/directories.yaml` |
+| What does this setting mean? | `/docs/references/` | Reference articles plus tables and definitions in the same data file |
+| Why does this happen? | `/docs/explanation/` | Paired concept articles, each with a concrete example and links to the next task |
 
-<p align="center">
-  Doks is a Hugo theme for building secure, fast, and SEO-ready documentation websites, which you can easily update and customize.
-</p>
+The Bokmål equivalents use the same paths under `/no/`. The Q Help export
+uses the same destinations. Earlier examples under `docs/tutorials` retain
+their URLs and links to current steps. They appear separately from lessons.
 
-<p align="center">
-  <a href="https://github.com/h-enk/doks/blob/master/LICENSE">
-    <img src="https://img.shields.io/github/license/h-enk/doks?style=flat-square" alt="GitHub">
-  </a>
-  <a href="https://github.com/h-enk/doks/releases">
-    <img src="https://img.shields.io/github/v/release/h-enk/doks?include_prereleases&style=flat-square"alt="GitHub release (latest SemVer including pre-releases)">
-  </a>
-  <a href="https://www.npmjs.com/package/@hyas/doks">
-    <img src="https://img.shields.io/npm/v/@hyas/doks?style=flat-square" alt="npm (scoped)">
-  </a>
-  <a href="https://github.com/h-enk/doks/actions?query=workflow%3A%22Hyas+CI%22">
-    <img src="https://img.shields.io/github/workflow/status/h-enk/doks/Hyas%20CI/master?style=flat-square" alt="GitHub Workflow Status (branch)">
-  </a>
-  <a href="https://app.netlify.com/sites/doks/deploys">
-    <img src="https://img.shields.io/netlify/8a1009d5-88ac-413e-96ef-3f928674a083?style=flat-square" alt="Netlify">
-  </a>
-</p>
+## Edit both editions
 
-![Doks — Modern Documentation Theme](https://raw.githubusercontent.com/h-enk/doks/master/images/doks.png)
+1. Use matching relative paths under `content/en/` and `content/no/`. A section
+   uses `_index.md`. A regular article uses its own Markdown file. Keep link
+   targets and stable heading IDs when translating or updating a page.
+2. Write a task-based title, a short menu label, a description and localized
+   tags and search terms. Preserve the original `date`. Change `lastmod` for a
+   substantive edit and `last_reviewed` after comparing a guide with the product.
+3. Put guide groups in `data/navigation.yaml`, earlier article labels in
+   `data/labels.yaml` and home topics in `data/topics.yaml`. The two languages
+   use the same order. Handbook chapters marked `tutorial: true` also appear
+   in Tutorials. The home page calculates counts from visible pages.
+4. Save screenshots in `assets/images/<guide>/<language>/`. Use the handbook
+   image hook or the existing `zoomableImage` shortcode for earlier articles.
+   Supply localized alt text or captions and check opening the original.
+5. The Reading Lists leader chapters use `layouts/shortcodes/walkthrough.html`
+   with the spoken transcript in each chapter. Each language folder in
+   `static/videos/reading-lists/` contains the MP4, a poster, WebVTT captions
+   and an SRT download. Keep editing projects and audio masters separately.
 
-## Demo
+## Shared design
 
-- [doks.netlify.app](https://doks.netlify.app/)
+The source of the Q mark is `applications/homepage/public/assets/logos/q-logo.svg`
+in the QMPlus repository. Its local copy is `static/q-logo.svg`. The icon
+variants have a light background. The two default share images are
+`static/documentation-{en,no}.png`. Handbooks retain their chapter previews.
 
-## Why Doks?
+Use `assets/css/docs.css` for both themes, `layouts/partials/ui/` for shared
+components and the header and footer partials for site navigation. Inter
+loads from `static/fonts/`. The search template is `assets/js/index.js`.
+See [AGENTS.md](AGENTS.md) for individual handbook conventions.
 
-Nine main reasons why you should use Doks:
+## Links to preserve
 
-1. __Security aware__. Get A+ scores on [Mozilla Observatory](https://observatory.mozilla.org/analyze/doks.netlify.app) out of the box. Easily change the default Security Headers to suit your needs.
+The [local migration inventory](planning/site-consolidation.html) records the
+pre-migration comparison. The following routes also work under `/no/`.
 
-2. __Fast by default__. Get 100 scores on [Google Lighthouse](https://googlechrome.github.io/lighthouse/viewer/?gist=59aafe464a68f8bc30b8e9a636d5b053) by default. Doks removes unused css, prefetches links, and lazy loads images.
+| Path | Purpose |
+| --- | --- |
+| `/docs/userguide/inbound_email/` | App Help and inbound mail setup |
+| `/docs/references/case_access/` | Ordered access checks and troubleshooting |
+| `/docs/references/integration_examples/` | Developer resources |
+| `/docs/references/azure_oauth/` | Microsoft Entra ID registration |
+| `/docs/tutorials/hidden_fields/` and `/docs/tutorials/workflow/` | Earlier worked examples |
+| `/docs/tasks/documents/documents/` | Folder and tag procedure with an earlier English recording |
+| `/blog/03_05_2023_new_features/` | Current feature log and direct link |
 
-3. __SEO-ready__. Use sensible defaults for structured data, open graph, and Twitter cards. Or easily change the SEO settings to your liking.
+The historical English announcement retains its own
+`/blog/new-features-released-03/05/2023/` URL. The two feature logs have
+explicit URLs because the blog normally derives paths from titles.
+`data/permissionBookmarks.yaml` maps old headings to current groups or
+individual roles. Keep the existing `#group-…` and `#role-…` targets.
+Section and article bookmarks are attached to the corresponding headings
+in the directory layout and Markdown. The compatibility sitemap
+`static/sitemap-index.xml` points at Hugo’s two language sitemaps.
 
-4. __Development tools__. Code with confidence. Check styles, scripts, and markdown for errors and fix automatically or manually.
+## Review a change
 
-5. __Bootstrap framework__. Build robust, flexible, and intuitive websites with Bootstrap 5. Easily customize your Doks site with the source Sass files.
+- Run `./node_modules/.bin/stylelint assets/css/docs.css` and
+  `./node_modules/.bin/markdownlint-cli2` with the edited Markdown paths.
+- Check both editions at 390, 768 and 1440 pixels in light and dark themes.
+  Try the keyboard, language menu, drawer, screenshot zoom, video playback,
+  captions and the transcript. Check the release log with its embed unavailable.
+- Check Help targets against the app's `MainHeaderQuestions/links.ts`. Check
+  internal links, fragments, canonical URLs, language alternates, social
+  images and both sitemaps in a fresh build. The current content exclusions
+  are in `config/_default/config.toml`.
 
-6. __Netlify-ready__. Deploy to Netlify with sensible defaults. Easily use Netlify Functions, Netlify Redirects, and Netlify Headers.
-
-7. __Full text search__. Search your Doks site with FlexSearch. Easily customize index settings and search options to your liking.
-
-8. __Page layouts__. Build pages with a landing page, blog, or documentation layout. Add custom sections and components to suit your needs.
-
-9. __Dark mode__. Switch to a low-light UI with the click of a button. Change colors with variables to match your branding.
-
-### Other features
-
-- __Multilingual and i18n__ support
-- __Versioning__ documentation support
-- __KaTeX__ math typesetting
-- __Mermaid__ diagrams and visualization
-- __highlight.js__ syntax highlighting
-
-## Requirements
-
-- [Git](https://git-scm.com/) — latest source release
-- [Node.js](https://nodejs.org/) — latest LTS version or newer
-
-<details>
-<summary>Why Node.js?</summary>
-
-Doks uses npm (included with Node.js) to centralize dependency management, making it [easy to update](https://getdoks.org/docs/help/how-to-update/) resources, build tooling, plugins, and build scripts.
-
-</details>
-
-## Get started
-
-Start a new Doks project in three steps:
-
-### 1. Create a new site
-
-Doks is available as a child theme and a starter theme.
-
-#### Child theme
-
-- Intended for novice to intermediate users
-- Intended for minor customizations
-- [Easily update npm packages](https://getdoks.org/docs/help/how-to-update/) — __including__ [Doks](https://www.npmjs.com/package/@hyas/doks)
-
-```bash
-git clone https://github.com/h-enk/doks-child-theme.git my-doks-site && cd my-doks-site
-```
-
-#### Starter theme
-
-- Intended for intermediate to advanced users
-- Intended for major customizations
-- [Easily update npm packages](https://getdoks.org/docs/help/how-to-update/)
-
-```bash
-git clone https://github.com/h-enk/doks.git my-doks-site && cd my-doks-site
-```
-
-<details>
-<summary>Help me choose</summary>
-
-Not sure which one is for you? Pick the child theme.
-
-</details>
-
-### 2. Install dependencies
-
-```bash
-npm install
-```
-
-### 3. Start development server
-
-```bash
-npm run start
-```
-
-## Other commands
-
-Doks comes with [commands](https://getdoks.org/docs/prologue/commands/) for common tasks.
-
-## Documentation
-
-- [Netlify](https://docs.netlify.com/)
-- [Hugo](https://gohugo.io/documentation/)
-- [Doks](https://getdoks.org/)
-
-## Communities
-
-- [Netlify Community](https://community.netlify.com/)
-- [Hugo Forums](https://discourse.gohugo.io/)
-- [Doks Discussions](https://github.com/h-enk/doks/discussions)
-
-## Sponsors
-
-Support this project by becoming a sponsor. Your logo will show up here with a link to your website.
-
-[![OC sponsor 0](https://opencollective.com/doks/tiers/sponsor/0/avatar.svg)](https://opencollective.com/doks/tiers/sponsor/0/website)
-[![OC sponsor 1](https://opencollective.com/doks/tiers/sponsor/1/avatar.svg)](https://opencollective.com/doks/tiers/sponsor/1/website)
-
-## Backers
-
-Support this project by becoming a backer. Your avatar will show up here.
-
-[![Backers](https://opencollective.com/doks/tiers/backer.svg?49741992)](https://opencollective.com/doks)
+The domain file `static/CNAME` preserves `docs.qmplus.app` in local output.
+Publishing uses the separate `qmplus-docs-publish` repository and is handled
+by a human. Generated HTML, dependencies and local build caches stay outside
+the source changes.

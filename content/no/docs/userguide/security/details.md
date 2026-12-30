@@ -3,7 +3,7 @@ title: "Finn årsaken til en mislykket pålogging"
 linkTitle: "Detaljer om feilen"
 description: "Sammenlign opplysningene fra påloggingstjenesten med feltet QM+ søkte i, og finn en referanse til brukerstøtte."
 date: 2026-12-29
-lastmod: 2026-12-29
+lastmod: "2026-12-30"
 last_reviewed: "2026-12-29"
 tags: ["Sikkerhet", "Påloggingshistorikk", "OAuth", "Feilsøking"]
 preview_image: "details.png"
@@ -12,6 +12,8 @@ group: 1
 ---
 
 Finn det mislykkede forsøket ut fra tidspunktet. Selv om brukeren kom inn senere, må du åpne det opprinnelige forsøket for å finne årsaken til feilen.
+
+[Kjenner du årsaken? Gå til neste kontroll](#velg-neste-kontroll). [Påloggingsreglene](../../organisation-settings/secsettings/) viser innstillingene for virksomheten.
 
 ## Åpne detaljene under Status
 

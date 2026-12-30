@@ -4,5 +4,5 @@
 <h1>{{ if $no }}Siden finnes ikke{{ else }}Page not found{{ end }}</h1>
 <p class="lead">{{ if $no }}Prøv å søke etter emnet eller gå tilbake til oversikten.{{ else }}Search for the topic or return to the documentation home page.{{ end }}</p>
 <button class="home-search" data-open="finder">{{ partial "ui/icon.html" "search" }}{{ if $no }}Søk i dokumentasjonen…{{ else }}Search documentation…{{ end }}</button>
-<a class="primary" href="{{ .Site.Home.RelPermalink }}">{{ partial "ui/icon.html" "back" }} QM+ Docs</a></section>
+<a class="primary" href="{{ .Site.Home.RelPermalink }}">{{ partial "ui/icon.html" "back" }} {{ if eq .Lang "no" }}Dokumentasjon{{ else }}Documentation{{ end }}</a></section>
 {{ end }}

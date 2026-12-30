@@ -15,6 +15,8 @@ tutorial: true
 
 A teacher notices a loose handrail on **10 December**. The report goes in on **11 December**. Facilities takes over the repair. When the teacher looks for messages registered on the 10th, the report appears to be missing.
 
+Already have a case number? Open the matching archive in step 1, search for the number and [verify the original report](#check). If the result is empty, check the [date field](#date) and [department](#department) before registering it again.
+
 ## Start with the record you need {#steps}
 
 1. Open [Archive → Messages](https://qmplus.app/module/case/message) for the original report. If you have the number of the repair itself, go to [Archive → Actions](https://qmplus.app/module/case/action) instead.

@@ -1,9 +1,12 @@
 ---
-title: "Custom Permissions"
-description: "In this section we look at the custom permissions and how they affect access to messages in the system."
-lead: "In this section we look at the custom permissions and how they affect access to messages in the system."
+title: "Custom permissions on forms and messages"
+description: "Which roles does a new report receive? Compare the two lists on a form and check what changes for an existing case."
+tags: ["Custom roles", "Forms", "Case access"]
+search_terms: ["Custom permissions", "Form access roles", "Entry permissions", "Custom roles for new entries"]
+lastmod: 2026-12-30
+audience: "admin"
+updated: true
 date: 2020-10-06T08:48:57+00:00
-lastmod: 2020-10-06T08:48:57+00:00
 draft: false
 images: []
 menu:
@@ -13,37 +16,31 @@ weight: 100
 toc: true
 ---
 
-## Overview
+## Default roles on a new report {#overview}
 
-Custom persmissions allows you to control access to different aspects of the systems. One example might to lock down message access to only users who have a specific role associated with them.
+Under **Overview → Permissions**, the upper list, **Form access roles**, controls who can use the form. The switch **Add roles to form entries on creation** determines which list supplies the initial roles for a new report.
 
-For example you want to create a Form that only allows users who have the `manage` custom role to access or use the form. In this case any messages created from this form will inherit the permission settings of the form meaning they will also only be accessible to users with the `manage` role.
+| Switch | Custom roles for new entries | Initial roles from the form |
+| --- | --- | --- |
+| Off | Ignored | The upper list. An empty upper list supplies no roles. |
+| On | One or more roles | Only the lower list. |
+| On | Empty | None, even if the upper list contains roles. |
 
-## Global override permissions
+A matching [case handler rule with roles](../../userguide/rules-workspace/rule-types/#roles) can replace those defaults. Changing the lists later leaves the roles stored on earlier cases intact. The current form restrictions can still affect access when someone opens a case.
 
-There are some permissions that are global and will override custom permissions. These vary depending on the element that has custom roles associated with it. Below is a list of the global permissions that will always override custom permissions for different elements.
+## Permissions that affect access {#global-override-permissions}
 
 ### Forms
 
-| Role             | Id  | Description                                    |
-| ---------------- | --- | ---------------------------------------------- |
-| MENU_ADMIN_FORMS | `5` | The user has access to the Administrator Forms |
-
-The permissions above will override any custom permissions set on a form as the user has access to all forms.
-
-If we have a form that contains a custom role called Manager `any messages` created from this form will inherit this role when registered.
-
-> This means that even if we remove this role from the form later it will not affect the existing messages that require this role as they are independent of the original role.
->
-> This is done to ensure removing the role from the form does not immediately allow access to all the messages to everyone.
+[5 · Access Administer Forms](../permissions/#role-5) opens the editor. [53](../permissions/#role-53) concerns registering a message. An administrator’s view is a poor test of what a reporter can do.
 
 ### Messages
 
-| Role                         | Id   | Description                    |
-| ---------------------------- | ---- | ------------------------------ |
-| ACCESS_SEE_ALL_MESSAGES      | `57` | See all messages               |
-| ACCESS_SEE_OTHER_USERS_CASES | `88` | User can see other users cases |
+| Permission | Scope |
+| --- | --- |
+| [57 · See all messages](../permissions/#role-57) | Broad message visibility across form roles. Other case types have their own permissions. |
+| [88 · See other users cases](../permissions/#role-88) | Access to other users’ cases where this permission is checked. |
 
-The permissions above will override any custom permissions set on a message as the user has acess to all messages.
+Neither permission guarantees that a user can open every case. QMPlus checks roles stored on the case before general permissions. See [the order of case access checks](../case_access/) and [why reporting and handling can differ](../../explanation/form-and-case-access/).
 
-> Note: `ACCESS_SEE_OTHER_USERS_CASES` is being planned to be removed in the future as it overlaps with `ACCESS_SEE_ALL_MESSAGES`.
+To check a configuration, [compare two handlers using the same new report](../../userguide/permissions/restrict-deviations/#verify).

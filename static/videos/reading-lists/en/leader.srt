@@ -1,0 +1,118 @@
+1
+00:00:00,500 --> 00:00:05,333
+Three out of four assignments are confirmed.
+So, who still needs a reminder?
+
+2
+00:00:05,700 --> 00:00:09,700
+Let’s follow the spring reading list
+at North School and find out.
+
+3
+00:00:10,600 --> 00:00:13,233
+Under Admin, open Reading lists.
+
+4
+00:00:13,733 --> 00:00:17,400
+Find Mandatory reading for Spring 2027.
+
+5
+00:00:17,767 --> 00:00:20,733
+On that same row, choose Reading status.
+
+6
+00:00:21,400 --> 00:00:23,700
+Now open Report filters.
+
+7
+00:00:24,267 --> 00:00:28,500
+Choose North School, and leave
+Include child departments unchecked.
+
+8
+00:00:28,900 --> 00:00:31,300
+Make sure the spring list is selected.
+
+9
+00:00:31,600 --> 00:00:36,433
+Clear any person, status, or date filters
+from earlier searches.
+
+10
+00:00:36,833 --> 00:00:38,533
+Choose Show results.
+
+11
+00:00:39,167 --> 00:00:40,900
+Then select People.
+
+12
+00:00:41,400 --> 00:00:46,000
+Alex has confirmed both procedures.
+Sam has confirmed one.
+
+13
+00:00:46,633 --> 00:00:52,067
+That gives us three confirmations
+across four assignments, or 75%.
+
+14
+00:00:52,533 --> 00:00:57,300
+But only Alex has finished the whole list.
+That’s one person out of two.
+
+15
+00:00:58,200 --> 00:01:01,100
+To see what’s missing, select Sam’s name.
+
+16
+00:01:01,767 --> 00:01:04,967
+Look for Reporting accidents and near misses.
+
+17
+00:01:05,400 --> 00:01:09,800
+Sam opened this procedure,
+but the confirmation date is still blank.
+
+18
+00:01:10,300 --> 00:01:14,567
+It was due on January 12th.
+It’s now two days overdue.
+
+19
+00:01:15,267 --> 00:01:19,733
+Before you follow up, check that Sam
+and the spring list are still selected.
+
+20
+00:01:20,333 --> 00:01:23,167
+Choose Follow-up, then expand Sam’s row.
+
+21
+00:01:23,800 --> 00:01:28,500
+Check the recipient and the message.
+Sam should be the only person here.
+
+22
+00:01:28,967 --> 00:01:33,267
+If you also see Alex, close the preview
+and check your filters.
+
+23
+00:01:33,733 --> 00:01:38,333
+To send a real reminder, select
+Queue follow-up email just once.
+
+24
+00:01:38,933 --> 00:01:41,500
+For this practice run, choose Close.
+
+25
+00:01:42,333 --> 00:01:47,933
+After Sam confirms, go back to People,
+clear the person filter, and refresh.
+
+26
+00:01:48,633 --> 00:01:53,333
+With the same four assignments,
+look for four confirmed and zero remaining.

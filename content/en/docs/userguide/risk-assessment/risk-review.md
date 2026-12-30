@@ -6,7 +6,7 @@ weight: 4
 group: 1
 tags: ["Risk assessment and review", "Risk", "Set the review scope"]
 date: "2026-12-29"
-lastmod: "2026-12-29"
+lastmod: "2026-12-30"
 last_reviewed: "2026-12-29"
 preview_image: "overview.png"
 audience: "user"
@@ -21,6 +21,8 @@ audience: "user"
 1. Under **Revisions → Risk**, create a revision. Enter *Stairs before repair*, choose the form, department and visibility and describe the selection.
 2. Choose a date period for all relevant submissions, or select individual assessments for a fixed sample. Save and inspect the included entries by category and dimension.
 3. Create or identify the corresponding revision after repair. Open [comparison](https://qmplus.app/module/revision/risk/compare), select both revisions and check that periods, locations and dimensions correspond.
+
+For example, the east stairs might move from *Likely* to *Unlikely* after repair while the consequence of a fall stays the same. Compare the [definitions on the scale](../models/#steps). If the second revision covers only the west stairs, it cannot show whether the east stairs improved.
 
 ## Check the result {#check}
 

@@ -6,7 +6,7 @@ cta: Lag din første arbeidsflyt
 flow: [Ny, Start behandling, Til behandling, Lukk saken, Lukket]
 groups: [Kom i gang, Bygg arbeidsflyten, Tilpass behandlingen, Bruk og feilsøking]
 date: 2026-12-28
-lastmod: "2026-12-29"
+lastmod: "2026-12-30"
 last_reviewed: "2026-12-28"
 tags: ["Arbeidsflytdesigneren", "Saksbehandling", "Administrasjon"]
 preview_image: graph.png
@@ -19,6 +19,7 @@ layout: handbook
 cascade:
   type: handbook
   layout: handbook
+search_terms: ["Arbeidsflyt", "Arbeidsflyter"]
 ---
 
 Har du allerede en arbeidsflyt? [Følg en sak i diagrammet](diagram/), [finn ut hvorfor et varsel mangler](notifications/) eller [slå opp et problem](troubleshooting/).

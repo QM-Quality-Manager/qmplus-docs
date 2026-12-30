@@ -9,6 +9,7 @@ tags: ["User type dashboards","Components","Dashboards"]
 preview_image: "picker.png"
 weight: 3
 group: 1
+search_terms: ["Dashboard components", "Component catalogue", "Dashboard widgets"]
 ---
 
 Use this catalog for both **user type** and [private dashboards](../../private-dashboards/). The [document dashboard editor](../../document-dashboards/components/) offers a smaller selection.

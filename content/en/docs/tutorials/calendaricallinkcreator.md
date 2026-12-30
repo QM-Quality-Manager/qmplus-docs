@@ -1,9 +1,9 @@
 ---
-title: "Subscribe to Calendar"
-description: "In this tutorial we will show you how to subscribe to your Activity calendar in Exchange or Apple Calendar."
-lead: "In this tutorial we will show you how to subscribe to your Activity calendar in Exchange or Apple Calendar."
+title: "Calendar subscriptions in the earlier interface"
+earlier: true
+description: "See examples of adding an activity calendar in Exchange or Apple Calendar."
 date: 2020-10-06T08:48:57+00:00
-lastmod: 2020-10-06T08:48:57+00:00
+lastmod: 2026-12-30
 draft: false
 images: []
 menu:
@@ -13,12 +13,16 @@ weight: 100
 toc: true
 ---
 
+> [Subscribe in the current Activity plan](../../userguide/activity-follow-up/feeds/#steps). The screenshots below show the earlier subscription window and examples for calendar apps.
+
 #### Select the Activity Calendar
+
 {{< zoomableImage src="/images/calendaricallinkcreator/calendaricallinkcreator_1_en.png" caption="Activity Calendar." width="1600" height="600px">}}
 
 To start the process click the little Calendar icon in the top left. This will open the create subscription link dialog.
 
 #### Create Subscription Link
+
 {{< zoomableImage src="/images/calendaricallinkcreator/calendaricallinkcreator_2_en.png" caption="Create subscription link." width="1600" height="600px">}}
 
 The dialog will allow the generation of a link that you can use to subscribe to the calendar using any compatible calendar application that support the iCalendar format. This includes Microsoft Exchange, Apple Calendar, Google Calendar and many others.
@@ -71,7 +75,7 @@ Select the new `Qmplus` calendar subscription in the calendar selection in the l
 
 {{< zoomableImage src="/images/calendaricallinkcreator/calendaricallinkcreator_13_en.png" caption="" width="1600" height="600px">}}
 
-Click the `+` on `Other calendars`. 
+Click the `+` on `Other calendars`.
 
 {{< zoomableImage src="/images/calendaricallinkcreator/calendaricallinkcreator_14_en.png" caption="" width="1600" height="600px">}}
 

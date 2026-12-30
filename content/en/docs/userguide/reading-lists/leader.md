@@ -16,6 +16,30 @@ tutorial: true
 
 It is 14 January. Two employees were assigned the [spring list](../build-list/) on 5 January, with a deadline of 12 January. Alex finished both procedures. Sam says the second one was opened. Find out who needs a reminder and what is missing.
 
+**Practise with the video or screenshots.** Before opening the reminder preview, predict who will appear. You can use the examples even if you stopped at the draft in the first exercise.
+
+**To try it as Kim**, use a leader account with the school report and a published list. Start with two readers and two required procedures each. Alex has confirmed both. Sam confirmed the first and opened the second without confirming it. Its deadline has passed. Use equivalent dates and names if you are following your own report.
+
+## Video walkthrough of the reading report {#video}
+
+{{< walkthrough >}}
+
+Three out of four assignments are confirmed. So, who still needs a reminder? Let's follow the spring reading list at North School and find out. Under Admin, open Reading lists. Find Mandatory reading for spring twenty twenty-seven.
+
+On that same row, choose Reading status. Now open Report filters. Choose North School, and leave Include child departments unchecked. Make sure the spring list is selected.
+
+Clear any person, status, or date filters from earlier searches. Choose Show results. Then select People. Alex has confirmed both procedures. Sam has confirmed one.
+
+That gives us three confirmations across four assignments, or seventy-five percent. But only Alex has finished the whole list. That's one person out of two. To see what's missing, select Sam's name. Look for Reporting accidents and near misses.
+
+Sam opened this procedure, but the confirmation date is still blank. It was due on January twelfth. It's now two days overdue. Before you follow up, check that Sam and the spring list are still selected. Choose Follow-up, then expand Sam's row.
+
+Check the recipient and the message. Sam should be the only person here. If you also see Alex, close the preview and check your filters. To send a real reminder, select Queue follow-up email just once. For this practice run, choose Close.
+
+After Sam confirms, go back to People, clear the person filter, and refresh. With the same four assignments, look for four confirmed and zero remaining.
+
+{{< /walkthrough >}}
+
 ## 1. Isolate the school’s list {#scope}
 
 1. Open **Admin → [Reading lists](https://qmplus.app/module/admin/reading-lists)**. Find *Mandatory reading – Spring 2027* and select **Reading status** on that row.
@@ -46,6 +70,10 @@ Choose **Details** to inspect the assigned revision. Compare it with the confirm
 Keep Sam and the spring list in the filter labels. Choose **Follow-up**. Expand Sam’s row. You should see one eligible recipient. If you also see Alex, close the preview and check the filters and assignment dates.
 
 ![Follow-up preview for Sam alone with the message and delivery action](reminders.png "For a practice run, choose Close preview. Queue follow-up email sends the request for delivery.")
+
+**Practice complete.** When only Sam appears, choose **Close**. No email is queued. Clear the person filter and check that the team still shows three confirmations out of four. You can repeat the exercise from [the school view](#scope).
+
+## After the exercise {#later}
 
 For a real reminder, choose **Queue follow-up email** once. Check [Reminder deliveries](../follow-up/#preview) before trying again. Sam can return to [the reading dashboard](../employee/#confirm) to complete the task.
 

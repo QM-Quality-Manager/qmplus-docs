@@ -6,7 +6,7 @@ date: "2026-12-30"
 lastmod: "2026-12-30"
 last_reviewed: "2026-12-30"
 tags: ["Reading lists", "Documents", "Confirmation", "Employee dashboard", "Reading status"]
-search_terms: ["My reading", "Reading list", "Mandatory reading", "Read and sign", "Reading confirmation", "Reading assignments", "Reading status"]
+search_terms: ["My reading", "Reading list", "Mandatory reading", "Read and sign", "Reading confirmation", "Reading assignments"]
 preview_image: "employee.png"
 audience: "user"
 weight: 625

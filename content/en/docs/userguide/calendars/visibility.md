@@ -3,7 +3,7 @@ title: "Choose which departments a calendar reaches"
 linkTitle: "Department visibility"
 description: "Compare the five visibility settings with an example spanning a municipality, a school and a team."
 date: 2026-12-29
-lastmod: 2026-12-29
+lastmod: "2026-12-30"
 last_reviewed: "2026-12-29"
 tags: ["Calendars","Departments","Visibility"]
 preview_image: "visibility.png"
@@ -16,6 +16,8 @@ group: 0
 Suppose the [department tree](../../departments/create/#child) has three levels. *Demokommune* contains *North School*, which contains *Facilities*. North School is a direct child of Demokommune. Facilities is two levels below it.
 
 In [Admin → Calendars](https://qmplus.app/module/admin/calendar), choose the pencil beside *Safety rounds*. Set **Department** to *Demokommune* and open **Visibility**. The table shows the intended scope of each choice for this example.
+
+Should Facilities see the calendar as well as North School? A setting limited to direct children of Demokommune stops at North School. To include Facilities, the scope must reach a second level. The other choice is whether Demokommune itself should see the calendar.
 
 ## Compare the five choices {#options}
 

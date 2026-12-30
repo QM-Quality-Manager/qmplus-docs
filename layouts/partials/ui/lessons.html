@@ -1,0 +1,8 @@
+{{- /* Follow handbook and chapter order so exercises in a series stay together. */ -}}
+{{- $lessons := slice -}}
+{{- range where (.Site.GetPage "docs/userguide").Sections.ByWeight "Type" "handbook" -}}
+  {{- range where .RegularPages.ByWeight "Params.tutorial" true -}}
+    {{- $lessons = $lessons | append . -}}
+  {{- end -}}
+{{- end -}}
+{{- return $lessons -}}

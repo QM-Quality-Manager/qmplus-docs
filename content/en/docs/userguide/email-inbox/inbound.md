@@ -6,13 +6,15 @@ weight: 2
 group: 0
 tags: ["Incoming mail and triage", "Inbound email", "Look up one delivery"]
 date: "2026-12-29"
-lastmod: "2026-12-29"
+lastmod: "2026-12-30"
 last_reviewed: "2026-12-29"
 preview_image: "overview.png"
 audience: "admin"
 ---
 
 [Open Inbound email in QM+](https://qmplus.app/module/inbound-email). The QM+ team must enable the relevant module for your organisation. [Check module access and permissions](../../permissions/assign/#modules).
+
+For setup, [check the tenant inbox address and verified reply settings](../../inbound_email/).
 
 ## Look up one delivery {#steps}
 

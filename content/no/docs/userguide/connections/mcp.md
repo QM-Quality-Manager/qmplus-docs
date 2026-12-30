@@ -4,15 +4,18 @@ linkTitle: "Koble til en MCP-klient"
 description: "Velg mellom innlogging i nettleseren og et eksisterende API-token for en klient som støtter Model Context Protocol."
 weight: 2
 group: 0
+search_terms: ["MCP", "MCP-server", "Koble til MCP"]
 tags: ["Integrasjoner og synkronisering", "MCP-server", "Sett opp klienten for virksomheten"]
 date: "2026-12-29"
-lastmod: "2026-12-29"
+lastmod: "2026-12-30"
 last_reviewed: "2026-12-29"
 preview_image: "overview.png"
 audience: "admin"
 ---
 
 [Åpne MCP-server i QM+](https://qmplus.app/module/admin/preferences/integrations). QM+ må ha aktivert den aktuelle modulen for virksomheten. [Sjekk modul og tillatelser](../../permissions/assign/#modules).
+
+Ber klienten deg logge inn i nettleseren? Følg trinnene nedenfor. Ber den om et API-token du allerede har, kan du gå rett til [opplysningene klienten trenger](../../tokens-workspace/connect/).
 
 ## Sett opp klienten for virksomheten {#steps}
 

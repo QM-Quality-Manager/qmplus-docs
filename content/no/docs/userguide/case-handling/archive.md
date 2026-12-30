@@ -15,6 +15,8 @@ tutorial: true
 
 En lærer oppdager et løst rekkverk **10. desember**. Meldingen blir registrert **11. desember**. Drift tar over reparasjonen. Når læreren ser etter meldinger registrert den 10., ser meldingen ut til å være borte.
 
+Har du saksnummeret? Åpne riktig arkiv i trinn 1, søk etter nummeret og [kontroller originalmeldingen](#check). Hvis du ikke får treff, sjekk [datofeltet](#date) og [avdelingen](#department) før du registrerer på nytt.
+
 ## Start i riktig liste {#steps}
 
 1. Åpne [Arkiv → Meldinger](https://qmplus.app/module/case/message) for å finne den opprinnelige meldingen. Har du nummeret til selve reparasjonen, går du til [Arkiv → Tiltak](https://qmplus.app/module/case/action).

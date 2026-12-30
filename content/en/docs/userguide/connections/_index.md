@@ -7,8 +7,8 @@ first_chapter: "integrations"
 flow: ["Access", "Configure", "Test", "Monitor"]
 groups: ["Choose a connection", "Identity and accounts", "Documents and services"]
 cta: "Read the integration card"
-search_terms: ["Integrations", "MCP server", "Error Logs", "OAuth / SSO", "Directory sync", "SCIM / Provisioning", "Sync & Provisioning", "Microsoft 365", "NOARK5", "MCP", "OAuth", "SSO", "SCIM", "LDAP", "SharePoint", "Microsoft Graph", "Teams", "Entra ID", "NOARK"]
-tags: ["Integrations and synchronisation", "Integrations", "MCP server", "Error Logs"]
+search_terms: ["Integrations", "Error Logs", "OAuth / SSO", "Directory sync", "SCIM / Provisioning", "Sync & Provisioning", "Microsoft 365", "NOARK5", "OAuth", "SSO", "SCIM", "LDAP", "SharePoint", "Microsoft Graph", "Teams", "Entra ID", "NOARK"]
+tags: ["Integrations and synchronisation", "Integrations", "Error Logs"]
 type: "handbook"
 layout: "handbook"
 cascade: {"type": "handbook", "layout": "handbook"}
@@ -16,7 +16,7 @@ weight: 631
 hub: "connections"
 icon: "settings"
 date: "2026-12-29"
-lastmod: "2026-12-29"
+lastmod: "2026-12-30"
 last_reviewed: "2026-12-29"
 preview_image: "overview.png"
 audience: "admin"

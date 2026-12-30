@@ -1,14 +1,15 @@
 ---
-title: "Create a handbook and choose its audience"
-linkTitle: "Title and audience"
+title: "Create a document dashboard and choose its audience"
+linkTitle: "Create a document dashboard"
 description: "Set the title, department and user types. Save once to reveal the remaining tabs."
 date: 2026-12-29
-lastmod: "2026-12-29"
+lastmod: "2026-12-30"
 last_reviewed: "2026-12-29"
 tags: ["Document dashboards","User types","Dashboards"]
 preview_image: "doc-general.png"
 weight: 1
 group: 0
+search_terms: ["Create a document dashboard", "How to create a document dashboard", "Create document dashboard"]
 ---
 
 ## Find the dashboard list {#list}
@@ -31,3 +32,5 @@ If you cannot reach the editor, check [Admin (14)](../../../references/permissio
 The first save makes **Components**, **Layout**, **Preview** and **History** available. Open [Layout to add content](../components/). If the handbook already exists, you can adjust the audience in **Overview** and save again.
 
 **Example** — Alex has both *Employee* and *Safety coordinator*. With only *Safety coordinator* selected here, Alex needs to use that type in a department within scope to see the handbook.
+
+[Choose components for the dashboard](../components/#choose) or [combine a folder with a tag search](../../../tasks/documents/documents/).

@@ -1,9 +1,12 @@
 ---
-title: "Tilpassede Tillatelser"
-description: "I denne delen ser vi på de tilpassede tillatelsene og hvordan de påvirker tilgangen til meldinger i systemet."
-lead: "I denne delen ser vi på de tilpassede tillatelsene og hvordan de påvirker tilgangen til meldinger i systemet."
+title: "Egendefinerte tillatelser på skjemaer og meldinger"
+description: "Hvilke roller får en ny melding? Sammenlign de to listene på skjemaet og se hva som skjer med en eldre sak."
+tags: ["Egendefinerte roller", "Skjemaer", "Sakstilgang"]
+search_terms: ["Tilpassede tillatelser", "Egendefinerte tillatelser", "Skjematilgangsroller", "Tillatelser for nye meldinger"]
+lastmod: 2026-12-30
+audience: "admin"
+updated: true
 date: 2020-10-06T08:48:57+00:00
-lastmod: 2020-10-06T08:48:57+00:00
 draft: false
 images: []
 menu:
@@ -13,37 +16,31 @@ weight: 100
 toc: true
 ---
 
-## Oversikt
+## Standardroller på en ny melding {#oversikt}
 
-Tilpassede tillatelser lar deg kontrollere tilgangen til ulike deler av systemene. Et eksempel kan være å låse ned tilgangen til meldinger bare for brukere som har en spesifikk rolle tilknyttet dem.
+Under **Oversikt → Tillatelser** styrer den øverste listen, **Skjematilgangsroller**, hvem som kan bruke skjemaet. Bryteren **Legg til roller på meldinger ved opprettelse** bestemmer hvilken liste som gir nye meldinger standardroller.
 
-For eksempel ønsker du å opprette et skjema som bare tillater brukere som har den tilpassede rollen `leder` tilgang til å bruke skjemaet. I dette tilfellet vil eventuelle meldinger som er opprettet fra dette skjemaet arve tillatelsesinnstillingene fra skjemaet, noe som betyr at de også bare vil være tilgjengelige for brukere med `leder`-rollen.
+| Bryter | Egendefinerte roller for nye meldinger | Standardroller fra skjemaet |
+| --- | --- | --- |
+| Av | Brukes ikke | Den øverste listen. Er den tom, får meldingen ingen roller fra skjemaet. |
+| På | Én eller flere roller | Bare den nederste listen. |
+| På | Tom | Ingen, selv om det står roller i den øverste listen. |
 
-## Globale overstyringstillatelser
+En [saksbehandlerregel med roller](../../userguide/rules-workspace/rule-types/#roles) som treffer, kan erstatte standardrollene. Endrer du listene senere, beholder tidligere saker rollene som er lagret på dem. Dagens skjematilgang kan fortsatt påvirke hvem som får åpne saken.
 
-Det finnes noen tillatelser som er globale og vil overstyre tilpassede tillatelser. Disse varierer avhengig av elementet som har tilpassede roller tilknyttet seg. Nedenfor er en liste over de globale tillatelsene som alltid vil overstyre tilpassede tillatelser for ulike elementer.
+## Tillatelser som påvirker tilgangen {#globale-overstyringstillatelser}
 
 ### Skjemaer
 
-| Rolle            | Id  | Beskrivelse                                      |
-| ---------------- | --- | ------------------------------------------------ |
-| MENU_ADMIN_FORMS | `5` | Brukeren har tilgang til administrasjonsskjemaer |
-
-Tillatelsene ovenfor vil overstyre eventuelle tilpassede tillatelser satt på et skjema da brukeren har tilgang til alle skjemaer.
-
-Hvis vi har et skjema som inneholder en tilpasset rolle kalt Manager, vil `alle meldinger` som er opprettet fra dette skjemaet arve denne rollen når de registreres.
-
-> Dette betyr at selv om vi fjerner denne rollen fra skjemaet senere, vil det ikke påvirke de eksisterende meldingene som krever denne rollen, ettersom de er uavhengige av den opprinnelige rollen.
->
-> Dette gjøres for å sikre at fjerning av rollen fra skjemaet ikke umiddelbart gir tilgang til alle meldingene til alle.
+[5 · Aksess Administrer skjemaer](../permissions/#role-5) åpner skjemaredigeringen. [53](../permissions/#role-53) gjelder registrering av meldinger. Det en administrator ser, sier derfor lite om hva en melder kan gjøre.
 
 ### Meldinger
 
-| Rolle                        | Id   | Beskrivelse                        |
-| ---------------------------- | ---- | ---------------------------------- |
-| ACCESS_SEE_ALL_MESSAGES      | `57` | Se alle meldinger                  |
-| ACCESS_SEE_OTHER_USERS_CASES | `88` | Bruker kan se andre brukeres saker |
+| Tillatelse | Omfang |
+| --- | --- |
+| [57 · Se alle meldinger](../permissions/#role-57) | Gir bredt innsyn i meldinger på tvers av skjemaroller. Andre sakstyper har egne tillatelser. |
+| [88 · Se andre brukeres saker](../permissions/#role-88) | Gir tilgang til andres saker der denne tillatelsen brukes. |
 
-Tillatelsene ovenfor vil overstyre eventuelle tilpassede tillatelser satt på en melding ettersom brukeren har tilgang til alle meldinger.
+Ingen av tillatelsene garanterer at brukeren kan åpne alle saker. QMPlus sjekker rollene på saken før de generelle tillatelsene. Se [rekkefølgen på tilgangskontrollene](../case_access/) og [hvorfor meldere og saksbehandlere kan se ulike ting](../../explanation/form-and-case-access/).
 
-> Merk: `ACCESS_SEE_OTHER_USERS_CASES` planlegges fjernet i fremtiden da den overlapper med `ACCESS_SEE_ALL_MESSAGES`.
+Du kan [teste oppsettet med to saksbehandlere og samme nye melding](../../userguide/permissions/restrict-deviations/#verify).

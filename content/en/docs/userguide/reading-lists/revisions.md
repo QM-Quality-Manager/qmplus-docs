@@ -36,3 +36,5 @@ Choose **Done**, save the draft and [check the changes before publishing](../pub
 ## Check a disputed confirmation {#check}
 
 Open **Reading status → Assignments** and select **Details** for the person and document. Compare the required revision and confirmed revision. If they differ, check the change classification and the policy in force at publication. The employee can compare dates in [Signature history](../read/#history).
+
+[Why can a confirmed document appear again?](../../../explanation/reading-revisions/)

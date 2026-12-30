@@ -6,11 +6,11 @@ date: "2026-12-30"
 lastmod: "2026-12-30"
 last_reviewed: "2026-12-30"
 tags: ["Leselister", "Fullføring", "Rapporter"]
-search_terms: ["Forfalt lesing", "Lesefremdrift", "Hvem har lest"]
 preview_image: "status.png"
 audience: "admin"
 weight: 11
 group: 3
+search_terms: ["Forfalt lesing", "Lesefremdrift", "Hvem har lest", "Lesestatus", "Hva betyr forfalt", "Forfalt", "Finn utestående lesing", "Hva regnes som forfalt"]
 ---
 
 Åpne **Administrator → [Leselister](https://qmplus.app/module/admin/reading-lists) → Lesestatus** for å få oversikt over avdelingen. Velg **Lesestatus** på raden til én liste under **Leselister** for å se den alene. Sjekk filtrene øverst.
@@ -28,6 +28,8 @@ group: 3
 | Blokkert | Oppgaver med tilgangsproblemer. Undersøk tilgangen før du sender en påminnelse. |
 
 Velg et tall for å filtrere resultatet. Velg det igjen for å fjerne filteret. Sjekk rapporttidspunktet og siste kontroll av lesekrav, særlig rett etter publisering.
+
+[Hvorfor viser lesestatus 75 % når halve teamet er ferdig?](../../../explanation/reading-progress/) Alex har bekreftet begge prosedyrene og Sam har bekreftet én. Det gir tre av fire bekreftelser. Bare Alex er ferdig med hele listen. [Se regnestykket i rapporten](../leader/#numbers).
 
 ## Finn en bestemt person {#filters}
 

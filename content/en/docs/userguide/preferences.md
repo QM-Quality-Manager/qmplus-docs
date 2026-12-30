@@ -3,7 +3,7 @@ title: "Administrator/Preferences"
 description: "A user guide for working with preferences"
 lead: "A user guide for working with preferences. We cover how to create and modify preferences."
 date: 2020-10-06T08:48:57+00:00
-lastmod: 2026-12-29
+lastmod: 2026-12-30
 draft: false
 images: []
 menu:
@@ -18,6 +18,8 @@ toc: true
 Open **Admin → Preferences**. This overview covers several tabs. Your [personal preferences](../user_preferences/) are separate.
 
 ## General Settings
+
+[See the current General settings screen](../general-preferences/open/#where). To receive messages and comment replies, [configure inbound email](../inbound_email/).
 
 [General preferences](../general-preferences/) explains company details, the login title, user search, time zone and outgoing email. If a change fails, [check which settings were saved](../general-preferences/save/#errors).
 
@@ -55,10 +57,9 @@ To set up an email server, you need to configure the following fields.
 
 On the right-hand side is a simple send email form that lets you test the sending of email via your newly configured custom SMTP server.
 
-> This email is send only and cannot be used to reply to Q.
+> This test checks outbound mail only. Replies to comment notifications use [verified reply addresses](../inbound_email/#enable-verified-comment-replies).
 
-DONE
----------------------------------------------------------------------------------------------------------
+<span class="bookmark" id="done" aria-hidden="true"></span>
 
 ## Notifications
 
@@ -104,8 +105,8 @@ Mobile settings allow you to configure application-level shared settings for all
 | `User choice, default record` | By default, record GPS coordinates. The user **CAN** disable it. |
 | `User choice, default no recording` | By default, do not record GPS coordinates. The user **CAN** enable it. |
 
-DONE
----------------------------------------------------------------------------------------------------------
+<span class="bookmark" id="done-1" aria-hidden="true"></span>
+
 ## Upload Logos Settings
 
 {{< zoomableImage src="/images/preferences/preferences_8.png" caption="Upload logos settings" width="1600" height="600px">}}
@@ -145,5 +146,4 @@ Shows all available integration options for your subscription.
 | `SharePoint` | **YES** | Integrate with SharePoint. Requires OAuth integration against Azure with the right permissions set up. |
 | `Calendar` | **YES** | Integrate with Calendar. Requires OAuth integration against Azure with the right permissions set up. |
 
-DONE
----------------------------------------------------------------------------------------------------------
+<span class="bookmark" id="done-2" aria-hidden="true"></span>

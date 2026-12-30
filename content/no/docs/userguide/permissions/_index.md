@@ -8,7 +8,7 @@ cta: "Finn en tillatelse"
 first_chapter: "find"
 groups: ["Finn og definer roller","Tildel og kontroller roller"]
 flow: ["Finn rolle","Sjekk omfang","Tildel","Spor bruk"]
-search_terms: ["Administrer tillatelser","Roller","Brukertillatelser","Egendefinerte tillatelser"]
+search_terms: ["Administrer tillatelser","Roller","Brukertillatelser"]
 hub: "people"
 date: 2026-12-29
 lastmod: "2026-12-30"

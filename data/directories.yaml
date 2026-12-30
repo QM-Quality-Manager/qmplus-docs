@@ -1,0 +1,111 @@
+# Paths relative to /docs/. Each entry uses the linked article title unless a section needs its own label.
+tasks:
+  - id: everyday
+    en: Daily work
+    "no": Daglige oppgaver
+    icon: calendar
+    links:
+      - path: userguide/daily-work/switch
+      - path: userguide/case-handling/register
+      - path: userguide/document-lifecycle/read
+      - path: userguide/reading-lists/read
+        anchor: confirm
+        en: Confirm that you have read a document
+        "no": Bekreft at du har lest et dokument
+      - path: userguide/survey-guide/respond
+      - path: userguide/search-ai/semantic
+  - id: activities
+    en: Activities and follow-up
+    "no": Aktiviteter og oppfølging
+    icon: list
+    links:
+      - path: userguide/activities/create
+      - path: userguide/activities/update
+      - path: userguide/activity-follow-up/feeds
+      - path: userguide/calendars/visibility
+      - path: userguide/reading-lists/follow-up
+      - path: userguide/case-preferences/policy
+        en: Check why a notification is missing
+        "no": Finn ut hvorfor et varsel mangler
+  - id: people
+    en: Users, access and departments
+    "no": Brukere, tilgang og avdelinger
+    icon: people
+    links:
+      - path: userguide/users/access
+        anchor: assign
+        en: Assign a user type in a department
+        "no": Tildel en brukertype i en avdeling
+      - path: userguide/permissions/assign
+      - path: userguide/permissions/associations
+      - path: userguide/user-groups/folders
+      - path: userguide/departments/move
+      - path: userguide/admin-tools/move
+  - id: dashboards
+    en: Dashboards and documents
+    "no": Dashbord og dokumenter
+    icon: panels
+    links:
+      - path: userguide/document-dashboards/create
+      - path: userguide/document-dashboards/components
+        anchor: choose
+        en: Choose a document component
+        "no": Velg en dokumentkomponent
+      - path: userguide/document-dashboards/history
+        anchor: restore
+        en: Restore an earlier dashboard layout
+        "no": Gjenopprett et tidligere dashbordoppsett
+      - path: userguide/private-dashboards/create
+      - path: tasks/documents/documents
+  - id: workflows
+    en: Forms, rules and reports
+    "no": Skjemaer, regler og rapporter
+    icon: workflow
+    links:
+      - path: userguide/incident-forms/forms
+      - path: userguide/incident-forms/fields
+      - path: userguide/workflow-designer/use
+      - path: userguide/rules-workspace/simulate
+      - path: userguide/reports-guide/queries
+      - path: userguide/risk-assessment/risk-review
+  - id: connections
+    en: Sign-in and integrations
+    "no": Pålogging og integrasjoner
+    icon: globe
+    links:
+      - path: userguide/security/details
+      - path: userguide/tokens-workspace/replace
+      - path: userguide/connections/mcp
+      - path: references/azure_oauth
+        en: Register an application in Microsoft Entra ID
+        "no": Registrer en applikasjon i Microsoft Entra ID
+      - path: userguide/email-inbox/triage
+      - path: userguide/packages/marketplace
+references:
+  - id: lookup
+    en: Tables and definitions
+    "no": Tabeller og definisjoner
+    icon: reference
+    links:
+      - path: userguide/workflow-designer/glossary
+      - path: userguide/rules-workspace/rule-types
+        en: Workflow rule types by case type
+        "no": Arbeidsflytregler etter sakstype
+      - path: userguide/incident-forms/fields
+        anchor: controls
+        en: Form fields and their uses
+        "no": Skjemafelt og bruksområder
+      - path: userguide/user-type-dashboards/components
+        anchor: index
+        en: Dashboard component catalogue
+        "no": Oversikt over dashbordkomponenter
+      - path: userguide/reading-lists/status
+        anchor: totals
+        en: Reading status indicators
+        "no": Tallene i lesestatus
+      - path: userguide/general-preferences/time-zone
+        en: Organisation time zone
+        "no": Virksomhetens tidssone
+      - path: userguide/organisation-settings/secsettings
+        en: Sign-in rules and token lifetime
+        "no": Påloggingsregler og levetid for tokener

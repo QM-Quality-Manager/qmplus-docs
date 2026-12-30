@@ -66,6 +66,6 @@ Gå tilbake til innholdet og velg **Se gjennom og publiser → Vis konsekvenser 
 
 ![Konsekvenser ved publisering med Alex og Sam og to påkrevde dokumenter hver](impact.png "For en ny liste går hver person fra null til to påkrevde dokumenter. Til sammen forventer vi fire bekreftelser.")
 
-Hvis navn eller antall avviker, går du tilbake og retter utkastet. Når listen er klar for reelle mottakere, velger du **Publiser**. Finn den publiserte raden, åpne **Lesestatus** og sjekk tildelingene etter neste kontroll av lesekrav.
+**Øvelsen er ferdig.** Forhåndsvisningen skal vise Alex og Sam med to påkrevde dokumenter hver. Rett utkastet og sjekk på nytt hvis tallene avviker. La listen stå som utkast. Nå kan du [følge Alex i skjermbildene](../employee/) eller [lese rapporten til Kim](../leader/). Utkastet gir ingen leseoppgaver.
 
-Fortsett med [dashbordet for ansatte og den første leseøkten til Alex](../employee/).
+**For en reell liste** velger du **Publiser** når mottakere og antall stemmer. Åpne **Lesestatus** på den publiserte raden og [sjekk tildelingene etter neste kontroll av lesekrav](../status/).

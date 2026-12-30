@@ -36,3 +36,5 @@ Velg **Ferdig**, lagre utkastet og [kontroller endringene før publisering](../p
 ## Undersøk en bekreftelse {#check}
 
 Åpne **Lesestatus → Lesekrav** og velg **Detaljer** for personen og dokumentet. Sammenlign påkrevd og bekreftet revisjon. Hvis de er ulike, sjekker du klassifiseringen av endringen og innstillingen som gjaldt ved publisering. Den ansatte kan sammenligne datoene i [Signaturhistorikk](../read/#history).
+
+[Hvorfor kan et bekreftet dokument dukke opp igjen?](../../../explanation/reading-revisions/)

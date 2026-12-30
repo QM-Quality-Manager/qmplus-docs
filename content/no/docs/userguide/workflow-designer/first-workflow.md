@@ -3,13 +3,18 @@ title: "Lag din første arbeidsflyt"
 linkTitle: "Din første arbeidsflyt"
 description: "Bygg Avviksbehandling med tre statuser og to overganger. Kontroller at en ny melding kan gå hele veien til Lukket."
 date: 2026-12-28
-lastmod: 2026-12-28
+lastmod: "2026-12-30"
 last_reviewed: "2026-12-28"
 tags: ["Arbeidsflytdesigneren", "Kom i gang", "Meldinger", "Statuser", "Overganger"]
 preview_image: transition.png
 weight: 3
 group: 0
+search_terms: ["Opprett en arbeidsflyt", "Lag en arbeidsflyt", "Hvordan oppretter jeg en arbeidsflyt"]
+tutorial: true
+audience: "admin"
 ---
+
+Begynn med en ny arbeidsflyt for å øve. Bruk navnet i eksemplet eller legg til initialene dine hvis navnet er i bruk. Du skal kontrollere veien gjennom diagrammet. Du kan fullføre uten å koble til et skjema eller registrere en sak.
 
 ## 1. Gi arbeidsflyten navn og type
 
@@ -50,5 +55,7 @@ Gå til **Struktur → Overganger → Ny overgang**. Opprett begge radene nedenf
 4. Velg **Lagre endringer** øverst. Åpne arbeidsflyten på nytt og kontroller at **Struktur** viser tre statuser og to overganger.
 
 **Resultat.** En ny melding har én vei videre. Den må innom *Til behandling* før den kan lukkes med *Lukk saken*.
+
+**Prøv igjen.** Start ved *Lukket* og følg pilene bakover. Hvilken overgang er den eneste veien inn? Du skal finne *Lukk saken* fra *Til behandling*. Se [ordlisten](../glossary/) eller les [hvordan reglene påvirker hvem som behandler meldingen](../../../explanation/workflow-and-rules/).
 
 [Ta arbeidsflyten i bruk på en skjematype](../use/) eller [legg til avvisning med begrunnelse](../dialogs/). Senere skjermbilder viser den utvidede arbeidsflyten.
