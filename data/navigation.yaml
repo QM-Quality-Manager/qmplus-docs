@@ -23,7 +23,7 @@
   en: Everyday tasks
   "no": Daglige oppgaver
   icon: panels
-  pages: [daily-work, case-handling, document-lifecycle, activities, activity-follow-up]
+  pages: [daily-work, case-handling, document-lifecycle, reading-lists, activities, activity-follow-up]
 - id: forms
   en: Forms & data
   "no": Skjema og data

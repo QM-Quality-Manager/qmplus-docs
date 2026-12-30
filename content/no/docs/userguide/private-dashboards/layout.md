@@ -3,8 +3,8 @@ title: "Sett aktiviteter og favorittdokumenter ved siden av hverandre"
 linkTitle: "Legg til og plasser"
 description: "Legg til to komponenter, juster størrelsen og test med et dokument du har merket som favoritt."
 date: 2026-12-29
-lastmod: 2026-12-29
-last_reviewed: "2026-12-29"
+lastmod: "2026-12-30"
+last_reviewed: "2026-12-30"
 tags: ["Private dashbord","Komponenter","Dashbord"]
 preview_image: "personal-edit.png"
 weight: 2
@@ -38,3 +38,5 @@ Flytting og endring av størrelse lagres automatisk. Færre kolonner kan tilbake
 - Trenger du en rutine som alltid er synlig? Bruk [Vis dokument](../../user-type-dashboards/documents/#inline).
 
 Den [fullstendige komponentveiledningen](../../user-type-dashboards/components/) gjelder også private dashbord. Tilgjengelige moduler og dine tilganger avgjør hva du kan bruke.
+
+Når Leselister er aktivert, kan du [legge til egne leseoppgaver](../../reading-lists/dashboard/#lists). Samme listefilter gjelder på et privat dashbord.

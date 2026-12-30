@@ -3,8 +3,8 @@ title: "Sett opp køer for redaktører og eiere"
 linkTitle: "Redaktører og eiere"
 description: "Velg hvilke personer og kolonner som skal vises, og når dokumentarbeid bør følges opp."
 date: 2026-12-29
-lastmod: 2026-12-29
-last_reviewed: "2026-12-29"
+lastmod: "2026-12-30"
+last_reviewed: "2026-12-30"
 tags: ["Dashbord for brukertyper","Dokumenter","Dashbord"]
 preview_image: "owner.png"
 weight: 9
@@ -13,7 +13,9 @@ group: 1
 
 ## Dokumentredaktører {#editors}
 
-Velg **Dokumentredaktører** for å følge dokumentsaker etter tildelt redaktør. Bruk **Bare meg** for *Min redaktørkø*. For å koordinere en gruppe velger du **Valgte redaktører** og finner personene, eller **Alle redaktører** for alle aktuelle saker du har tilgang til.
+[Lag Redaktørens arbeidsflate](../document-editor/) for å se redigeringskøen og de planlagte revisjonene sammen.
+
+Velg **Dokumentredaktører** for å følge dokumentsaker etter tildelt redaktør. Bruk **Kun meg** for *Min redaktørkø*. For å koordinere en gruppe velger du **Valgte redaktører** og finner personene, eller **Alle redaktører** for alle aktuelle saker du har tilgang til.
 
 Slå på minst én fane. Begynn med **Kø** for en kompakt arbeidsflate. Legg til flere ved behov.
 

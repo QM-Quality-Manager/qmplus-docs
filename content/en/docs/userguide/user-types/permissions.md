@@ -3,8 +3,8 @@ title: "Choose shared permissions and dashboards"
 linkTitle: "Shared permissions"
 description: "Add a role to the type, check who inherits it and see how dashboard changes are saved."
 date: 2026-12-29
-lastmod: 2026-12-29
-last_reviewed: "2026-12-29"
+lastmod: "2026-12-30"
+last_reviewed: "2026-12-30"
 tags: ["User types","Dashboards","Administration"]
 preview_image: "new-type.png"
 weight: 2
@@ -28,4 +28,4 @@ A change to the shared type affects everyone who uses it. If Alex needs an extra
 
 Reopen a saved type to see **Dashboards**. Choose the dashboard to work on. Save dashboard and component settings in their own editors. Moving or resizing components saves the layout automatically. To save changes to the user type itself, return to **Overview** or **Fine-grained permissions**.
 
-[Build a shared dashboard](../../user-type-dashboards/) or [compare all 20 components](../../user-type-dashboards/components/).
+[Build a shared dashboard](../../user-type-dashboards/) or [compare all 21 components](../../user-type-dashboards/components/).

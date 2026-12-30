@@ -3,8 +3,8 @@ title: "Choose the right workflow rule type"
 linkTitle: "Rule types"
 description: "Decide whether a person should handle a new message, help with a case, approve an action or receive an escalation."
 date: 2026-12-28
-lastmod: 2026-12-28
-last_reviewed: "2026-12-28"
+lastmod: "2026-12-30"
+last_reviewed: "2026-12-30"
 tags: ["Rules", "Workflow rules", "Case handlers", "Escalation"]
 preview_image: people.png
 weight: 3
@@ -30,6 +30,8 @@ An escalation rule identifies people. Check the escalation settings in the form 
 ## Separate people from roles {#roles}
 
 Use **Select users** for the named people the rule should return. For handler rules, **Select roles** lets you add roles that can apply to the case. Verify these separately. A role on its own does not fill the required **Users** field.
+
+When a handler rule supplies roles, they can replace the defaults on a new deviation. [Check access after routing with two handlers](../../permissions/restrict-deviations/#verify).
 
 ## Check the form too
 

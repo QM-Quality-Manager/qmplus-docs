@@ -6,8 +6,8 @@ weight: 5
 group: 1
 tags: ["Documents from draft to revision", "Documents", "Review the working version"]
 date: "2026-12-29"
-lastmod: "2026-12-29"
-last_reviewed: "2026-12-29"
+lastmod: "2026-12-30"
+last_reviewed: "2026-12-30"
 preview_image: "overview.png"
 audience: "user"
 ---
@@ -25,3 +25,5 @@ audience: "user"
 ## Check the result {#check}
 
 Open the published dashboard as a reader. Check the published version, date and revised paragraph. If the old version still appears, check whether you saved a draft or changed status without publishing.
+
+If this procedure appears on a reading list, check [when the new revision requires another confirmation](../../reading-lists/revisions/).

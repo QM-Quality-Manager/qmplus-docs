@@ -6,8 +6,8 @@ weight: 5
 group: 1
 tags: ["Dokumenter fra utkast til revisjon", "Dokumenter", "Gå gjennom arbeidsversjonen"]
 date: "2026-12-29"
-lastmod: "2026-12-29"
-last_reviewed: "2026-12-29"
+lastmod: "2026-12-30"
+last_reviewed: "2026-12-30"
 preview_image: "overview.png"
 audience: "user"
 ---
@@ -25,3 +25,5 @@ audience: "user"
 ## Kontroller resultatet {#check}
 
 Åpne publisert dashbord som leser. Kontroller versjon, dato og det endrede avsnittet. Ser du fortsatt gammel tekst, sjekk om det bare er lagret et utkast eller endret status uten publisering.
+
+Står prosedyren på en leseliste, kan du sjekke [når den nye revisjonen krever ny bekreftelse](../../reading-lists/revisions/).

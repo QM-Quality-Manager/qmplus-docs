@@ -24,6 +24,11 @@
     <a href="{{ .RelPermalink }}" {{ if eq . $ }}aria-current="page"{{ end }}>{{ partial "ui/icon.html" (cond (eq $key "docs/tutorials") "tutorials" (cond (eq $key "docs/tasks") "forms" "reference")) }}{{ .LinkTitle }}</a>
     {{ if $active }}
       <div class="section-links">
+        {{ if eq $key "docs/tutorials" }}
+          {{ range where $guide.RegularPagesRecursive.ByTitle "Params.tutorial" true }}
+            <a href="{{ .RelPermalink }}">{{ .LinkTitle }} {{ partial "ui/guide-badge.html" . }}</a>
+          {{ end }}
+        {{ end }}
         {{ range .RegularPagesRecursive.ByWeight }}
           <a href="{{ .RelPermalink }}" {{ if eq . $ }}aria-current="page"{{ end }}>{{ partial "ui/title.html" . }} {{ partial "ui/guide-badge.html" . }}</a>
         {{ end }}

@@ -16,10 +16,12 @@ weight: 624
 hub: "everyday"
 icon: "book"
 date: "2026-12-29"
-lastmod: "2026-12-29"
-last_reviewed: "2026-12-29"
+lastmod: "2026-12-30"
+last_reviewed: "2026-12-30"
 preview_image: "overview.png"
 audience: "user"
 ---
 
 Skal du utføre en kontroll, [finn publisert prosedyre](read/). Skal du endre den, start med [arbeidsversjonen](author/). Eksemplet følger *Trappekontroll* gjennom en høring og ny publisering.
+
+Vil du be de ansatte bekrefte at de har lest en publisert prosedyre, kan du [lage en leseliste](../reading-lists/build-list/).

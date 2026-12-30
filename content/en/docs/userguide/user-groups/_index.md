@@ -11,8 +11,8 @@ flow: ["Choose type","Members","Administrators","Use the group"]
 search_terms: ["Groups","Group","User group","Create user group","Manage groups","User group administration","Group administrators","Folder restrictions","Allowed user groups","Folder access","Group membership"]
 hub: "people"
 date: 2026-12-29
-lastmod: 2026-12-29
-last_reviewed: "2026-12-29"
+lastmod: "2026-12-30"
+last_reviewed: "2026-12-30"
 tags: ["User groups","Administration","Membership"]
 preview_image: "list.png"
 weight: 565
@@ -32,3 +32,5 @@ A school needs a small team to read its safety procedures. It also wants every s
 | [Document dashboard, search or direct link](access/#placements) | The same folder requirements still apply wherever the document appears. |
 
 A **user group** brings people together. A [user type](../user-types/) gives people a shared set of permissions and settings. Adding someone to a group leaves their user type and system permissions unchanged.
+
+Use a [group in a reading list](../reading-lists/readers/#access) to choose readers or limit access to a section.

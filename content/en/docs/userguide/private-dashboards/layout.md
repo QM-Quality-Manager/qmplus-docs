@@ -3,8 +3,8 @@ title: "Put activities and favorite documents side by side"
 linkTitle: "Add and arrange components"
 description: "Add two components, resize them and check the result using a document you have marked as a favorite."
 date: 2026-12-29
-lastmod: 2026-12-29
-last_reviewed: "2026-12-29"
+lastmod: "2026-12-30"
+last_reviewed: "2026-12-30"
 tags: ["Private dashboards","Components","Dashboards"]
 preview_image: "personal-edit.png"
 weight: 2
@@ -38,3 +38,5 @@ Moving and resizing save automatically. A smaller column count can reset widths.
 - Need one procedure always visible? Use [Inline document viewer](../../user-type-dashboards/documents/#inline).
 
 The [full component guide](../../user-type-dashboards/components/) also applies to private dashboards. Available modules and your access determine which items you can use.
+
+With Reading Lists enabled, [add your assigned reading](../../reading-lists/dashboard/#lists). The same list filter applies on a private dashboard.

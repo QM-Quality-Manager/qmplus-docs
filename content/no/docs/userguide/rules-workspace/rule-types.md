@@ -3,8 +3,8 @@ title: "Velg riktig type arbeidsflytregel"
 linkTitle: "Regeltyper"
 description: "Velg hvem som skal ta imot meldinger, bistå i en sak, godkjenne et tiltak eller håndtere en eskalering."
 date: 2026-12-28
-lastmod: 2026-12-28
-last_reviewed: "2026-12-28"
+lastmod: "2026-12-30"
+last_reviewed: "2026-12-30"
 tags: ["Regler", "Arbeidsflytregler", "Saksbehandlere", "Eskalering"]
 preview_image: people.png
 weight: 3
@@ -30,6 +30,8 @@ En eskaleringsregel finner personer. Se på innstillingene for eskalering i skje
 ## Skill mellom brukere og roller {#roles}
 
 Bruk **Velg brukere** for å angi hvilke personer regelen skal finne. Med **Velg roller** kan du legge til roller som kan gjelde for saken. Kontroller rollene separat. En rolle alene fyller ikke ut det obligatoriske feltet **Brukere**.
+
+Egne roller på en saksbehandlerregel kan erstatte standardrollene på et nytt avvik. [Sjekk tilgangen med to saksbehandlere etter fordeling](../../permissions/restrict-deviations/#verify).
 
 ## Sjekk også skjemaet
 

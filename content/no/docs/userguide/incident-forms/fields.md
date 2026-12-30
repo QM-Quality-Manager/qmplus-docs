@@ -6,13 +6,15 @@ weight: 4
 group: 1
 tags: ["Lag et avviksskjema", "Skjemaer", "Konfigurer et felt"]
 date: "2026-12-29"
-lastmod: "2026-12-29"
-last_reviewed: "2026-12-29"
+lastmod: "2026-12-30"
+last_reviewed: "2026-12-30"
 preview_image: "overview.png"
 audience: "admin"
 ---
 
 [Åpne Skjemaer i QM+](https://qmplus.app/module/admin/forms-hub/forms).
+
+Prøv dette i et ferdig eksempel. [Be om en beskrivelse av utbedringen ved en sluttkontroll](../workshop-quality/#condition) eller [spør om mulige konsekvenser ved en nestenulykke](../health-safety-deviation/#condition).
 
 ## Konfigurer et felt {#steps}
 

@@ -3,8 +3,8 @@ title: "Create and maintain a custom permission"
 linkTitle: "Custom permissions"
 description: "Name the role, choose where it is visible and check existing uses before changing its status."
 date: 2026-12-29
-lastmod: 2026-12-29
-last_reviewed: "2026-12-29"
+lastmod: "2026-12-30"
+last_reviewed: "2026-12-30"
 tags: ["Permissions","Custom permissions","Administration"]
 preview_image: "new-role.png"
 weight: 2
@@ -23,6 +23,8 @@ group: 0
 ## Put the role to use {#use}
 
 Creating a role makes it available for assignment. Add it to the [Report reader type](../../user-types/permissions/) or [an individual profile](../../users/access/#direct). Then select the same role in the permission settings of the content that needs it, such as a form. Check the assignments and the content separately.
+
+To control access to deviations, [set the role on a form and give it to a team](../restrict-deviations/). The form and new reports have separate settings.
 
 ![Custom permissions list with the Monthly reports role and Info icon](custom.png "Open the row to edit it. Use the Info icon to inspect references without editing.")
 

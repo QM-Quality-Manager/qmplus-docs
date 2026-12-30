@@ -6,13 +6,15 @@ weight: 3
 group: 0
 tags: ["Build an incident form", "Forms", "Start with the intended audience"]
 date: "2026-12-29"
-lastmod: "2026-12-29"
-last_reviewed: "2026-12-29"
+lastmod: "2026-12-30"
+last_reviewed: "2026-12-30"
 preview_image: "overview.png"
 audience: "admin"
 ---
 
 [Open Forms in QM+](https://qmplus.app/module/admin/forms-hub/forms).
+
+For a complete example, follow the [vehicle workshop quality check](../workshop-quality/) or the [health and safety deviation form](../health-safety-deviation/).
 
 ## Start with the intended audience {#steps}
 
@@ -25,6 +27,8 @@ audience: "admin"
 5. Review pending changes and select **Save** in the header. Check the saved version and publication status in the listing. Under **Registration order**, move a published internal form with the arrows and choose **Save order**. Ordering applies wherever that form is visible.
 
 ![Report a hazard in the form editor with its title, type and description](forms-tabs.png "Once you select a form type, Layout appears beside Overview.")
+
+[Choose who can submit the form and who can open the resulting case](../../permissions/restrict-deviations/). A teacher can report a hazard even when a smaller team handles the follow-up.
 
 ## If saving stops or you need an earlier version {#recover}
 

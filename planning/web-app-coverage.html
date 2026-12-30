@@ -582,6 +582,45 @@ header{background:var(--panel);border-bottom:1px solid var(--line)}header .wrap{
    "Billing menu access"
   ],
   [
+   "build-list",
+   "docs",
+   0,
+   "U",
+   "Build a mandatory reading list",
+   "Reading lists",
+   "Leselister",
+   "/admin/reading-lists",
+   "",
+   "Choose published documents and employees in one department. Compare the reader preview with the publishing impact.",
+   "Reading Lists enabled by QM+ · manage and publish permissions"
+  ],
+  [
+   "employee",
+   "docs",
+   0,
+   "U",
+   "Build the employee reading dashboard and confirm a document",
+   "My reading",
+   "Min lesing",
+   "/my-reading",
+   "",
+   "Add the Reading lists component to the employee dashboard and check the exact revision in Signature history.",
+   "Reading Lists · personal reading and confirmation"
+  ],
+  [
+   "leader",
+   "docs",
+   0,
+   "U",
+   "Follow up reading as a leader",
+   "Reading status",
+   "Lesestatus",
+   "/admin/reading-lists?view=people",
+   "",
+   "Compare completed people with confirmed assignments, inspect one overdue document and preview a reminder.",
+   "Reading Lists · scoped reporting, reminder and export permissions"
+  ],
+  [
    "read",
    "docs",
    2,
@@ -1868,7 +1907,7 @@ const notebook=ref=>{
  const [path,en,no]=data.docs[ref], u='docs/'+path+'/';
  return '<div class="source"><b>'+esc(en)+'</b>'+link(docRoot+u,'EN ↗','doclink',en+' · English')+(no?link(docRoot+'no/'+u,'NB ↗','doclink',no+' · Bokmål'):'<small>English only</small>')+'</div>';
 };
-const live=new Set(['categories','form-types','forms','tasks','themes','tags','survey','models','folders','document-dashboards','qr','move','convert','workflow','rules','tokens','security','types','permission','departments','users','general','caseprefs','policy','email','templates','searchdefault','secsettings','mobile','logos','storage','aiprefs','integrations','logs']);
+const live=new Set(['build-list','leader','categories','form-types','forms','tasks','themes','tags','survey','models','folders','document-dashboards','qr','move','convert','workflow','rules','tokens','security','types','permission','departments','users','general','caseprefs','policy','email','templates','searchdefault','secsettings','mobile','logos','storage','aiprefs','integrations','logs']);
 const titleForWave=n=>n===0?'Maintain':'Batch '+n+' · '+waves[n];
 get('score').innerHTML='<div class="line"><b>'+topics.length+' topics · baseline</b><a href="#review" class="sm">How to read this ↗</a></div><div class="numbers">'+order.map(k=>'<button title="'+esc(legend[k])+'" onclick="location.hash=\'status-'+k+'\'"><strong>'+count(topics,k)+'</strong><span>'+dot(k)+states[k]+'</span></button>').join('')+'</div>'+bar(topics);
 function mapView(){
@@ -1928,6 +1967,9 @@ const drafts={
  "search": "daily-work",
  "saved": "daily-work",
  "help": "daily-work",
+ "build-list": "reading-lists",
+ "employee": "reading-lists",
+ "leader": "reading-lists",
  "read": "document-lifecycle",
  "folders": "document-lifecycle",
  "author": "document-lifecycle",
@@ -2046,7 +2088,7 @@ function notesView(){
  <li><b>Escalations and External Sources</b> were absent. Verify on enabled accounts before illustrating either page.</li></ul></section>
  <section class="panel note"><h3>What stays outside the backlog</h3>
  <p>Use the lifecycle metadata in <code>Feature.kt</code>. The plan omits experimental features, platform operations, obsolete redirects, print variants and private records.</p>
- <p>Examples include projects, reading lists, collaborative editing pilots, modern process diagrams, Quick Chat, work hours, report workbooks and the agent framework. Document library is marked alpha in the menu.</p>
+ <p>Reading Lists was enabled in Demokommune and reviewed separately on 30 December. Other examples include projects, collaborative editing pilots, modern process diagrams, Quick Chat, work hours, report workbooks and the agent framework. Document library is marked alpha in the menu.</p>
  <p><b>Verify separately</b> before treating the advanced checklist editor, its entry and reporting surfaces, the extra case board worklists or Bowtie as standard guides. The editor uses an experimental flag, related routes have different checks, and Bowtie has a menu feature key without a matching tenant enum entry.</p>
  <p>Backend Jobs is restricted to superusers. Treat it as operator documentation. In-app Q Help is a separate catalogue and can be reused as research.</p>
  </section>

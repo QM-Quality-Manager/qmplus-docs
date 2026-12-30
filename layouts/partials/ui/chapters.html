@@ -7,5 +7,8 @@
       <a href="{{ .RelPermalink }}" {{ if eq . $ }}aria-current="page"{{ end }}><span>{{ printf "%02d" .Weight }}</span> {{ .LinkTitle }}</a>
     {{ end }}
   {{ end }}
+  {{ if .Params.tutorial }}
+    {{ with .Site.GetPage "docs/tutorials" }}<a class="all-guides" href="{{ .RelPermalink }}">{{ partial "ui/icon.html" "tutorials" }}{{ .Title }}</a>{{ end }}
+  {{ end }}
   <a class="all-guides" href="{{ $guide.Parent.RelPermalink }}">{{ partial "ui/icon.html" "book" }}{{ if eq .Lang "no" }}Alle veiledninger{{ else }}All guides{{ end }}</a>
 </nav>

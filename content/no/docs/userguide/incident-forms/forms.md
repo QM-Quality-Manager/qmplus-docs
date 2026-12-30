@@ -6,13 +6,15 @@ weight: 3
 group: 0
 tags: ["Lag et avviksskjema", "Skjemaer", "Velg hvem som skal bruke skjemaet"]
 date: "2026-12-29"
-lastmod: "2026-12-29"
-last_reviewed: "2026-12-29"
+lastmod: "2026-12-30"
+last_reviewed: "2026-12-30"
 preview_image: "overview.png"
 audience: "admin"
 ---
 
 [Åpne Skjemaer i QM+](https://qmplus.app/module/admin/forms-hub/forms).
+
+Du kan også følge hele oppsettet for [sluttkontroll på et bilverksted](../workshop-quality/) eller [melding av HMS-avvik](../health-safety-deviation/).
 
 ## Velg hvem som skal bruke skjemaet {#steps}
 
@@ -25,6 +27,8 @@ audience: "admin"
 5. Se gjennom ulagrede endringer og velg **Lagre** øverst. Sjekk lagret versjon og publiseringsstatus i listen. Under **Registreringsrekkefølge** kan du flytte et publisert internt skjema med pilene. Velg **Lagre rekkefølge**. Rekkefølgen gjelder alle steder der skjemaet vises.
 
 ![Meld fra om fare i skjemaredigeringen med tittel, type og beskrivelse](forms-tabs.png "Når du har valgt skjematype, vises Oppsett ved siden av Oversikt.")
+
+[Velg hvem som kan sende inn skjemaet, og hvem som kan åpne saken](../../permissions/restrict-deviations/). Læreren kan melde fra om fare selv om et mindre team tar seg av oppfølgingen.
 
 ## Hvis lagringen stopper eller du trenger en tidligere versjon {#recover}
 

@@ -182,7 +182,7 @@ and *Safety coordinators* (*HMS-koordinatorer*). Leave tenant data untouched.
 1. Check both `/module/admin/user/groups` and the Groups tab in Users & Departments. Compare the direct route, hub access, permission 11200 and the protected row controls with `UserGroupAccess` and `UserGroupCommandService` in the web service. Verify the saved payload after clearing query criteria.
 2. Check new and existing folders in Documents Manager, including inherited requirements. Compare `FolderGroupAssignmentAccess` with `DocumentFolderAccessPolicy` in shared Kotlin. Distinguish group administration, assigning groups, membership, folder reading and access to a document in multiple locations.
 3. Compare `Components/UserGroupSelect` and `UserGroupMembershipReadService` with both `CreateHearingPopup` and `CreateAuditPopup`, `ActivityController.getParticipants` and `User.findByContext`. Recheck a person with assignments in two departments and a query combining a role and user type. Update the recipient warning if the implementations converge. Check the email default without sending notifications.
-4. Search the code for other group pickers and saved group references. Confirm feature lifecycle in `Feature.kt` before adding examples. Projects and reading lists were experimental at this review. Check MCP group operations and directory scopes before revising the integration note.
+4. Search the code for other group pickers and saved group references. Confirm feature lifecycle in `Feature.kt` before adding examples. Reading Lists is documented for enabled organisations following the 30 December review. Keep other experimental features out of this guide. Check MCP group operations and directory scopes before revising the integration note.
 5. Verify the guide card, badge, search for *Groups* and *Grupper*, links from Users and document guides, and the folder access matrix on narrow screens in both languages.
 
 ## System permissions reference
@@ -207,7 +207,7 @@ The original review used the workflow guide's source revision with local edits.
 1. Compare every active enum entry in `shared/kotlin/core/src/main/kotlin/com/qmplus/shared/common/ApplicationPrivilege.kt` by its **value** and Kotlin constant. Include indented and multiline declarations. Check for duplicate IDs and changes to titles, scope and restriction flags.
 2. In the same Kotlin source tree, check `com/qmplus/web/model/odm/tenant/Feature.kt` for lifecycle and dependencies and `com/qmplus/web/model/odm/utilities.kt` for the server role filter. Compare the picker in `frontend/main/js/src/Services/UserPermissions/RoleSelectionModal/`, especially `featureRoles.ts`, `index.tsx` and `roleCategories.ts`. Check navigation and product access separately for module labels. For AI chart and dashboard permissions, compare the default requirements in the chart, component and dashboard executors under `applications/chat-server/src/main/kotlin/com/qmplus/chat/commands/agent/executors/` and the tenant settings in `AgentAccessControl.kt` one directory up.
 3. Match IDs in `Models/SystemRole.ts` and display names and effects in `locals/{en,no}.ts`. Preserve the exact picker wording even when the explanation needs to clarify it. Check aliases for IDs 170, 304 and 1900. Distinguish duplicate labels for 243 and 244 in British English and 1103 and 1104 in Bokmål. Write cross-references as `ID 1904` so they link to the correct entry. The direct user editor also has department controls for 50–52. SCIM availability and the Provisioning settings check are distinct.
-4. Exclude privileges belonging to experimental features. At this review 42 of 247 entries were excluded. The ranges were 400–401, 901, 1604–1605, 1800, 10300–10321, 10900–10902, 11001–11003 and 11100–11107. Reassess the set from source when the lifecycle changes. The remaining 205 include two reserved entries (0 and 380), two restrictions (238 and 10800) and one explicit department-and-children scope (10402).
+4. Exclude experimental privileges except for the explicitly requested Reading Lists guide. Include 11100–11107 with the READING_LISTS feature and mark 11103–11107 for department and children. The 213 documented entries include two reserved entries (0 and 380), two restrictions (238 and 10800) and six department-and-children scopes (10402 and 11103–11107). Recheck the Kotlin source when the feature lifecycle changes. The other 34 exclusions are 400–401, 901, 1604–1605, 1800, 10300–10321, 10900–10902 and 11001–11003.
 5. Compare the rendered IDs in both editions with the expected set. Check the feature and group filters, zero results, reset, deep links, language switching, global search, dark mode and a phone viewport. Test 1904, 10800, 10109, 1300, 0 and 99999. The MCP example is a lookup only. No roles were saved or access changed.
 
 ## Calendars guide
@@ -278,7 +278,7 @@ both languages under `content/{en,no}/docs/userguide/` and matching screenshots
 under `assets/images/<guide>/{en,no}/`. The three guides share the Dashboards
 menu group. The earlier articles retain their original URLs.
 
-- `user-type-dashboards` covers the saved user type editor and the shared component catalog. Check `UserTypes/Builder/DashboardTab`, `Dashboard/utils.ts`, the editable header and chart hooks, and each component editor in `frontend/main/js/src/Services/`. Verify the list in the actual picker in both languages. Keep links and anchors aligned for all 20 non-experimental components and recheck the 14 chart choices. Wiki depends on module availability. Check tenant feature lifecycle before adding options.
+- `user-type-dashboards` covers the saved user type editor and the shared component catalog. Check `UserTypes/Builder/DashboardTab`, `Dashboard/utils.ts`, the editable header and chart hooks, and each component editor in `frontend/main/js/src/Services/`. Verify the list in the actual picker in both languages. Keep links and anchors aligned for all 21 components including Reading Lists where enabled and recheck the 14 chart choices. Wiki depends on module availability. Check tenant feature lifecycle before adding options.
 - `document-dashboards` follows a handbook from Documents administration to the reader view. Check `DocumentsManager/Hub`, `DocumentsDashboards/Builder`, its component picker, layout saves, preview and history. Recheck user type audience and department filtering on the server. Restoring a saved configuration restores its audience and displays currently accessible content.
 - `private-dashboards` uses the ordinary Dashboard menu. Keep the user audience label. Check `Dashboard/index.tsx` and `Dashboard/Dashboard/Dropdown`. Test editing, the shared badge and the personal actions menu. Check the user and active user type in the dashboard controller before revising visibility advice.
 
@@ -383,9 +383,110 @@ Some figures show a related control from an existing handbook. Check the
 caption before replacing them. Recheck the Certifications placeholder and
 the incomplete Forum controls when those screens change.
 
+## Goal-driven tutorials
+
+The [tutorial plan](planning/goal-driven-tutorials.html) records the 30 December
+2026 investigation, fourteen worked examples and nine proposed scenarios. Open
+it locally with the documentation preview running on port 1387. The plan
+separates checks in the Norwegian web app from examples reproduced in both
+languages with fictional data. Priorities reflect editorial judgment.
+
+The first examples use the existing handbook chapters
+`activity-follow-up/status-activities`, `case-handling/archive` and
+`reports-guide/action-review`. Setting `tutorial: true` in both editions
+also lists a chapter under Tutorials and Opplæring. The two directories,
+navigation, Updated badge and return link read that field. Use the existing
+chapter URL for links and search. Preserve the creation date when expanding a
+chapter and record the new modification and review dates.
+
+For the next example, start with a question a reader would ask during a task.
+Show one worked case, one decision that changes the result, how to recover
+and the evidence the reader should see. Capture the full window at the
+decision and the result with matching fictional data in both languages.
+Compare the same role and department before changing one condition.
+
+The first pass reached the selection controls in Demokommune without saving.
+Local checks reproduced three completed inspections out of four, the two
+archive dates and the two selected repairs in an unsaved review. Future
+checks can cover the fourth submission and resulting percentage, a real
+handover between two fictional departments and the saved review timeline
+in an isolated example. Recheck the date defaults, date field used for
+selection and role-specific controls when the product changes.
+
+The paired tutorials `user-types/create` and `permissions/restrict-deviations`
+use Deviation team / Avviksteam and Restricted deviations / Skjermede avvik.
+On 30 December 2026 the Norwegian Playwriter check reached the new type,
+custom permission editor and both form selectors without saving. The local
+screens show three system roles, then a fourth custom role. Compare the upper
+and lower sections in `form-roles.png` and `entry-only.png` in both languages.
+Recheck `resolveFormEntryCaseRoleIds`, `initialCaseRoleIds`,
+`roleIdValidations.kt`, `MessageEntryAccess.kt` and `CaseReadAccess.kt` if
+defaults or routing change. The two-handler check is a procedure for the
+reader. Saved access was not tested in Demokommune. Compare a newly routed
+case with an ordinary case in the same department, including the archive,
+original message and direct case link. Keep reporter and sharing exceptions
+separate from handler access.
+
+The form handbook keeps its `incident-forms` URL and covers quality checks
+and incidents. For `workshop-quality` and `health-safety-deviation`, compare
+Layout, the field settings and Dependencies → Fields. The 30 December 2026
+Playwriter check opened the Norwegian layout and dependency controls.
+In both languages the local form previews used fictional records. Recheck
+Passed → Rework required and Unsafe condition → Near miss. Each second
+answer should reveal a mandatory text field. Try registration with that field
+empty and again after filling it in, then change the answer back. Check the
+preview confirmation and keep full-window screenshots under `garage-*` and
+`hse-*`. Recheck template resets, options, visibility and preview validation
+in `FormsNewStateController`. No live forms, groups, tasks or reports were
+saved. Preview cannot confirm case routing, notifications or generated tasks.
+
+The four role tutorials link `user-type-dashboards/employee` and
+`user-type-dashboards/leader` to daily tasks and department follow-up.
+Keep the leader's one response out of two on 15 December consistent with
+the two-date example in `activity-follow-up/status-activities`. For
+`user-types/document-editor`, check IDs 14, 7, 12, 10600, 234, 163 and 123
+against the role picker and permission reference. Publication is a separate
+decision. In `user-type-dashboards/document-editor`, Alex edits Stair inspection
+and is the revision contact for Evacuation plan. Verify the Editors field,
+the case deadline and the next revision date independently. The editor filter
+is Kun meg in Norwegian and the revision filter is Bare mine. The user type
+and dashboard entry points were inspected through Playwriter. The screenshots
+show fictional data in the local QM+ build. No live role assignment, workflow
+transition or publication was tested.
+
+## Reading Lists guide
+
+The bilingual `reading-lists` handbook has 13 reference chapters and three
+tutorials. North School assigns two procedures to Alex and Sam on 5 January
+2027 with seven calendar days to complete them. The employee handbook is
+optional. The 14 January report has three confirmations out of four and one
+of two people complete. Sam opened the second procedure without confirming.
+Compare the same dates, titles and assignments in both languages.
+
+Reviewed 2026-12-30 against QM+ checkout `b62ab8a510`. Playwriter showed the
+Norwegian administration, creation dialog, status report and empty personal
+reading view after activation in Demokommune. The tenant feature remains
+experimental in source. The operator requested coverage for enabled tenants.
+Check `Services/ReadingLists`, both dashboard component pickers, the role
+categories and `ReadingPolicy.kt` when revising. The administration review tab
+is hidden in this version. Use individual simulations to verify audience rules
+and document access. The dashboard component preview uses the current reader.
+
+The 33 full-window images per language use the isolated local QM+ web client
+and fictional responses. The examples demonstrate draft editing, confirmation,
+status and a reminder preview. Live publication, delivery, exports, access
+enforcement and scheduling were not exercised. Check links from the role
+reference, group and document guides and both shared dashboard tutorials.
+Verify IDs 11100–11107, the Reading Lists feature filter and scope badges.
+Compare the role picker with `ReadingAccessPolicy.own` and `canConfirmOwn`
+each time. The current personal reader uses the signed-in identity and
+impersonation checks independently of entries 11101 and 11102. Check
+`ReadingListService.publish` for reminder permissions and `ReadingMaintenance`
+for export checks.
+
 ## Shared handbook conventions
 
-All 34 guides use Hugo type and layout `handbook`. The section folder name maps
+All 35 guides use Hugo type and layout `handbook`. The section folder name maps
 to its screenshot folder. The section sets `first_chapter` to the destination
 of its primary button. Its groups are ordered from zero. The image hook, CSS,
 metadata and table of contents are shared, so check every guide after a
@@ -404,7 +505,7 @@ Use the color variables in `assets/css/docs.css` for both themes.
 - The sidebar, mobile menu and directory use `layouts/partials/ui/guide-badge.html` to mark handbook sections and the rebuilt system permissions reference as Updated or Oppdatert. New handbooks inherit this automatically. Small edits to earlier articles leave them unmarked.
 - Use `data/labels.yaml` for shorter titles of earlier guides and `data/topics.yaml` for home page topics. Quote the key `"no"` so it stays a language code in YAML.
 - Use the line icons in `data/icons.yaml`. The image viewer, page contents highlighting and navigation drawer are handled in `assets/js/app.js`.
-- Search uses the current language's documentation pages. The handbook title and optional localized `search_terms` on its landing page take priority for exact matches. Rebuild the site or restart your local preview after editing the search template or index data.
+- Search uses the current language's documentation pages. Handbook titles, tutorial titles and tutorial menu labels take priority for exact matches, along with their localized `search_terms`. Rebuild the site or restart your local preview after editing the search template or index data.
 
 ### Maintain the page metadata
 

@@ -3,8 +3,8 @@ title: "Opprett og vedlikehold en egendefinert tillatelse"
 linkTitle: "Egendefinerte tillatelser"
 description: "Gi rollen et navn, velg hvor den er synlig og sjekk hvor den er brukt før du endrer status."
 date: 2026-12-29
-lastmod: 2026-12-29
-last_reviewed: "2026-12-29"
+lastmod: "2026-12-30"
+last_reviewed: "2026-12-30"
 tags: ["Tillatelser","Egendefinerte tillatelser","Administrasjon"]
 preview_image: "new-role.png"
 weight: 2
@@ -23,6 +23,8 @@ group: 0
 ## Ta rollen i bruk {#use}
 
 Når rollen er opprettet, kan du tildele den. Legg den til på [brukertypen Rapportleser](../../user-types/permissions/) eller [i en brukerprofil](../../users/access/#direct). Velg deretter samme rolle i tillatelsene for innholdet det gjelder, for eksempel et skjema. Kontroller tildelingen og innholdet hver for seg.
+
+For å styre tilgangen til avvik kan du [velge rollen på et skjema og gi den til et team](../restrict-deviations/). Skjemaet og nye meldinger har egne innstillinger.
 
 ![Listen over egendefinerte tillatelser med rollen Månedsrapporter og infoikon](custom.png "Åpne raden for å redigere. Bruk infoikonet for å se tilknytningene.")
 

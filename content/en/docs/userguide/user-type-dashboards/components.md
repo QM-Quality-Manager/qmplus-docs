@@ -1,10 +1,10 @@
 ---
 title: "Choose a dashboard component"
-linkTitle: "All 20 components"
+linkTitle: "All 21 components"
 description: "Find the right component for a task. Each link takes you to its settings, an example and what to check."
 date: 2026-12-29
-lastmod: 2026-12-29
-last_reviewed: "2026-12-29"
+lastmod: "2026-12-30"
+last_reviewed: "2026-12-30"
 tags: ["User type dashboards","Components","Dashboards"]
 preview_image: "picker.png"
 weight: 3
@@ -36,6 +36,7 @@ Use this catalog for both **user type** and [private dashboards](../../private-d
 | [Favorite documents](../revisions/#favorites) | Open my starred documents |
 | [Inline document viewer](../documents/#inline) | Read one document on the dashboard |
 | [Create message](../actions/#message) | Start a form for a new message |
+| [Reading lists](../../reading-lists/dashboard/) | Show the reader’s assignments from all lists or one published list. QM+ must enable Reading Lists. |
 | [Wiki](../documents/#wiki) | Browse a wiki from its start page |
 
 ## Read the picker {#picker}

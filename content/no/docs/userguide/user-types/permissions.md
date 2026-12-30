@@ -3,8 +3,8 @@ title: "Velg felles tillatelser og dashbord"
 linkTitle: "Felles tillatelser"
 description: "Legg til en rolle på brukertypen, se hvem som arver den og finn ut hvordan endringer på dashbordet lagres."
 date: 2026-12-29
-lastmod: 2026-12-29
-last_reviewed: "2026-12-29"
+lastmod: "2026-12-30"
+last_reviewed: "2026-12-30"
 tags: ["Brukertyper","Dashbord","Administrasjon"]
 preview_image: "new-type.png"
 weight: 2
@@ -28,4 +28,4 @@ Endrer du den felles brukertypen, berører det alle som bruker den. Trenger Alex
 
 Åpne en lagret brukertype igjen for å se **Dashboards**. Velg dashbordet du vil tilpasse. Lagre innstillingene for dashbordet og komponentene i hvert sitt redigeringsvindu. Oppsettet lagres automatisk når du flytter eller endrer størrelsen på en komponent. Gå tilbake til **Oversikt** eller **Finkornede tillatelser** for å lagre selve brukertypen.
 
-[Lag et felles dashbord](../../user-type-dashboards/) eller [sammenlign alle 20 komponentene](../../user-type-dashboards/components/).
+[Lag et felles dashbord](../../user-type-dashboards/) eller [sammenlign alle 21 komponentene](../../user-type-dashboards/components/).

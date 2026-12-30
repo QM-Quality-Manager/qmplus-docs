@@ -3,8 +3,8 @@ title: "Add document links, folders or a wiki"
 linkTitle: "Add components"
 description: "Build two sets of handpicked links or use a folder, a query, an embedded document or a wiki."
 date: 2026-12-29
-lastmod: 2026-12-29
-last_reviewed: "2026-12-29"
+lastmod: "2026-12-30"
+last_reviewed: "2026-12-30"
 tags: ["Document dashboards","Components","Dashboards"]
 preview_image: "doc-organize.png"
 weight: 2
@@ -15,13 +15,14 @@ group: 0
 
 Open **Layout → Add component**. Select a type to read its settings, then choose **Add**. Use the links below for detailed options in the component guide.
 
-![Document picker with the five available component types](doc-pick.png "File Folder follows the library. Static structure gives you control over each link.")
+![Document picker with five component types](doc-pick.png "File Folder follows the library. Static structure gives you control over each link.")
 
 | Choose | When to use it |
 | --- | --- |
 | [File Folder](../../user-type-dashboards/documents/#folder) | Pick a folder to follow its contents. Choose inherited documents, empty folders and nested levels. |
 | [Static structure](../../user-type-dashboards/documents/#structure) | Bring together a small number of links from different locations in reading order. |
 | [List](../../user-type-dashboards/documents/#list) | Save a search, for example procedures changed this month, sorted newest first. |
+| [Reading lists](../../reading-lists/dashboard/) | Show the reader’s assignments from all lists or one published list. QM+ must enable Reading Lists. |
 | [Wiki](../../user-type-dashboards/documents/#wiki) | Select a wiki for readers to browse. QM+ must enable the Wiki module for your organisation. |
 | [Inline document viewer](../../user-type-dashboards/documents/#inline) | Select a single document to read directly, such as an evacuation plan. |
 

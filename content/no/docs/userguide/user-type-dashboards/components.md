@@ -1,10 +1,10 @@
 ---
 title: "Velg en dashbordkomponent"
-linkTitle: "Alle 20 komponentene"
+linkTitle: "Alle 21 komponentene"
 description: "Finn riktig komponent for oppgaven. Hver lenke viser innstillinger, et eksempel og hva du bør kontrollere."
 date: 2026-12-29
-lastmod: 2026-12-29
-last_reviewed: "2026-12-29"
+lastmod: "2026-12-30"
+last_reviewed: "2026-12-30"
 tags: ["Dashbord for brukertyper","Komponenter","Dashbord"]
 preview_image: "picker.png"
 weight: 3
@@ -36,6 +36,7 @@ Bruk denne oversikten for både **brukertypedashbord** og [private dashbord](../
 | [Favoritt dokumenter](../revisions/#favorites) | Åpne dokumenter jeg har stjernemerket |
 | [Vis dokument](../documents/#inline) | Les ett dokument på dashbordet |
 | [Opprett melding](../actions/#message) | Åpne et skjema for en ny melding |
+| [Leselister](../../reading-lists/dashboard/) | Vis leserens egne tildelinger fra alle lister eller én publisert liste. QM+ må aktivere Leselister. |
 | [Wiki](../documents/#wiki) | Bla i en wiki fra startsiden |
 
 ## Bruk komponentlisten {#picker}

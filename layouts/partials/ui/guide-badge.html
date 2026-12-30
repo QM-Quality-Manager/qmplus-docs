@@ -1,3 +1,3 @@
-{{- if or (and .IsSection (eq .Type "handbook")) .Params.permission_reference -}}
+{{- if or (and .IsSection (eq .Type "handbook")) .Params.permission_reference .Params.tutorial -}}
   <span class="guide-badge">{{ if eq .Lang "no" }}Oppdatert{{ else }}Updated{{ end }}</span>
 {{- end -}}

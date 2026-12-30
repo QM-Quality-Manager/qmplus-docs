@@ -29,6 +29,13 @@
       {{ end }}
       {{ range .Pages.ByTitle }}{{ if not (in $listed .RelPermalink) }}{{ partial "ui/row.html" . }}{{ end }}{{ end }}
     {{ else }}
+      {{ if eq . (.Site.GetPage "docs/tutorials") }}
+        {{ with where (.Site.GetPage "docs/userguide").RegularPagesRecursive.ByTitle "Params.tutorial" true }}
+          <h2>{{ if $no }}Praktiske eksempler{{ else }}Worked examples{{ end }}</h2>
+          <div class="guide-list">{{ range . }}{{ partial "ui/row.html" . }}{{ end }}</div>
+          <h2>{{ if $no }}Flere oppgaver{{ else }}More tutorials{{ end }}</h2>
+        {{ end }}
+      {{ end }}
       <div class="guide-list">{{ range .Pages.ByWeight }}{{ partial "ui/row.html" . }}{{ end }}</div>
     {{ end }}
   </div>

@@ -11,8 +11,8 @@ flow: ["Velg type","Medlemmer","Administratorer","Bruk gruppen"]
 search_terms: ["Grupper","Gruppe","Brukergruppe","Opprett brukergruppe","Administrer grupper","Gruppeadministratorer","Gruppebegrensninger","Tillatte brukergrupper","Mappetilgang","Gruppemedlemskap"]
 hub: "people"
 date: 2026-12-29
-lastmod: 2026-12-29
-last_reviewed: "2026-12-29"
+lastmod: "2026-12-30"
+last_reviewed: "2026-12-30"
 tags: ["Brukergrupper","Administrasjon","Medlemskap"]
 preview_image: "list.png"
 weight: 565
@@ -32,3 +32,5 @@ En skole vil gi en liten gruppe tilgang til HMS-rutinene. Samtidig skal alle HMS
 | [Dokumentdashbord, søk eller direkte lenke](access/#placements) | De samme mappekravene gjelder overalt der dokumentet vises. |
 
 En **brukergruppe** samler personer. En [brukertype](../user-types/) gir personer felles tillatelser og innstillinger. Når du legger noen til i en gruppe, beholder de brukertypen og systemtillatelsene sine.
+
+Bruk en [gruppe i en leseliste](../reading-lists/readers/#access) for å velge lesere eller begrense tilgangen til en seksjon.

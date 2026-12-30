@@ -6,13 +6,15 @@ weight: 4
 group: 1
 tags: ["Build an incident form", "Forms", "Configure a field"]
 date: "2026-12-29"
-lastmod: "2026-12-29"
-last_reviewed: "2026-12-29"
+lastmod: "2026-12-30"
+last_reviewed: "2026-12-30"
 preview_image: "overview.png"
 audience: "admin"
 ---
 
 [Open Forms in QM+](https://qmplus.app/module/admin/forms-hub/forms).
+
+Try a worked example. [Ask for a correction after a workshop check](../workshop-quality/#condition) or [ask about possible consequences after a near miss](../health-safety-deviation/#condition).
 
 ## Configure a field {#steps}
 

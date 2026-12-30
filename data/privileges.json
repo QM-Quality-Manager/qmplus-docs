@@ -88,6 +88,10 @@
       "en": "Provisioning",
       "no": "Provisjonering"
     },
+    "READING_LISTS": {
+      "en": "Reading Lists",
+      "no": "Leselister"
+    },
     "ROUTINE": {
       "en": "Routines",
       "no": "Rutiner"
@@ -102,6 +106,140 @@
     }
   },
   "groups": [
+    {
+      "key": "reading-lists",
+      "label": {
+        "en": "Reading Lists",
+        "no": "Leselister"
+      },
+      "roles": [
+        {
+          "id": "11100",
+          "key": "MENU_ADMIN_READING_LISTS",
+          "label": {
+            "en": "Access Reading Lists administration",
+            "no": "Tilgang til administrasjon av leselister"
+          },
+          "effect": {
+            "en": "Opens Reading lists in Admin. A leader also needs Manage for lists or View reading status for reports.",
+            "no": "Åpner Leselister i administrasjonen. Lederen trenger også rett til å administrere lister eller se lesestatus."
+          },
+          "features": [
+            "READING_LISTS"
+          ]
+        },
+        {
+          "id": "11101",
+          "key": "READING_LIST_VIEW_OWN",
+          "label": {
+            "en": "View own reading assignments",
+            "no": "Se egne leseoppgaver"
+          },
+          "effect": {
+            "en": "Listed for personal reading. In this version, signed-in readers see their own accessible assignments regardless of this selection.",
+            "no": "Oppført for personlig lesing. I denne versjonen ser innloggede lesere egne tilgjengelige oppgaver uavhengig av dette valget."
+          },
+          "features": [
+            "READING_LISTS"
+          ]
+        },
+        {
+          "id": "11102",
+          "key": "READING_LIST_CONFIRM_OWN",
+          "label": {
+            "en": "Confirm own reading",
+            "no": "Bekreft egen lesing"
+          },
+          "effect": {
+            "en": "Listed for personal confirmation. The reader confirms in their own session. This selection cannot enable confirmation on another person’s behalf or disable a reader’s own confirmation.",
+            "no": "Oppført for personlig bekreftelse. Leseren bekrefter selv. Valget gir ingen rett til å bekrefte for andre og slår heller ikke av leserens egen bekreftelse."
+          },
+          "features": [
+            "READING_LISTS"
+          ]
+        },
+        {
+          "id": "11103",
+          "key": "READING_LIST_MANAGE",
+          "label": {
+            "en": "Manage reading lists and sections",
+            "no": "Administrer leselister og seksjoner"
+          },
+          "effect": {
+            "en": "Create and edit drafts, sections and reader rules within scope. Publishing requires 11104.",
+            "no": "Opprett og rediger utkast, seksjoner og mottakerregler innenfor tildelt område. Publisering krever 11104."
+          },
+          "features": [
+            "READING_LISTS"
+          ],
+          "scope": "DEPARTMENT_AND_CHILDREN"
+        },
+        {
+          "id": "11104",
+          "key": "READING_LIST_PUBLISH",
+          "label": {
+            "en": "Publish reading lists",
+            "no": "Publiser leselister"
+          },
+          "effect": {
+            "en": "Publish the saved list within scope. A leader who edits and publishes needs both 11103 and 11104.",
+            "no": "Publiser den lagrede listen innenfor tildelt område. En leder som redigerer og publiserer, trenger både 11103 og 11104."
+          },
+          "features": [
+            "READING_LISTS"
+          ],
+          "scope": "DEPARTMENT_AND_CHILDREN"
+        },
+        {
+          "id": "11105",
+          "key": "READING_LIST_REPORT",
+          "label": {
+            "en": "View reading status",
+            "no": "Se lesestatus"
+          },
+          "effect": {
+            "en": "View completion, overdue assignments and individual details for the departments covered by this permission.",
+            "no": "Se fullføring, forfalte lesekrav og detaljer for enkeltpersoner i avdelingene tillatelsen omfatter."
+          },
+          "features": [
+            "READING_LISTS"
+          ],
+          "scope": "DEPARTMENT_AND_CHILDREN"
+        },
+        {
+          "id": "11106",
+          "key": "READING_LIST_EXPORT",
+          "label": {
+            "en": "Export reading evidence",
+            "no": "Eksporter lesebekreftelser"
+          },
+          "effect": {
+            "en": "Export reading evidence to CSV for the permitted scope. Check the report filters and 11105.",
+            "no": "Eksporter lesebekreftelser til CSV for tillatte avdelinger. Sjekk rapportfiltrene og 11105."
+          },
+          "features": [
+            "READING_LISTS"
+          ],
+          "scope": "DEPARTMENT_AND_CHILDREN"
+        },
+        {
+          "id": "11107",
+          "key": "READING_LIST_REMIND",
+          "label": {
+            "en": "Send reading reminders",
+            "no": "Send lesepåminnelser"
+          },
+          "effect": {
+            "en": "Use with 11105 for manual or scheduled reader reminders. Owner reminders use 11103 and 11107.",
+            "no": "Bruk sammen med 11105 for manuelle eller planlagte påminnelser til lesere. Påminnelser til eiere bruker 11103 og 11107."
+          },
+          "features": [
+            "READING_LISTS"
+          ],
+          "scope": "DEPARTMENT_AND_CHILDREN"
+        }
+      ]
+    },
     {
       "key": "menu-access",
       "label": {

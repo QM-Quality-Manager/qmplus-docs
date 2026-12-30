@@ -3,8 +3,8 @@ title: "Set up editor and owner queues"
 linkTitle: "Editors and owners"
 description: "Choose whose documents to show, which columns people need and when to flag work for follow-up."
 date: 2026-12-29
-lastmod: 2026-12-29
-last_reviewed: "2026-12-29"
+lastmod: "2026-12-30"
+last_reviewed: "2026-12-30"
 tags: ["User type dashboards","Documents","Dashboards"]
 preview_image: "owner.png"
 weight: 9
@@ -12,6 +12,8 @@ group: 1
 ---
 
 ## Document editors {#editors}
+
+[Build Editorial desk](../document-editor/) to see the editing queue and scheduled revisions together.
 
 Choose **Document editors** to track document cases by assigned editor. For *My editorial queue*, choose **Only me**. To coordinate a group, choose **Selected editors** and pick the people, or **All editors** for all matching cases you can access.
 

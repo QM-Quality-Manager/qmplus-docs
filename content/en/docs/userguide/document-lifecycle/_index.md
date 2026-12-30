@@ -16,10 +16,12 @@ weight: 624
 hub: "everyday"
 icon: "book"
 date: "2026-12-29"
-lastmod: "2026-12-29"
-last_reviewed: "2026-12-29"
+lastmod: "2026-12-30"
+last_reviewed: "2026-12-30"
 preview_image: "overview.png"
 audience: "user"
 ---
 
 To carry out an inspection, [find the published procedure](read/). To change it, start from the [working version](author/). The example follows *Stair inspection* through a hearing and a new publication.
+
+To ask staff to confirm that they read a published procedure, [create a reading list](../reading-lists/build-list/).

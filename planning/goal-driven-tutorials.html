@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>QM+ · Tutorial plan</title>
+<style>
+:root{color-scheme:light dark;--paper:#f6f8fa;--surface:#fff;--ink:#152437;--secondary:#4b5c6e;--accent:#075d62;--wash:#e1f4ef;--border:#dce4e9;--blue:#184fc0}
+@media(prefers-color-scheme:dark){:root{--paper:#101821;--surface:#19242e;--ink:#f3f6f8;--secondary:#b1bfcb;--accent:#96e9dc;--wash:#10433e;--border:#374657;--blue:#93c4ff}}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);background:var(--paper);font:16px/1.58 system-ui,sans-serif}
+main,header>div{max-width:1072px;padding:0 24px;margin:auto}
+header{background:var(--surface);border-bottom:1px solid var(--border)}
+header>div,nav,.links{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center}
+header>div{padding-block:18px;justify-content:space-between}header b{font-size:18px;letter-spacing:-.4px}small,.muted,p,dd{color:var(--secondary)}
+a{color:var(--blue);text-decoration-thickness:1px;text-underline-offset:4px}a:hover{text-decoration-thickness:2px}
+h1,h2,h3,p,dd,dl{margin:0}
+h1{font-size:clamp(34px,5vw,56px);line-height:1.04;letter-spacing:-.05em;max-width:800px}
+h2{font-size:clamp(23px,3vw,30px);letter-spacing:-.035em;margin:40px 0 8px;line-height:1.24}
+h3{font-size:20px;line-height:1.35;letter-spacing:-.025em}
+.intro{padding:42px 0 18px}.intro>p{font-size:18px;max-width:795px;margin:18px 0}.eyebrow,dt{color:var(--accent);font-weight:680}
+.eyebrow{font-size:12px;text-transform:uppercase;letter-spacing:.1em;display:block;margin-bottom:12px}nav{font-size:14px;font-weight:600}
+section{scroll-margin:20px}
+article,.note{border:1px solid var(--border);border-radius:14px;background:var(--surface);margin-top:16px;padding:22px}
+article{display:grid;grid-template-columns:30% 1fr;gap:30px}
+article .muted{margin:8px 0 14px;font-size:15px}.role{display:inline-block;font-size:13px;border-radius:6px;padding:3px 8px;background:var(--wash);color:var(--accent);font-weight:600}
+dl{display:grid;grid-template-columns:95px 1fr;gap:10px 12px;font-size:15px}
+.links{border-top:1px solid var(--border);padding-top:14px;margin-top:18px;font-size:14px}
+.note p+p,.note li+li{margin-top:10px}ul{padding-left:22px;margin-bottom:0}
+.note strong{color:var(--ink)}details{margin-top:16px}summary{cursor:pointer;color:var(--accent);font-weight:660}
+code{overflow-wrap:anywhere;font-size:13px}footer{margin:36px 0 52px;font-size:14px}
+@media(max-width:700px){main,header>div{padding-inline:16px}article{display:block;padding:18px}dl{display:block;margin-top:16px}dt{margin:11px 0 2px}.intro{padding-top:24px}.note{padding:18px}}
+@media print{body{background:white;color:black;font-size:11pt}nav{display:none}article,.note{break-inside:avoid}h2{break-after:avoid}}
+</style>
+</head>
+<body>
+<header id="top"><div><b>QM+ &nbsp; / &nbsp; Documentation planning</b><small>Demokommune &nbsp;·&nbsp; 30 December 2026</small></div></header>
+<main>
+<div class="intro">
+<span class="eyebrow">Editorial review &nbsp; / &nbsp; English + Bokmål</span>
+<h1>What is the reader trying to do?</h1>
+<p>Fourteen worked tutorials are ready to try. Nine more start with a specific problem and end with something the reader can check. The proposed order reflects the cost of a wrong decision and how much we could verify in the app.</p>
+<nav><a href="#ready">Try the examples</a><a href="#cases">Case follow-up</a><a href="#documents">Document control</a><a href="#more">More scenarios</a><a href="#research">Gather evidence</a></nav>
+</div>
+<aside class="note"><p><strong>Suggested first test.</strong> Give a colleague the 75% example. Ask who needs a reminder and for which day. If they can answer using the table, try the same task after changing the date range. Record the first point where they hesitate.</p>
+<p><strong>Review locally.</strong> Open <a href="http://127.0.0.1:1387/docs/tutorials/">Tutorials</a> or <a lang="nb" href="http://127.0.0.1:1387/no/docs/tutorials/">Opplæring</a>. Each worked example lives in its original handbook. Later items link to the current starting chapter.</p></aside>
+<section id="ready"><h2>Ready to try</h2><p>The screenshots use fictional records in the local QM+ build. No roles, messages, assignments or reviews were submitted in Demokommune.</p>
+<article id="task-01">
+<div><span class="eyebrow">01 &nbsp; / &nbsp; Worked example</span><h3>Who needs a reminder?</h3>
+<p class="muted" lang="nb">Hvem trenger en påminnelse?</p><span class="role">Activity organiser</span></div>
+<div><dl><dt>Situation</dt><dd>Two participants, two Tuesdays, one missing form. The manager sees 75%.</dd>
+<dt>Decisions</dt><dd>Read By Activity, expand the participant and compare the dated entry with the task inside it. Check which person a search has retained.</dd>
+<dt>Finish</dt><dd>The 8 December form exists. The 15 December form is still pending and its occurrence is overdue. The follow-up can name Sam, the date and the missing form.</dd>
+<dt>Evidence</dt><dd>Live tabs began at 360 days for By User and 90 for the other two. The local example reproduced three completed assignments out of four. Recheck the return to 100% after submission in a test scenario.</dd></dl>
+<div class="links"><a href="http://127.0.0.1:1387/docs/userguide/activity-follow-up/status-activities/">Tutorial · EN</a><a href="http://127.0.0.1:1387/no/docs/userguide/activity-follow-up/status-activities/">Tutorial · NO</a><a href="http://127.0.0.1:1387/images/activity-follow-up/en/overdue.png">Full screenshot · EN</a><a href="http://127.0.0.1:1387/images/activity-follow-up/no/overdue.png">Full screenshot · NO</a></div></div>
+</article>
+<article id="task-02">
+<div><span class="eyebrow">02 &nbsp; / &nbsp; Worked example</span><h3>Where did the handrail report go?</h3>
+<p class="muted" lang="nb">Hvor ble det av meldingen om rekkverket?</p><span class="role">Reporter and handler</span></div>
+<div><dl><dt>Situation</dt><dd>A teacher noticed the problem on Thursday, submitted it on Friday and heard that Facilities took over.</dd>
+<dt>Decisions</dt><dd>Compare Incident on with Registered on. Replace the first filter before trying the second. Compare Message Department and Case Department independently.</dd>
+<dt>Finish</dt><dd>The reporter can identify the original record and distinguish it from the repair. Ask the handler to confirm the reference before considering another report.</dd>
+<dt>Evidence</dt><dd>Live Messages offered 13 filters. Actions offered seven. The local example shows the date controls and two dated records. Still to test with a second role after an actual departmental transfer.</dd></dl>
+<div class="links"><a href="http://127.0.0.1:1387/docs/userguide/case-handling/archive/">Tutorial · EN</a><a href="http://127.0.0.1:1387/no/docs/userguide/case-handling/archive/">Tutorial · NO</a><a href="http://127.0.0.1:1387/images/case-handling/en/incident-date.png">Full screenshot · EN</a><a href="http://127.0.0.1:1387/images/case-handling/no/incident-date.png">Full screenshot · NO</a></div></div>
+</article>
+<article id="task-03">
+<div><span class="eyebrow">03 &nbsp; / &nbsp; Worked example</span><h3>Which two repairs belong in the meeting?</h3>
+<p class="muted" lang="nb">Hvilke to tiltak skal med i møtet?</p><span class="role">Team lead</span></div>
+<div><dl><dt>Situation</dt><dd>The handrail was reported last month. The emergency exit was reported this month. Both need a decision on Friday.</dd>
+<dt>Decisions</dt><dd>Choose individual actions for a fixed agenda. Compare that choice with a registration period for a monthly intake report.</dd>
+<dt>Finish</dt><dd>The draft lists actions 201 and 204. The meeting can record evidence, owner and next date for each repair.</dd>
+<dt>Evidence</dt><dd>Verified both selection modes and opened the live picker. Attached both fictional records locally. The saved timeline is described from source. Reopen and verify it after a local save.</dd></dl>
+<div class="links"><a href="http://127.0.0.1:1387/docs/userguide/reports-guide/action-review/">Tutorial · EN</a><a href="http://127.0.0.1:1387/no/docs/userguide/reports-guide/action-review/">Tutorial · NO</a><a href="http://127.0.0.1:1387/images/reports-guide/en/select-repairs.png">Full screenshot · EN</a><a href="http://127.0.0.1:1387/images/reports-guide/no/select-repairs.png">Full screenshot · NO</a></div></div>
+</article>
+<article id="create-user-type">
+<div><span class="eyebrow">04 &nbsp; / &nbsp; Worked example</span><h3>Create a user type for a deviation team</h3>
+<p class="muted" lang="nb">Opprett en brukertype for avviksteamet</p><span class="role">Administrator</span></div>
+<div><dl><dt>Situation</dt><dd>Sam and two colleagues need the same starting page and handling permissions in one department.</dd>
+<dt>Decisions</dt><dd>Choose Home, archive access and processing independently. Decide separately whether the team should close cases. Save the picker, type and assignment.</dd>
+<dt>Finish</dt><dd>Sam opens Home and an ordinary case in the selected department. If a form filter is in use, try a case beyond its scope too.</dd>
+<dt>Evidence</dt><dd>Inspected the new type and picker in Demokommune. The local example selected three system permissions. Verify the saved assignment with an ordinary user.</dd></dl>
+<div class="links"><a href="http://127.0.0.1:1387/docs/userguide/user-types/create/">Tutorial · EN</a><a href="http://127.0.0.1:1387/no/docs/userguide/user-types/create/">Tutorial · NO</a><a href="http://127.0.0.1:1387/images/user-types/en/system.png">Full screenshot · EN</a><a href="http://127.0.0.1:1387/images/user-types/no/system.png">Full screenshot · NO</a></div></div>
+</article>
+<article id="restrict-deviations">
+<div><span class="eyebrow">05 &nbsp; / &nbsp; Worked example</span><h3>Who should see a new deviation?</h3>
+<p class="muted" lang="nb">Hvem skal få se et nytt avvik?</p><span class="role">Administrator</span></div>
+<div><dl><dt>Situation</dt><dd>Sam and Alex can handle ordinary messages. Only Sam should be able to open the restricted case.</dd>
+<dt>Decisions</dt><dd>Decide who can submit. Compare the upper form role with the lower creation role. Assign the same custom role to the team type and check the matching rule.</dd>
+<dt>Finish</dt><dd>Both handlers can open the control case. Check that only Sam can open the new restricted case. Test the message, archive and case link separately.</dd>
+<dt>Evidence</dt><dd>Inspected both form pickers and the role editor live. Reproduced both settings locally. The two-handler check is a test procedure. No tenant roles or records were changed.</dd></dl>
+<div class="links"><a href="http://127.0.0.1:1387/docs/userguide/permissions/restrict-deviations/">Tutorial · EN</a><a href="http://127.0.0.1:1387/no/docs/userguide/permissions/restrict-deviations/">Tutorial · NO</a><a href="http://127.0.0.1:1387/images/permissions/en/form-roles.png">Full screenshot · EN</a><a href="http://127.0.0.1:1387/images/permissions/no/form-roles.png">Full screenshot · NO</a></div></div>
+</article>
+<article id="workshop-quality">
+<div><span class="eyebrow">06 &nbsp; / &nbsp; Worked example</span><h3>Build a final check for a vehicle repair shop</h3>
+<p class="muted" lang="nb">Lag en sluttkontroll for bilverkstedet</p><span class="role">Form designer</span></div>
+<div><dl><dt>Situation</dt><dd>The lock was replaced on order WO-4821. The test record is missing.</dd>
+<dt>Decisions</dt><dd>Use distinct single-choice groups for the two checks and the overall result. Require a correction note when the inspector selects Rework required.</dd>
+<dt>Finish</dt><dd>Both a passed check and a complete rework report validate. A blank correction blocks validation only in the rework example. Test any supervisor task separately.</dd>
+<dt>Evidence</dt><dd>Inspected Layout and Dependencies through Playwriter. Verified the answer change, required note and successful preview in both languages with fictional data.</dd></dl>
+<div class="links"><a href="http://127.0.0.1:1387/docs/userguide/incident-forms/workshop-quality/">Tutorial · EN</a><a href="http://127.0.0.1:1387/no/docs/userguide/incident-forms/workshop-quality/">Tutorial · NO</a><a href="http://127.0.0.1:1387/images/incident-forms/en/garage-rework.png">Full screenshot · EN</a><a href="http://127.0.0.1:1387/images/incident-forms/no/garage-rework.png">Full screenshot · NO</a></div></div>
+</article>
+<article id="health-safety-deviation">
+<div><span class="eyebrow">07 &nbsp; / &nbsp; Worked example</span><h3>Build a health and safety deviation form</h3>
+<p class="muted" lang="nb">Lag et skjema for HMS-avvik</p><span class="role">Form designer</span></div>
+<div><dl><dt>Situation</dt><dd>A box protrudes over an aisle. In the second example a box falls just after someone walks past.</dd>
+<dt>Decisions</dt><dd>Ask for the actual event every time and the possible consequence for a near miss. Separate access for reporting from access for handling.</dd>
+<dt>Finish</dt><dd>Compare both reports in preview. An unsafe condition can validate without a photo. A near miss requires a potential consequence in this example.</dd>
+<dt>Evidence</dt><dd>Checked both selections, an empty required answer and corrected preview locally in English and Bokmål. Routing and notifications need a saved test case.</dd></dl>
+<div class="links"><a href="http://127.0.0.1:1387/docs/userguide/incident-forms/health-safety-deviation/">Tutorial · EN</a><a href="http://127.0.0.1:1387/no/docs/userguide/incident-forms/health-safety-deviation/">Tutorial · NO</a><a href="http://127.0.0.1:1387/images/incident-forms/en/hse-near-miss.png">Full screenshot · EN</a><a href="http://127.0.0.1:1387/images/incident-forms/no/hse-near-miss.png">Full screenshot · NO</a></div></div>
+</article>
+<article id="employee-board">
+<div><span class="eyebrow">08 &nbsp; / &nbsp; Worked example</span><h3>Build an employee dashboard for daily work</h3>
+<p class="muted" lang="nb">Lag et dashbord for de ansattes arbeidsdag</p><span class="role">User type administrator</span></div>
+<div><dl><dt>Situation</dt><dd>Alex needs to report a hazard, find a task and open the next inspection.</dd>
+<dt>Decisions</dt><dd>Use form buttons, participant tasks and open reports with a separate agenda below.</dd>
+<dt>Finish</dt><dd>Alex can find the task and the inspection. A colleague with the same layout sees their own work.</dd>
+<dt>Evidence</dt><dd>Checked the saved type’s Dashboards tab through Playwriter. Reproduced the employee view and participant settings locally in both languages.</dd></dl>
+<div class="links"><a href="http://127.0.0.1:1387/docs/userguide/user-type-dashboards/employee/">Tutorial · EN</a><a href="http://127.0.0.1:1387/no/docs/userguide/user-type-dashboards/employee/">Tutorial · NO</a><a href="http://127.0.0.1:1387/images/user-type-dashboards/en/employee.png">Full screenshot · EN</a><a href="http://127.0.0.1:1387/images/user-type-dashboards/no/employee.png">Full screenshot · NO</a></div></div>
+</article>
+<article id="leader-board">
+<div><span class="eyebrow">09 &nbsp; / &nbsp; Worked example</span><h3>Build a team leader dashboard for department oversight</h3>
+<p class="muted" lang="nb">Lag et lederdashbord for oppfølging av avdelingen</p><span class="role">User type administrator</span></div>
+<div><dl><dt>Situation</dt><dd>The team meeting needs an overdue case, an escalation and the outstanding inspection.</dd>
+<dt>Decisions</dt><dd>Keep the deadline visible, filter escalations by update date and compare a single inspection with the two-date period.</dd>
+<dt>Finish</dt><dd>The leader can explain 50% on 15 December versus 75% across the two dates.</dd>
+<dt>Evidence</dt><dd>Checked the department and escalation queries in QM+ and rendered a dated card with one of two responses in the local build.</dd></dl>
+<div class="links"><a href="http://127.0.0.1:1387/docs/userguide/user-type-dashboards/leader/">Tutorial · EN</a><a href="http://127.0.0.1:1387/no/docs/userguide/user-type-dashboards/leader/">Tutorial · NO</a><a href="http://127.0.0.1:1387/images/user-type-dashboards/en/leader.png">Full screenshot · EN</a><a href="http://127.0.0.1:1387/images/user-type-dashboards/no/leader.png">Full screenshot · NO</a></div></div>
+</article>
+<article id="editor-type">
+<div><span class="eyebrow">10 &nbsp; / &nbsp; Worked example</span><h3>Create a document editor user type</h3>
+<p class="muted" lang="nb">Opprett en brukertype for dokumentredaktører</p><span class="role">User administrator</span></div>
+<div><dl><dt>Situation</dt><dd>Alex manages folders and edits a procedure. Another person publishes.</dd>
+<dt>Decisions</dt><dd>Select seven permissions, assign the type in a department and name Alex on the individual case.</dd>
+<dt>Finish</dt><dd>The editor can check a working copy and a reader can compare the published version.</dd>
+<dt>Evidence</dt><dd>Selected all seven system permissions in both local pickers. Checked the Editors field and permission definitions in source. Real assignments and publication were not tested.</dd></dl>
+<div class="links"><a href="http://127.0.0.1:1387/docs/userguide/user-types/document-editor/">Tutorial · EN</a><a href="http://127.0.0.1:1387/no/docs/userguide/user-types/document-editor/">Tutorial · NO</a><a href="http://127.0.0.1:1387/images/user-types/en/editor-permissions.png">Full screenshot · EN</a><a href="http://127.0.0.1:1387/images/user-types/no/editor-permissions.png">Full screenshot · NO</a></div></div>
+</article>
+<article id="editor-board">
+<div><span class="eyebrow">11 &nbsp; / &nbsp; Worked example</span><h3>Build a dashboard for document editors</h3>
+<p class="muted" lang="nb">Lag et dashbord for dokumentredaktører</p><span class="role">User type administrator</span></div>
+<div><dl><dt>Situation</dt><dd>Alex edits Stair inspection and reviews Evacuation plan. The dates and responsibilities differ.</dd>
+<dt>Decisions</dt><dd>Filter Document editors to Only me. Use Only mine for both dated revision tabs and keep the case and revision dates visible.</dd>
+<dt>Finish</dt><dd>The editor can identify the 17 December case deadline, the 19 December review and Sam’s separate 22 December responsibility.</dd>
+<dt>Evidence</dt><dd>Rendered the queue, revision settings and both document examples in English and Norwegian with fictional assignments.</dd></dl>
+<div class="links"><a href="http://127.0.0.1:1387/docs/userguide/user-type-dashboards/document-editor/">Tutorial · EN</a><a href="http://127.0.0.1:1387/no/docs/userguide/user-type-dashboards/document-editor/">Tutorial · NO</a><a href="http://127.0.0.1:1387/images/user-type-dashboards/en/editor.png">Full screenshot · EN</a><a href="http://127.0.0.1:1387/images/user-type-dashboards/no/editor.png">Full screenshot · NO</a></div></div>
+</article>
+<article id="reading-build">
+<div><span class="eyebrow">12 &nbsp; / &nbsp; Worked example</span><h3>Build a mandatory reading list for a school team</h3>
+<p class="muted" lang="nb">Lag en obligatorisk leseliste for ansatte på en skole</p><span class="role">Team leader</span></div>
+<div><dl><dt>Situation</dt><dd>Two employees need two procedures before term. The handbook is optional.</dd>
+<dt>Decisions</dt><dd>Combine the school and employee type in one rule. Compare an individual preview with the publication impact.</dd>
+<dt>Finish</dt><dd>The list has two matched readers and four expected confirmations.</dd>
+<dt>Evidence</dt><dd>Observed the creation dialog through Playwriter. Checked the builder, reader simulation and publication review with local examples.</dd></dl>
+<div class="links"><a href="http://127.0.0.1:1387/docs/userguide/reading-lists/build-list/">Tutorial · EN</a><a href="http://127.0.0.1:1387/no/docs/userguide/reading-lists/build-list/">Tutorial · NO</a><a href="http://127.0.0.1:1387/images/reading-lists/en/builder.png">Full screenshot · EN</a><a href="http://127.0.0.1:1387/images/reading-lists/no/builder.png">Full screenshot · NO</a></div></div>
+</article>
+<article id="reading-employee">
+<div><span class="eyebrow">13 &nbsp; / &nbsp; Worked example</span><h3>Build the employee dashboard and complete the reading</h3>
+<p class="muted" lang="nb">Bygg dashbordet for ansatte og fullfør lesingen</p><span class="role">Administrator and employee</span></div>
+<div><dl><dt>Situation</dt><dd>Alex needs to finish one document without searching the archive.</dd>
+<dt>Decisions</dt><dd>Put Reading lists above daily work, show all assigned lists and check the same assignment as the employee.</dd>
+<dt>Finish</dt><dd>Alex confirms the second procedure and sees two of two. The handbook stays optional.</dd>
+<dt>Evidence</dt><dd>Exercised the component picker, document viewer, acknowledgement and signature history against fictional data.</dd></dl>
+<div class="links"><a href="http://127.0.0.1:1387/docs/userguide/reading-lists/employee/">Tutorial · EN</a><a href="http://127.0.0.1:1387/no/docs/userguide/reading-lists/employee/">Tutorial · NO</a><a href="http://127.0.0.1:1387/images/reading-lists/en/employee.png">Full screenshot · EN</a><a href="http://127.0.0.1:1387/images/reading-lists/no/employee.png">Full screenshot · NO</a></div></div>
+</article>
+<article id="reading-leader">
+<div><span class="eyebrow">14 &nbsp; / &nbsp; Worked example</span><h3>Follow up the one missing reading confirmation</h3>
+<p class="muted" lang="nb">Følg opp den ene lesebekreftelsen som mangler</p><span class="role">Team leader</span></div>
+<div><dl><dt>Situation</dt><dd>Three of four assignments are complete. Sam opened a procedure but has no confirmation for it.</dd>
+<dt>Decisions</dt><dd>Compare completed people with confirmed assignments. Inspect Sam’s details before previewing a reminder.</dd>
+<dt>Finish</dt><dd>One recipient remains for the spring list. Close the preview to avoid sending mail during practice.</dd>
+<dt>Evidence</dt><dd>Inspected Reading status in Demokommune. Checked the filtered report and a single-recipient preview locally.</dd></dl>
+<div class="links"><a href="http://127.0.0.1:1387/docs/userguide/reading-lists/leader/">Tutorial · EN</a><a href="http://127.0.0.1:1387/no/docs/userguide/reading-lists/leader/">Tutorial · NO</a><a href="http://127.0.0.1:1387/images/reading-lists/en/people.png">Full screenshot · EN</a><a href="http://127.0.0.1:1387/images/reading-lists/no/people.png">Full screenshot · NO</a></div></div>
+</article>
+</section>
+<section id="cases"><h2>Next · Follow a case across roles</h2><p>Start with the three points where a missing record can lead to duplicate work or a mistaken reassignment.</p>
+<article id="task-04">
+<div><span class="eyebrow">15 &nbsp; / &nbsp; Proposed</span><h3>Did I already send this report?</h3>
+<p class="muted" lang="nb">Sendte jeg allerede inn meldingen?</p><span class="role">Employee</span></div>
+<div><dl><dt>Situation</dt><dd>A teacher loses the confirmation after uploading a photo. Opening a second form risks a duplicate.</dd>
+<dt>Decisions</dt><dd>Compare a local draft, an accepted message and a submission with a missing attachment. Find the original by description and registration time, then inspect the attachment on that record.</dd>
+<dt>Finish</dt><dd>The reader either supplies one existing reference or can tell support what was attempted, when, and which confirmation is missing.</dd>
+<dt>Evidence</dt><dd>The archive search and dates were visible. Reproduce the three submission states with a fictional photo locally. Capture the save confirmation, matching archive row and incomplete attachment separately.</dd></dl>
+<div class="links"><a href="http://127.0.0.1:1387/docs/userguide/case-handling/register/">Current guide · EN</a><a href="http://127.0.0.1:1387/no/docs/userguide/case-handling/register/">Current guide · NO</a></div></div>
+</article>
+<article id="task-05">
+<div><span class="eyebrow">16 &nbsp; / &nbsp; Proposed</span><h3>Why is the repair absent from the board?</h3>
+<p class="muted" lang="nb">Hvorfor mangler tiltaket på sakstavlen?</p><span class="role">Case handler</span></div>
+<div><dl><dt>Situation</dt><dd>The message has an owner. The linked repair has its own number and a different status. A coordinator cannot find the work in their queue.</dd>
+<dt>Decisions</dt><dd>Find both records in the archive. Match the workflow on the board, clear the personal filter and compare an unassigned item with a closed one. Check responsibility for each record before changing it.</dd>
+<dt>Finish</dt><dd>The handler identifies the responsible team and knows whether the record is outside the chosen workflow, already closed or still waiting for assignment.</dd>
+<dt>Evidence</dt><dd>Messages and Actions expose different filters. Capture the same fictional pair in Archive and on the board with one filter changed at a time. Verify which case types the chosen board actually displays.</dd></dl>
+<div class="links"><a href="http://127.0.0.1:1387/docs/userguide/case-handling/board/">Current guide · EN</a><a href="http://127.0.0.1:1387/no/docs/userguide/case-handling/board/">Current guide · NO</a></div></div>
+</article>
+<article id="task-06">
+<div><span class="eyebrow">17 &nbsp; / &nbsp; Proposed</span><h3>Why did the wrong person receive the case?</h3>
+<p class="muted" lang="nb">Hvorfor fikk feil person saken?</p><span class="role">Workflow administrator</span></div>
+<div><dl><dt>Situation</dt><dd>A coordinator changed jobs. The replacement is suggested on one form but receives no closure notice.</dd>
+<dt>Decisions</dt><dd>Begin with the person in Find User Rules. Then simulate the original case with its form, reporting department and priority. Compare early and extra handlers with the separate notification event. Change one condition per run.</dd>
+<dt>Finish</dt><dd>The administrator can distinguish a missing match, a different assignment stage and a delivery issue. A matching rule alone cannot prove a notification was sent.</dd>
+<dt>Evidence</dt><dd>Both simulation paths opened in Demokommune. Pair a no-match and a match with the notification event in a local example. Check a fictional delivery result before making claims about email.</dd></dl>
+<div class="links"><a href="http://127.0.0.1:1387/docs/userguide/rules-workspace/simulate/">Current guide · EN</a><a href="http://127.0.0.1:1387/no/docs/userguide/rules-workspace/simulate/">Current guide · NO</a></div></div>
+</article>
+</section>
+<section id="documents"><h2>Then · Check what readers can actually see</h2><p>Use one procedure, two revisions and two reader accounts to trace the difference between publishing, access and review work.</p>
+<article id="task-07">
+<div><span class="eyebrow">18 &nbsp; / &nbsp; Proposed</span><h3>Why does a reader still see the old procedure?</h3>
+<p class="muted" lang="nb">Hvorfor ser leseren fortsatt den gamle prosedyren?</p><span class="role">Document owner and reader</span></div>
+<div><dl><dt>Situation</dt><dd>The author revised step 3. A teacher sees the earlier wording, while a second reader cannot see the document at all.</dd>
+<dt>Decisions</dt><dd>Compare the working revision with the published one. Check language and active status in the document archive. If the reader sees nothing, follow dashboard filters, folder inheritance and other placements.</dd>
+<dt>Finish</dt><dd>The intended reader opens the expected published paragraph, or the owner can identify the visibility condition responsible for the difference.</dd>
+<dt>Evidence</dt><dd>The archive exposed owner, editor, status and version. Capture the same document under author and reader roles. Include a second restricted folder and verify that unrelated access stays unchanged.</dd></dl>
+<div class="links"><a href="http://127.0.0.1:1387/docs/userguide/document-lifecycle/publish/">Current guide · EN</a><a href="http://127.0.0.1:1387/no/docs/userguide/document-lifecycle/publish/">Current guide · NO</a></div></div>
+</article>
+<article id="task-08">
+<div><span class="eyebrow">19 &nbsp; / &nbsp; Proposed</span><h3>Which review is actually overdue?</h3>
+<p class="muted" lang="nb">Hvilken gjennomgang er faktisk forfalt?</p><span class="role">Document controller</span></div>
+<div><dl><dt>Situation</dt><dd>The monthly review lists one document with a scheduled audit, one without a schedule and one awaiting hearing replies.</dd>
+<dt>Decisions</dt><dd>Switch between upcoming audits, active audits and documents without a scheduled audit. Use the hearing workspace for missing comments. Check the existing review before starting a second one.</dd>
+<dt>Finish</dt><dd>The controller produces a short list with the document, existing review, next owner and appropriate follow-up for each exception.</dd>
+<dt>Evidence</dt><dd>The live audit tabs and hearing workspace were distinct. Show a scheduled item, an active item and an unscheduled item. Check one existing hearing and an empty result under the same department.</dd></dl>
+<div class="links"><a href="http://127.0.0.1:1387/docs/userguide/document-lifecycle/worklists/">Current guide · EN</a><a href="http://127.0.0.1:1387/no/docs/userguide/document-lifecycle/worklists/">Current guide · NO</a></div></div>
+</article>
+<article id="task-09">
+<div><span class="eyebrow">20 &nbsp; / &nbsp; Proposed</span><h3>Is the link broken or does the reader lack access?</h3>
+<p class="muted" lang="nb">Er lenken ødelagt, eller mangler leseren tilgang?</p><span class="role">Document editor</span></div>
+<div><dl><dt>Situation</dt><dd>A procedure links to a file that has moved. Another link asks a colleague to sign in.</dd>
+<dt>Decisions</dt><dd>Start in Revisions → Monitoring. Compare link changes with failed links, check the selected period, then follow the document reference to its version. Test the destination as the intended reader.</dd>
+<dt>Finish</dt><dd>Only the moved address needs editing. After publication the reader opens the correct file. A sign-in issue goes to the access owner with the affected document reference.</dd>
+<dt>Evidence</dt><dd>The live screen offered three lists and a 30-day creation filter. Capture a moved file and an access challenge with fictional URLs. Verify how the next check clears or retains each result.</dd></dl>
+<div class="links"><a href="http://127.0.0.1:1387/docs/userguide/document-lifecycle/worklists/">Current guide · EN</a><a href="http://127.0.0.1:1387/no/docs/userguide/document-lifecycle/worklists/">Current guide · NO</a></div></div>
+</article>
+</section>
+<section id="more"><h2>Further scenarios · Compare the result</h2><p>These require a second role, a device or a populated selection before the final instructions can be verified.</p>
+<article id="task-10">
+<div><span class="eyebrow">21 &nbsp; / &nbsp; Proposed</span><h3>Why is the inspection missing from my plan?</h3>
+<p class="muted" lang="nb">Hvorfor mangler kontrollen i aktivitetsplanen?</p><span class="role">Participant and organiser</span></div>
+<div><dl><dt>Situation</dt><dd>A colleague sees next Tuesday’s inspection. You see the calendar but no task for that date.</dd>
+<dt>Decisions</dt><dd>Compare the calendar switch, date, assigned participants and tasks on that occurrence. Distinguish an event that is invisible from a visible event without an assigned task. Check one neighbouring date in the same series.</dd>
+<dt>Finish</dt><dd>The organiser can name the single date to fix. The participant opens the expected task and the next occurrence retains its original time.</dd>
+<dt>Evidence</dt><dd>Three status views were inspected. Use two local accounts to verify inclusion. Capture the participant plan, the organiser’s dated row and the unchanged neighbouring event.</dd></dl>
+<div class="links"><a href="http://127.0.0.1:1387/docs/userguide/activity-follow-up/plan/">Current guide · EN</a><a href="http://127.0.0.1:1387/no/docs/userguide/activity-follow-up/plan/">Current guide · NO</a></div></div>
+</article>
+<article id="task-11">
+<div><span class="eyebrow">22 &nbsp; / &nbsp; Proposed</span><h3>Can staff scan this poster and reach the right form?</h3>
+<p class="muted" lang="nb">Kommer ansatte til riktig skjema fra plakaten?</p><span class="role">Form administrator</span></div>
+<div><dl><dt>Situation</dt><dd>One entrance serves two schools. A poster must open the correct reporting form for the staff at that location.</dd>
+<dt>Decisions</dt><dd>Find the existing QR collection, compare active and inactive links, check the destination form and try the code on a phone as an ordinary employee. Compare the selected department before submitting.</dd>
+<dt>Finish</dt><dd>The reader can identify the school and intended form on the phone. A different department or a sign-in prompt has a separate recovery path.</dd>
+<dt>Evidence</dt><dd>The live QR list showed active and inactive views. Use a disposable local destination for the scan. Show the selected target, phone landing screen and the wrong-department example without real QR payloads.</dd></dl>
+<div class="links"><a href="http://127.0.0.1:1387/docs/userguide/admin-tools/qr/">Current guide · EN</a><a href="http://127.0.0.1:1387/no/docs/userguide/admin-tools/qr/">Current guide · NO</a></div></div>
+</article>
+<article id="task-12">
+<div><span class="eyebrow">23 &nbsp; / &nbsp; Proposed</span><h3>Did risk rise, or did the comparison change?</h3>
+<p class="muted" lang="nb">Økte risikoen, eller endret utvalget seg?</p><span class="role">Quality manager</span></div>
+<div><dl><dt>Situation</dt><dd>The second month includes an extra school. A department lead asks whether the number of severe assessments has increased.</dd>
+<dt>Decisions</dt><dd>Compare assessment count, selected group, scale, period and measures. Repeat with the same schools on the same scale. Identify one assessment behind the changed figure.</dd>
+<dt>Finish</dt><dd>The manager explains both the change in coverage and the remaining difference in comparable assessments, with a record that supports the explanation.</dd>
+<dt>Evidence</dt><dd>The tenant displayed untranslated risk-analysis labels and a group selector. Verify the enabled group and populated results before writing a click path. Capture a baseline, expanded group and comparable period.</dd></dl>
+<div class="links"><a href="http://127.0.0.1:1387/docs/userguide/risk-assessment/risk-analysis/">Current guide · EN</a><a href="http://127.0.0.1:1387/no/docs/userguide/risk-assessment/risk-analysis/">Current guide · NO</a></div></div>
+</article>
+</section>
+<section id="research">
+<h2>How to collect the next examples</h2>
+<div class="note">
+<p><strong>Start with the last time the task went wrong.</strong> Ask a reporter, a handler and an administrator to show how they would find an item, decide what to do and prove it worked. Use fictional records. Record the first menu they try and their exact search phrase in each language.</p>
+<ul>
+<li><strong>Ask three questions.</strong> “What made you open QM+?” “What did you expect to see here?” “What would convince you that you are finished?” Turn the answers into the title, the decision and the final check.</li>
+<li><strong>Look for repeated problems.</strong> Compare anonymised support themes, failed documentation searches and onboarding questions when available. Count distinct incidents. The priority order here is an editorial recommendation. No support or search analytics were used.</li>
+<li><strong>Change one thing.</strong> Reproduce a working example, then change only the date, role, department, visibility or workflow state. Write down what disappears and how to recover. If a button saves immediately, test that path with fictional records locally.</li>
+<li><strong>Capture three moments.</strong> Show the starting screen with its menu path, the choice that changes the result and the result itself. Include full windows in both languages and identify the relevant row in the caption. Capture an empty result if it teaches recovery.</li>
+<li><strong>Try the handover.</strong> Have a second reader repeat the task with a different example, without coaching. Record whether they finished, which wrong turn they took and whether they could verify the outcome. Use the first wrong turn to decide the next edit.</li>
+</ul>
+</div>
+<div class="note">
+<p><strong>Notes for each new tutorial.</strong> Record the question in English and Bokmål, role, module and permission, starting URL, sample record, intended result, alternative route, recovery step, proof of success, screenshot names and last review date. Keep the four paused handbooks outside the public directory.</p>
+<details><summary>What was checked on 30 December</summary>
+<p>Read-only checks through Playwriter in the Norwegian web app covered both rule tests, five archive lists, three activity views, the action revision editor and picker, message status, the report list, the QR list, groups, document hearings, audits, link monitoring, risk analysis, the new user type, custom permissions and both form permission sections, Layout and the field dependency picker. Some controls depend on the tenant. A visible menu does not demonstrate a successful submission.</p>
+<p>The two languages were compared using the application’s locale files and local interface. The local examples used the real screen components with fictional data. Completion after submission, message delivery, post-save timelines and different users’ access still need independent outcome checks.</p>
+<ul>
+<li>Activity calculations and date defaults are in <code>Services/Calendar_v2/StatusOverview/{ByActivityTab,ByDepartmentTab,ByUserTab}.tsx</code> and <code>statusOverviewHelpers.ts</code>.</li>
+<li>Archive behavior is in <code>Components/TablePageWrapper/TableHeader/index.tsx</code>, <code>Services/Cases/NewMessage/Listing/index.tsx</code> and the shared Kotlin <code>generateMessageCriteria.kt</code>.</li>
+<li>Action selection is in <code>Services/Revision/pages/ActionRevisions/api.ts</code> and <code>ActionRevisionBuilder/GeneralPage/index.tsx</code>. The builder adds the timeline only after a revision has an ID.</li>
+<li>Compare <code>Builder/GeneralPage/index.tsx</code> with <code>resolveFormEntryCaseRoleIds</code>, <code>initialCaseRoleIds</code>, <code>roleIdValidations.kt</code> and <code>MessageEntryAccess.kt</code> when rechecking default roles, routing and access to messages and cases.</li>
+<li>Recheck the form template reset in <code>FormsNewStateController/Builder/index.tsx</code>, category conditions in <code>Builder/DependenciesPage/FieldsTab</code> and <code>FormItems/Helpers/shouldBeShown.ts</code>, and preview validation in <code>Registration/index.tsx</code>.</li>
+</ul>
+</details></div>
+</section>
+<footer><a href="#top">Back to the plan ↑</a> &nbsp; · &nbsp; Internal review only</footer>
+</main></body></html>

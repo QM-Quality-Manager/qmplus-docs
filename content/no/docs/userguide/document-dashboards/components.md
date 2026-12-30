@@ -3,8 +3,8 @@ title: "Legg til dokumentlenker, mapper eller en wiki"
 linkTitle: "Legg til komponenter"
 description: "Lag to grupper med utvalgte lenker eller bruk en mappe, et søk, ett innebygd dokument eller en wiki."
 date: 2026-12-29
-lastmod: 2026-12-29
-last_reviewed: "2026-12-29"
+lastmod: "2026-12-30"
+last_reviewed: "2026-12-30"
 tags: ["Dokumentdashbord","Komponenter","Dashbord"]
 preview_image: "doc-organize.png"
 weight: 2
@@ -15,13 +15,14 @@ group: 0
 
 Åpne **Layout → Legg til ny komponent**. Velg en type for å lese om innstillingene og velg **Legg til**. Lenkene nedenfor går til de detaljerte valgene i komponentveiledningen.
 
-![Komponentvelger med de fem typene for dokumentdashbord](doc-pick.png "Filmappe følger biblioteket. Med Statisk struktur velger du hver enkelt lenke.")
+![Komponentvelger med fem typer for dokumentdashbord](doc-pick.png "Filmappe følger biblioteket. Med Statisk struktur velger du hver enkelt lenke.")
 
 | Velg | Når passer den? |
 | --- | --- |
 | [Filmappe](../../user-type-dashboards/documents/#folder) | Velg en mappe for å følge innholdet. Angi visning av arvede dokumenter, tomme mapper og undermapper. |
 | [Statisk struktur](../../user-type-dashboards/documents/#structure) | Samle noen få lenker fra ulike steder i ønsket leserekkefølge. |
 | [Liste](../../user-type-dashboards/documents/#list) | Lagre et søk, for eksempel rutiner endret denne måneden med de nyeste først. |
+| [Leselister](../../reading-lists/dashboard/) | Vis leserens egne tildelinger fra alle lister eller én publisert liste. QM+ må aktivere Leselister. |
 | [Wiki](../../user-type-dashboards/documents/#wiki) | Velg en wiki leserne kan bla i. Vi i QM+ må aktivere Wiki-modulen for virksomheten. |
 | [Vis dokument](../../user-type-dashboards/documents/#inline) | Velg ett dokument som skal leses direkte, for eksempel en evakueringsplan. |
 

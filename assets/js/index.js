@@ -8,8 +8,8 @@
     {{- range where .Site.Pages "Section" "docs" }}
     { title: {{ partial "ui/title.html" . | jsonify }}, href: {{ .RelPermalink | jsonify }},
       section: {{ .Parent.Title | jsonify }}, description: {{ .Description | jsonify }},
-      {{ if or .Params.permission_reference (and .IsSection (eq .Type "handbook")) }}
-      guideNames: [{{ .Title | jsonify }}{{ range .Params.search_terms }}, {{ . | jsonify }}{{ end }}],
+      {{ if or .Params.permission_reference .Params.tutorial (and .IsSection (eq .Type "handbook")) }}
+      guideNames: [{{ .Title | jsonify }}{{ if .Params.tutorial }}, {{ .LinkTitle | jsonify }}{{ end }}{{ range .Params.search_terms }}, {{ . | jsonify }}{{ end }}],
       {{ end }}
       content: {{ printf "%s %s" .Title .Plain | jsonify }} },
     {{- if .Params.permission_reference }}

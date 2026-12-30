@@ -11,8 +11,8 @@ flow: ["Finn rolle","Sjekk omfang","Tildel","Spor bruk"]
 search_terms: ["Administrer tillatelser","Roller","Brukertillatelser","Egendefinerte tillatelser"]
 hub: "people"
 date: 2026-12-29
-lastmod: 2026-12-29
-last_reviewed: "2026-12-29"
+lastmod: "2026-12-30"
+last_reviewed: "2026-12-30"
 tags: ["Tillatelser","Roller","Administrasjon"]
 preview_image: "permissions.png"
 weight: 580
@@ -22,6 +22,8 @@ cascade: {"type":"handbook","layout":"handbook"}
 ---
 
 Åpne [Tillatelser i QM+](https://qmplus.app/module/admin/user-management/permissions) via **Administrator → Brukere og avdelinger → Administrer tillatelser**. QM+ bruker også ordet *rolle* om en tillatelse.
+
+[Begrens tilgangen til nye avvik til ett team](restrict-deviations/). Velg hvem som kan melde, og sjekk resultatet med to saksbehandlere.
 
 Eksemplet bruker den egendefinerte rollen *Månedsrapporter*. Sam får rollen via brukertypen *Rapportleser*. Alex får den direkte. [Sammenlign tildelingene](associations/) eller [opprett rollen](custom/) først.
 
