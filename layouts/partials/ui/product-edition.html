@@ -15,6 +15,23 @@
     {{- if .Params.permission_reference -}}
       {{- $body = printf "%s%s" $body (partial "ui/permissions.html" .) -}}
     {{- end -}}
+    {{- $assets := slice -}}
+    {{- $previews := .Scratch.Get "handbookPreviews" | default dict -}}
+    {{- $paths := slice -}}
+    {{- range findRE `[[:space:]](src|poster|href)="(https://docs[.]qmplus[.]app)?/(images|videos|downloads|files|attachments)/[^"?#]+` $body -}}
+      {{- $paths = $paths | append (strings.TrimPrefix "https://docs.qmplus.app" (index (split . "\"") 1)) -}}
+    {{- end -}}
+    {{- range sort (uniq $paths) -}}
+      {{- $url := . -}}
+      {{- $name := strings.TrimPrefix "/" $url -}}
+      {{- $resource := or (index $previews $url) (resources.Get $name) (resources.Get (printf "handbook-static/%s" $name)) -}}
+      {{- with $resource -}}
+        {{- $bytes := .Content -}}
+        {{- $assets = $assets | append (dict "path" $url "sha256" (sha256 $bytes) "size" (len $bytes)) -}}
+      {{- else -}}
+        {{- warnf "Missing handbook media %s for %s" $url $id -}}
+      {{- end -}}
+    {{- end -}}
     {{- $title := partial "ui/title.html" . | plainify -}}
     {{- if eq .Type "handbook" }}{{ $title = .Title }}{{ end -}}
     {{- $meta := dict "id" $id "path" $path "url" .Permalink
@@ -24,7 +41,7 @@
       "weight" .Weight "sectionTerms" $sections "terms" (.Params.search_terms | default slice)
       "aliases" (.Aliases | default slice) "updated" (.Lastmod.Format "2006-01-02")
       "reviewed" (.Params.last_reviewed | default "") -}}
-    {{- $pages = $pages | append (merge $meta (dict "html" $body
+    {{- $pages = $pages | append (merge $meta (dict "html" $body "assets" $assets
       "digest" (sha256 $body) "metadataDigest" (sha256 (jsonify $meta)))) -}}
   {{- end -}}
 {{- end -}}

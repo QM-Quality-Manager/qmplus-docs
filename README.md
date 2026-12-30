@@ -30,6 +30,14 @@ titles keyed by article ID and anchor in `data/sectionSearch.yaml`. Quote the
 Bokmål key `"no"` so that YAML keeps it as text. Both site search and the app
 use these titles.
 
+Keep the rendered files alongside the two JSON exports when staging a Q Help
+edition. Each article lists its local files in `assets` with a site-relative
+`path`, SHA-256 hash and byte count. Read the bytes from `$output$path`,
+including generated previews, originals, videos, posters and subtitles.
+Changing only a file changes the edition digest even when the HTML is identical.
+The QMPlus control session can compare these hashes and stage only missing
+files. Building the export does not upload content or select an edition.
+
 <p align="center">
   <a href="https://getdoks.org/">
     <img alt="Doks" src="https://doks.netlify.app/doks.svg" width="60">
