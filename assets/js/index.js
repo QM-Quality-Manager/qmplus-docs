@@ -12,6 +12,16 @@
       guideNames: [{{ .Title | jsonify }}{{ if .Params.tutorial }}, {{ .LinkTitle | jsonify }}{{ end }}{{ range .Params.search_terms }}, {{ . | jsonify }}{{ end }}],
       {{ end }}
       content: {{ printf "%s %s" .Title .Plain | jsonify }} },
+    {{- if .File }}
+    {{- $page := . }}
+    {{- $id := .Params.article_id | default (replaceRE "(/_index)?[.]md$" "" .File.Path) }}
+    {{- range $anchor, $terms := index site.Data.sectionSearch $id }}
+    {{- with index $terms $page.Lang }}
+    { title: {{ . | jsonify }}, href: {{ printf "%s#%s" $page.RelPermalink $anchor | jsonify }},
+      section: {{ $page.Title | jsonify }}, description: "", content: "", guideNames: [{{ . | jsonify }}] },
+    {{- end }}
+    {{- end }}
+    {{- end }}
     {{- if .Params.permission_reference }}
     {{- $reference := . }}
     {{- range site.Data.privileges.groups }}{{ $group := index .label $reference.Lang }}

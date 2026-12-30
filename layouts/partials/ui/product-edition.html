@@ -1,0 +1,34 @@
+{{- /* Opt-in export for the app. Use exactly the pages visible to this Hugo build. */ -}}
+{{- $pages := slice -}}
+{{- range sort (where .Site.Pages "Section" "docs") "RelPermalink" -}}
+  {{- if and .File (not .Draft) -}}
+    {{- $path := .File.Path -}}
+    {{- $id := .Params.article_id | default (replaceRE "(/_index)?[.]md$" "" $path) -}}
+    {{- $lang := .Lang -}}
+    {{- $sections := slice -}}
+    {{- range $anchor, $terms := index site.Data.sectionSearch $id -}}
+      {{- with index $terms $lang -}}
+        {{- $sections = $sections | append (dict "anchor" $anchor "terms" .) -}}
+      {{- end -}}
+    {{- end -}}
+    {{- $body := string .Content -}}
+    {{- if .Params.permission_reference -}}
+      {{- $body = printf "%s%s" $body (partial "ui/permissions.html" .) -}}
+    {{- end -}}
+    {{- $title := partial "ui/title.html" . | plainify -}}
+    {{- if eq .Type "handbook" }}{{ $title = .Title }}{{ end -}}
+    {{- $meta := dict "id" $id "path" $path "url" .Permalink
+      "title" $title "description" .Description "section" .Parent.Title
+      "kind" (cond (.Params.permission_reference | default false) "permission" .Type)
+      "overview" .IsSection "tutorial" (.Params.tutorial | default false)
+      "weight" .Weight "sectionTerms" $sections "terms" (.Params.search_terms | default slice)
+      "aliases" (.Aliases | default slice) "updated" (.Lastmod.Format "2006-01-02")
+      "reviewed" (.Params.last_reviewed | default "") -}}
+    {{- $pages = $pages | append (merge $meta (dict "html" $body
+      "digest" (sha256 $body) "metadataDigest" (sha256 (jsonify $meta)))) -}}
+  {{- end -}}
+{{- end -}}
+{{- $manifest := dict "schema" 1 "locale" .Lang "revision" (getenv "HUGO_QHELP_REVISION")
+  "renderer" hugo.Version "digest" (sha256 (jsonify $pages)) "articles" $pages -}}
+{{- $export := resources.FromString (printf "qhelp/%s.json" .Lang) (jsonify $manifest) -}}
+{{- $export.Publish -}}

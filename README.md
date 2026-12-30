@@ -6,6 +6,30 @@ https://github.com/christkv/qmplus-docs-publish
 
 Until we have a team setup that can publish to pages
 
+## Export for Q Help
+
+To build local copies of the English and Bokmål guides for the QMPlus reader,
+set `HUGO_QHELP_REVISION` for one render. This option also works with a
+working tree that has local edits. The digest identifies the rendered content.
+
+```sh
+output="$(mktemp -d)"
+HUGO_QHELP_REVISION="$(git describe --always --dirty --abbrev=40)" \
+  ./node_modules/.bin/hugo/hugo --environment production --baseURL https://docs.qmplus.app/ \
+  --destination "$output" --noBuildLock
+ls "$output/qhelp/"
+```
+
+The two files are `en.json` and `no.json`. Regular previews omit them. Keep
+the output directory separate from the website. Each article has a source
+path, public URL, localized content, and separate hashes for metadata and HTML.
+The default ID comes from the source path. To retain it through a move, set
+`article_id` to the previous ID in both languages and keep the prior URL as an
+alias. For headings that need more context in search, add short alternate
+titles keyed by article ID and anchor in `data/sectionSearch.yaml`. Quote the
+Bokmål key `"no"` so that YAML keeps it as text. Both site search and the app
+use these titles.
+
 <p align="center">
   <a href="https://getdoks.org/">
     <img alt="Doks" src="https://doks.netlify.app/doks.svg" width="60">

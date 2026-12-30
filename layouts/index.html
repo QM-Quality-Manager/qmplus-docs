@@ -1,4 +1,5 @@
 {{ define "main" }}
+{{ if getenv "HUGO_QHELP_REVISION" }}{{ partial "ui/product-edition.html" . }}{{ end }}
 {{ $no := eq .Lang "no" }}
 <div class="home-width">
   <section class="intro">

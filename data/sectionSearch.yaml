@@ -1,0 +1,63 @@
+# Stable article ID → rendered anchor → alternate search titles.
+docs/userguide/users/access:
+  assign: {en: Add a second department or user type, "no": Legg til en ekstra avdeling eller brukertype}
+  direct: {en: Grant a direct permission, "no": Gi en direkte tillatelse}
+docs/userguide/users/account:
+  profile: {en: Create a user account and profile, "no": Opprett brukerkonto og profil}
+  errors: {en: Cannot save the user account, "no": Kan ikke lagre brukerkontoen}
+  notifications: {en: Change notification preferences, "no": Endre varslingsinnstillinger}
+docs/userguide/users/find:
+  scope: {en: Users you can see in your department, "no": Brukere du kan se i avdelingen}
+  search: {en: Find a user by name, "no": Finn bruker etter navn}
+  status: {en: Activate or deactivate a user, "no": Aktivere eller deaktivere en bruker}
+docs/userguide/users/substitutes:
+  period: {en: Register a substitute during absence, "no": Registrer en vikar ved fravær}
+  remove: {en: Remove a substitute, "no": Fjern et vikariat}
+docs/userguide/permissions/assign:
+  modules: {en: Enable an inactive module, "no": Aktivere en modul som ikke er aktivert}
+docs/userguide/permissions/associations:
+  users: {en: Where permissions come from, "no": Hvor tillatelsen kommer fra}
+docs/userguide/permissions/custom:
+  create: {en: Create a custom permission, "no": Opprett en egendefinert tillatelse}
+  status: {en: Rename a custom role, "no": Endre navn på en egendefinert rolle}
+docs/userguide/permissions/find:
+  search: {en: Search by system permission or ID, "no": Søk etter systemtillatelse eller ID}
+docs/userguide/permissions/restrict-deviations:
+  role: {en: Team permission for restricted deviations, "no": Teamrolle for begrenset tilgang til avvik}
+  form: {en: Limit form access, "no": Begrens tilgang til skjemaet}
+docs/userguide/reading-lists/build-list:
+  create: {en: Mandatory reading list for school staff, "no": Obligatorisk leseliste for skoleansatte}
+docs/userguide/reading-lists/content:
+  sections: {en: Add reading list sections, "no": Legg til seksjoner i leselisten}
+docs/userguide/reading-lists/create:
+  new: {en: Create a new reading list, "no": Opprett en ny leseliste}
+  edit: {en: Edit a published reading list, "no": Rediger en publisert leseliste}
+docs/userguide/reading-lists/dashboard:
+  add: {en: Shared dashboard for reading lists, "no": Felles dashbord med leselister}
+docs/userguide/reading-lists/deadlines:
+  choose: {en: Set reading deadlines, "no": Sett frister for lesing}
+docs/userguide/reading-lists/employee:
+  layout: {en: Employee dashboard for reading lists, "no": Dashbord for ansatte med leselister}
+docs/userguide/reading-lists/follow-up:
+  scheduled: {en: Automatic reminders for reading lists, "no": Automatiske påminnelser for leselister}
+  preview: {en: Preview a manual reminder, "no": Forhåndsvis en manuell påminnelse}
+docs/userguide/reading-lists/leader:
+  video: {en: Reading confirmation video, "no": Video om lesebekreftelser}
+docs/userguide/reading-lists/overview:
+  start: {en: How reading lists work, "no": Slik fungerer leselister}
+docs/userguide/reading-lists/permissions:
+  roles: {en: Roles that give access to reading lists, "no": Roller som gir tilgang til leselister}
+docs/userguide/reading-lists/publish:
+  simulate: {en: Preview reading list recipients, "no": Forhåndsvis mottakere av leselisten}
+docs/userguide/reading-lists/read:
+  confirm: {en: Confirm a document as read, "no": Bekreft at du har lest dokumentet}
+  history: {en: Previous reading confirmations, "no": Tidligere lesebekreftelser}
+docs/userguide/reading-lists/readers:
+  combine: {en: Combine reader rules, "no": Kombiner regler for lesere}
+docs/userguide/reading-lists/revisions:
+  policy: {en: New revision and renewed confirmation, "no": Ny revisjon og krav om ny bekreftelse}
+docs/userguide/reading-lists/status:
+  totals: {en: Outstanding reading in Reading status, "no": Utestående lesing i lesestatus}
+docs/userguide/reading-lists/troubleshooting:
+  missing: {en: Reader cannot see a list, "no": Leseren mangler en leseliste}
+  confirm: {en: Cannot confirm reading, "no": Kan ikke bekrefte lesing}
